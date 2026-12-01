@@ -47346,6 +47346,4364 @@ window.DIL_PAKET = {
 "ex2": "Las chavalas del barrio juegan al fútbol.",
 "ex2Tr": "Mahallenin {kızları} futbol oynuyor.",
 "usage": "Genç el / la joven (önceki kart). Gündelik İspanya dilidir."
+},
+{
+"en": "hermoso / hermosa",
+"tr": "güzel, alımlı",
+"type": "sıfat",
+"level": "A2",
+"ex": "Granada es una ciudad hermosa.",
+"exTr": "Granada {güzel} bir şehir.",
+"ex2": "Hace un día hermoso.",
+"ex2Tr": "{Harika} bir gün.",
+"usage": "Eş anlamlı: bonito / bonita, bello / bella, precioso / preciosa. Hermoso biraz daha yazınsaldır."
+},
+{
+"en": "bello / bella",
+"tr": "güzel, zarif",
+"type": "sıfat",
+"level": "B1",
+"ex": "Es un paisaje muy bello.",
+"exTr": "Çok {güzel} bir manzara.",
+"ex2": "Las bellas artes se estudian en la universidad.",
+"ex2Tr": "{Güzel} sanatlar üniversitede okunur.",
+"usage": "Eş anlamlı: bonito / bonita, hermoso / hermosa. Güzellik la belleza."
+},
+{
+"en": "espantoso / espantosa",
+"tr": "korkunç, berbat",
+"type": "sıfat",
+"level": "B1",
+"ex": "Llevaba un jersey espantoso.",
+"exTr": "{Berbat} bir kazak giyiyordu.",
+"ex2": "Hubo un accidente espantoso.",
+"ex2Tr": "{Korkunç} bir kaza oldu.",
+"usage": "Eş anlamlı: feo / fea, horrible. Korkutmak espantar."
+},
+{
+"en": "menudo / menuda",
+"tr": "ufak tefek, minik",
+"type": "sıfat",
+"level": "B1",
+"ex": "Es una mujer menuda.",
+"exTr": "{Ufak tefek} bir kadın.",
+"ex2": "¡Menudo lío!",
+"ex2Tr": "{Amma da} karışıklık!",
+"usage": "Eş anlamlı: pequeño / pequeña, diminuto / diminuta. A menudo = sık sık; ünlemde menudo = ne biçim."
+},
+{
+"en": "pésimo / pésima",
+"tr": "berbat, en kötü",
+"type": "sıfat",
+"level": "B1",
+"ex": "El servicio fue pésimo.",
+"exTr": "Hizmet {berbattı}.",
+"ex2": "Tengo una memoria pésima.",
+"ex2Tr": "Hafızam {berbat}.",
+"usage": "Eş anlamlı: malo / mala, terrible. En iyi óptimo / óptima."
+},
+{
+"en": "apenado / apenada",
+"tr": "üzgün, kederli",
+"type": "sıfat",
+"level": "B1",
+"ex": "Estaba apenado por la noticia.",
+"exTr": "Haber yüzünden {üzgündü}.",
+"ex2": "Se fue muy apenada.",
+"ex2Tr": "Çok {kederli} ayrıldı.",
+"usage": "Eş anlamlı: triste, deprimido / deprimida. Keder la pena."
+},
+{
+"en": "veloz",
+"tr": "hızlı, süratli",
+"type": "sıfat",
+"level": "B1",
+"ex": "El guepardo es muy veloz.",
+"exTr": "Çita çok {hızlıdır}.",
+"ex2": "Dio una respuesta veloz.",
+"ex2Tr": "{Hızlı} bir cevap verdi.",
+"usage": "Eş anlamlı: rápido / rápida, ágil. Hız la velocidad."
+},
+{
+"en": "ágil",
+"tr": "çevik; hızlı",
+"type": "sıfat",
+"level": "B1",
+"ex": "Es un jugador muy ágil.",
+"exTr": "Çok {çevik} bir oyuncu.",
+"ex2": "Necesitamos un proceso más ágil.",
+"ex2Tr": "Daha {hızlı işleyen} bir sürece ihtiyacımız var.",
+"usage": "Eş anlamlı: rápido / rápida, veloz. Hızlandırmak agilizar."
+},
+{
+"en": "pausado / pausada",
+"tr": "ağır, acelesiz",
+"type": "sıfat",
+"level": "B1",
+"ex": "Habla de forma pausada.",
+"exTr": "{Ağır ağır} konuşuyor.",
+"ex2": "Lleva una vida pausada.",
+"ex2Tr": "{Acelesiz} bir hayat sürüyor.",
+"usage": "Eş anlamlı: lento / lenta, tardo / tarda. Ara la pausa."
+},
+{
+"en": "tardo / tarda",
+"tr": "ağır, yavaş (edebî)",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es tardo en sus movimientos.",
+"exTr": "Hareketleri {ağır}.",
+"ex2": "Es un poco tardo de oído.",
+"ex2Tr": "Kulağı biraz {ağır} işitir.",
+"usage": "Eş anlamlı: lento / lenta, pausado / pausada. Gündelik dilde lento yeğlenir."
+},
+{
+"en": "simple",
+"tr": "basit, sade",
+"type": "sıfat",
+"level": "A2",
+"ex": "Es un ejercicio simple.",
+"exTr": "{Basit} bir alıştırma.",
+"ex2": "Prefiero un diseño simple.",
+"ex2Tr": "{Sade} bir tasarımı tercih ederim.",
+"usage": "Eş anlamlı: fácil, sencillo / sencilla. İsimden önce sadece demek: un simple error."
+},
+{
+"en": "cálido / cálida",
+"tr": "ılık, sıcak; samimi",
+"type": "sıfat",
+"level": "B1",
+"ex": "Málaga tiene un clima cálido.",
+"exTr": "Málaga'nın {ılıman} bir iklimi var.",
+"ex2": "Nos dieron una cálida bienvenida.",
+"ex2Tr": "Bizi {sıcak} karşıladılar.",
+"usage": "Eş anlamlı: caliente, caluroso / calurosa. Caliente cismin sıcaklığı içindir."
+},
+{
+"en": "caluroso / calurosa",
+"tr": "sıcak (hava); coşkulu",
+"type": "sıfat",
+"level": "A2",
+"ex": "Fue un verano muy caluroso.",
+"exTr": "Çok {sıcak} bir yazdı.",
+"ex2": "Recibió un caluroso aplauso.",
+"ex2Tr": "{Coşkulu} bir alkış aldı.",
+"usage": "Eş anlamlı: caliente, cálido / cálida. Sıcak hava el calor."
+},
+{
+"en": "usado / usada",
+"tr": "kullanılmış, ikinci el",
+"type": "sıfat",
+"level": "A2",
+"ex": "Compré un coche usado.",
+"exTr": "{İkinci el} bir araba aldım.",
+"ex2": "Tira las toallas usadas.",
+"ex2Tr": "{Kullanılmış} havluları at.",
+"usage": "Eş anlamlı: viejo / vieja, antiguo / antigua. İkinci el de segunda mano."
+},
+{
+"en": "millonario / millonaria",
+"tr": "milyoner; çok zengin",
+"type": "sıfat",
+"level": "B1",
+"ex": "Se hizo millonario con su empresa.",
+"exTr": "Şirketi sayesinde {milyoner} oldu.",
+"ex2": "Firmó un contrato millonario.",
+"ex2Tr": "{Milyonluk} bir sözleşme imzaladı.",
+"usage": "Eş anlamlı: rico / rica, adinerado / adinerada. İsim olarak el millonario."
+},
+{
+"en": "necesitado / necesitada",
+"tr": "muhtaç, yoksul",
+"type": "sıfat",
+"level": "B1",
+"ex": "Ayudan a las familias necesitadas.",
+"exTr": "{Muhtaç} ailelere yardım ediyorlar.",
+"ex2": "Está necesitado de cariño.",
+"ex2Tr": "Sevgiye {muhtaç}.",
+"usage": "Eş anlamlı: pobre, humilde. İhtiyaç duymak necesitar."
+},
+{
+"en": "fatigado / fatigada",
+"tr": "yorgun, bitkin",
+"type": "sıfat",
+"level": "B1",
+"ex": "Llegó fatigado después del viaje.",
+"exTr": "Yolculuktan sonra {yorgun} geldi.",
+"ex2": "Me siento fatigada.",
+"ex2Tr": "Kendimi {bitkin} hissediyorum.",
+"usage": "Eş anlamlı: cansado / cansada, agotado / agotada. Yorgunluk la fatiga."
+},
+{
+"en": "hambriento / hambrienta",
+"tr": "aç",
+"type": "sıfat",
+"level": "B1",
+"ex": "Los niños llegaron hambrientos.",
+"exTr": "Çocuklar {aç} geldi.",
+"ex2": "Es un público hambriento de cultura.",
+"ex2Tr": "Kültüre {aç} bir seyirci kitlesi.",
+"usage": "Eş anlamlı: famélico / famélica. Gündelik dilde tener hambre denir."
+},
+{
+"en": "famélico / famélica",
+"tr": "açlıktan bitmiş, sıska",
+"type": "sıfat",
+"level": "C1",
+"ex": "Encontraron un perro famélico.",
+"exTr": "{Açlıktan bitmiş} bir köpek buldular.",
+"ex2": "Tenía un aspecto famélico.",
+"ex2Tr": "{Sıska} bir görünüşü vardı.",
+"usage": "Eş anlamlı: hambriento / hambrienta."
+},
+{
+"en": "aseado / aseada",
+"tr": "temiz, bakımlı",
+"type": "sıfat",
+"level": "B1",
+"ex": "Siempre va muy aseado.",
+"exTr": "Her zaman çok {bakımlı}.",
+"ex2": "La habitación estaba aseada.",
+"ex2Tr": "Oda {temizdi}.",
+"usage": "Eş anlamlı: limpio / limpia, impecable. Tuvalet, banyo el aseo."
+},
+{
+"en": "impecable",
+"tr": "tertemiz; kusursuz",
+"type": "sıfat",
+"level": "B1",
+"ex": "La cocina está impecable.",
+"exTr": "Mutfak {tertemiz}.",
+"ex2": "Hizo un trabajo impecable.",
+"ex2Tr": "{Kusursuz} bir iş çıkardı.",
+"usage": "Eş anlamlı: limpio / limpia, aseado / aseada."
+},
+{
+"en": "manchado / manchada",
+"tr": "lekeli",
+"type": "sıfat",
+"level": "B1",
+"ex": "Tengo la camisa manchada de vino.",
+"exTr": "Gömleğim şarapla {lekelendi}.",
+"ex2": "El mantel está manchado.",
+"ex2Tr": "Masa örtüsü {lekeli}.",
+"usage": "Eş anlamlı: sucio / sucia, mugriento / mugrienta. Leke la mancha."
+},
+{
+"en": "mugriento / mugrienta",
+"tr": "kir pas içinde",
+"type": "sıfat",
+"level": "C1",
+"ex": "Llevaba unas botas mugrientas.",
+"exTr": "{Kir pas içinde} botlar giyiyordu.",
+"ex2": "Es un bar mugriento.",
+"ex2Tr": "{Pis} bir bar.",
+"usage": "Eş anlamlı: sucio / sucia, manchado / manchada. Kir la mugre."
+},
+{
+"en": "finalizar",
+"tr": "sona erdirmek; bitmek",
+"type": "fiil",
+"level": "B1",
+"ex": "El plazo finaliza mañana.",
+"exTr": "Süre yarın {doluyor}.",
+"ex2": "Hay que finalizar el informe.",
+"ex2Tr": "Raporu {tamamlamak} gerek.",
+"usage": "Eş anlamlı: terminar, acabar. Resmî dildedir."
+},
+{
+"en": "conversar",
+"tr": "sohbet etmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Nos gusta conversar después de cenar.",
+"exTr": "Akşam yemeğinden sonra {sohbet etmeyi} severiz.",
+"ex2": "Conversaron durante horas.",
+"ex2Tr": "Saatlerce {sohbet ettiler}.",
+"usage": "Eş anlamlı: hablar, charlar. Sohbet la conversación."
+},
+{
+"en": "andar",
+"tr": "yürümek; gitmek",
+"type": "fiil",
+"level": "A2",
+"ex": "Me gusta andar por la playa.",
+"exTr": "Sahilde {yürümeyi} severim.",
+"ex2": "Anduvimos dos horas.",
+"ex2Tr": "İki saat {yürüdük}.",
+"usage": "Eş anlamlı: caminar, pasear. İspanya'da caminar'dan daha yaygın. Geçmiş zamanı düzensiz: anduve."
+},
+{
+"en": "pasear",
+"tr": "gezinmek, yürüyüşe çıkmak",
+"type": "fiil",
+"level": "A2",
+"ex": "Paseamos por el parque.",
+"exTr": "Parkta {gezindik}.",
+"ex2": "Saca a pasear al perro.",
+"ex2Tr": "Köpeği {gezdiriyor}.",
+"usage": "Eş anlamlı: caminar, andar. Gezinti el paseo."
+},
+{
+"en": "trotar",
+"tr": "tırıs gitmek; hafif koşmak",
+"type": "fiil",
+"level": "B1",
+"ex": "Salgo a trotar por las mañanas.",
+"exTr": "Sabahları {hafif koşuya} çıkıyorum.",
+"ex2": "El caballo trotaba por el campo.",
+"ex2Tr": "At kırda {tırıs gidiyordu}.",
+"usage": "Eş anlamlı: correr. Koşu (spor) el footing."
+},
+{
+"en": "comprender",
+"tr": "anlamak; kapsamak",
+"type": "fiil",
+"level": "A2",
+"ex": "No comprendo esta palabra.",
+"exTr": "Bu kelimeyi {anlamıyorum}.",
+"ex2": "El curso comprende diez lecciones.",
+"ex2Tr": "Kurs on dersi {kapsıyor}.",
+"usage": "Eş anlamlı: entender, captar. Anlayış la comprensión."
+},
+{
+"en": "anhelar",
+"tr": "özlemini çekmek, can atmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Anhelaba volver a su tierra.",
+"exTr": "Memleketine dönmenin {özlemini çekiyordu}.",
+"ex2": "Anhelamos la paz.",
+"ex2Tr": "Barışa {hasretiz}.",
+"usage": "Eş anlamlı: querer, desear. Özlem el anhelo."
+},
+{
+"en": "agradar",
+"tr": "hoşa gitmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Me agrada tu compañía.",
+"exTr": "Arkadaşlığın {hoşuma gidiyor}.",
+"ex2": "No le agradó la idea.",
+"ex2Tr": "Fikir {hoşuna gitmedi}.",
+"usage": "Eş anlamlı: gustar, encantar. Gustar gibi kullanılır: me agrada. Hoş agradable."
+},
+{
+"en": "replicar",
+"tr": "karşılık vermek, cevap yapıştırmak",
+"type": "fiil",
+"level": "B2",
+"ex": "No me repliques.",
+"exTr": "Bana {karşılık verme}.",
+"ex2": "Ella replicó con calma.",
+"ex2Tr": "Sakin bir şekilde {karşılık verdi}.",
+"usage": "Eş anlamlı: responder, contestar. Kopya la réplica."
+},
+{
+"en": "interrogar",
+"tr": "sorguya çekmek",
+"type": "fiil",
+"level": "B2",
+"ex": "La policía interrogó al sospechoso.",
+"exTr": "Polis şüpheliyi {sorguladı}.",
+"ex2": "Me interrogó con la mirada.",
+"ex2Tr": "Bakışlarıyla beni {sorguladı}.",
+"usage": "Eş anlamlı: preguntar, consultar. Sorgu el interrogatorio; soru işareti el signo de interrogación."
+},
+{
+"en": "opinar",
+"tr": "düşünmek, görüşünü söylemek",
+"type": "fiil",
+"level": "A2",
+"ex": "¿Qué opinas de la película?",
+"exTr": "Film hakkında ne {düşünüyorsun}?",
+"ex2": "Opino que tienes razón.",
+"ex2Tr": "Bence haklısın ({düşünüyorum}).",
+"usage": "Eş anlamlı: pensar, creer. Görüş la opinión."
+},
+{
+"en": "hallar",
+"tr": "bulmak",
+"type": "fiil",
+"level": "B2",
+"ex": "No hallaron ninguna solución.",
+"exTr": "Hiçbir çözüm {bulamadılar}.",
+"ex2": "Se halla en el centro.",
+"ex2Tr": "Merkezde {bulunuyor}.",
+"usage": "Eş anlamlı: encontrar, descubrir. Hallarse = bulunmak. Bulgu el hallazgo."
+},
+{
+"en": "colocar",
+"tr": "yerleştirmek, koymak",
+"type": "fiil",
+"level": "B1",
+"ex": "Coloca los libros en la estantería.",
+"exTr": "Kitapları rafa {yerleştir}.",
+"ex2": "Colocaron una placa en la pared.",
+"ex2Tr": "Duvara bir plaket {taktılar}.",
+"usage": "Eş anlamlı: poner, meter. Colocarse = iş bulmak."
+},
+{
+"en": "meter",
+"tr": "sokmak, içine koymak",
+"type": "fiil",
+"level": "A2",
+"ex": "Mete la leche en la nevera.",
+"exTr": "Sütü buzdolabına {koy}.",
+"ex2": "Metió las manos en los bolsillos.",
+"ex2Tr": "Ellerini ceplerine {soktu}.",
+"usage": "Eş anlamlı: poner, colocar. Gol atmak meter un gol; meterse = karışmak."
+},
+{
+"en": "sacar",
+"tr": "çıkarmak; almak",
+"type": "fiil",
+"level": "A1",
+"ex": "Saca la basura, por favor.",
+"exTr": "Lütfen çöpü {çıkar}.",
+"ex2": "Saqué buena nota en el examen.",
+"ex2Tr": "Sınavdan iyi not {aldım}.",
+"usage": "Eş anlamlı: quitar, retirar. Fotoğraf çekmek sacar una foto."
+},
+{
+"en": "regresar",
+"tr": "geri dönmek",
+"type": "fiil",
+"level": "A2",
+"ex": "Regresamos a casa a las diez.",
+"exTr": "Saat onda eve {döndük}.",
+"ex2": "Ya ha regresado de su viaje.",
+"ex2Tr": "Yolculuğundan çoktan {döndü}.",
+"usage": "Eş anlamlı: volver, retornar. Dönüş el regreso."
+},
+{
+"en": "retornar",
+"tr": "geri dönmek; iade etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Retornó a su país tras la guerra.",
+"exTr": "Savaştan sonra ülkesine {döndü}.",
+"ex2": "Hay que retornar los envases.",
+"ex2Tr": "Şişeleri {iade etmek} gerek.",
+"usage": "Eş anlamlı: volver, regresar. Dönüş el retorno."
+},
+{
+"en": "el automóvil",
+"tr": "otomobil",
+"type": "isim · eril",
+"level": "B1",
+"ex": "El automóvil cambió las ciudades.",
+"exTr": "{Otomobil} şehirleri değiştirdi.",
+"ex2": "Trabaja en la industria del automóvil.",
+"ex2Tr": "{Otomotiv} sektöründe çalışıyor.",
+"usage": "Eş anlamlı: el coche, el vehículo. Resmî ve teknik dilde kullanılır."
+},
+{
+"en": "la pasta",
+"tr": "para (gündelik, İspanya)",
+"type": "isim · dişil",
+"level": "B1",
+"ex": "Ese coche cuesta una pasta.",
+"exTr": "O araba bir {servet} tutuyor.",
+"ex2": "No tengo pasta para salir.",
+"ex2Tr": "Dışarı çıkacak {param} yok.",
+"usage": "Eş anlamlı: el dinero, el efectivo. Asıl anlamı makarna; gündelik dilde para."
+},
+{
+"en": "el crío / la cría",
+"tr": "çocuk, velet (gündelik)",
+"type": "isim",
+"level": "B1",
+"ex": "Los críos están jugando en el parque.",
+"exTr": "{Çocuklar} parkta oynuyor.",
+"ex2": "No seas crío.",
+"ex2Tr": "{Çocukluk} etme.",
+"usage": "Eş anlamlı: el niño / la niña, el chico / la chica, el chaval / la chavala. Hayvan yavrusu la cría."
+},
+{
+"en": "el / la escolar",
+"tr": "öğrenci (okul çağındaki)",
+"type": "isim",
+"level": "B1",
+"ex": "Los escolares visitaron el museo.",
+"exTr": "{Öğrenciler} müzeyi gezdi.",
+"ex2": "Empieza el curso escolar.",
+"ex2Tr": "{Okul} yılı başlıyor.",
+"usage": "Eş anlamlı: el / la estudiante, el alumno / la alumna. Sıfat olarak okul ile ilgili."
+},
+{
+"en": "el / la docente",
+"tr": "öğretmen, eğitimci",
+"type": "isim",
+"level": "B2",
+"ex": "Los docentes piden más recursos.",
+"exTr": "{Öğretmenler} daha fazla kaynak istiyor.",
+"ex2": "Tiene experiencia docente.",
+"ex2Tr": "{Öğretmenlik} deneyimi var.",
+"usage": "Eş anlamlı: el profesor / la profesora, el maestro / la maestra. Resmî dildedir."
+},
+{
+"en": "el alimento",
+"tr": "gıda, besin",
+"type": "isim · eril",
+"level": "B1",
+"ex": "La leche es un alimento completo.",
+"exTr": "Süt tam bir {besindir}.",
+"ex2": "Donaron alimentos a los refugiados.",
+"ex2Tr": "Mültecilere {gıda} bağışladılar.",
+"usage": "Eş anlamlı: la comida, el plato. Beslenme la alimentación."
+},
+{
+"en": "el obsequio",
+"tr": "armağan, hediye",
+"type": "isim · eril",
+"level": "B2",
+"ex": "Recibimos un obsequio de la empresa.",
+"exTr": "Şirketten bir {armağan} aldık.",
+"ex2": "Es un obsequio para los clientes.",
+"ex2Tr": "Müşterilere {hediye}.",
+"usage": "Eş anlamlı: el regalo, el presente. Resmî dildedir; fiil obsequiar."
+},
+{
+"en": "el presente",
+"tr": "şimdiki zaman; hediye (resmî)",
+"type": "isim · eril",
+"level": "B1",
+"ex": "Vive el presente.",
+"exTr": "{Anı} yaşa.",
+"ex2": "Le entregó un presente.",
+"ex2Tr": "Ona bir {hediye} verdi.",
+"usage": "Eş anlamlı: el regalo, el obsequio. Hediye anlamı resmî ve eskicedir."
+},
+{
+"en": "la ocurrencia",
+"tr": "ani fikir, espri",
+"type": "isim · dişil",
+"level": "B2",
+"ex": "¡Qué ocurrencia tan buena!",
+"exTr": "Ne güzel bir {fikir}!",
+"ex2": "Tiene unas ocurrencias muy graciosas.",
+"ex2Tr": "Çok komik {espirileri} var.",
+"usage": "Eş anlamlı: la idea, el pensamiento. Aklına gelmek ocurrirse."
+},
+{
+"en": "esencial",
+"tr": "temel, vazgeçilmez",
+"type": "sıfat",
+"level": "B1",
+"ex": "El agua es esencial para la vida.",
+"exTr": "Su yaşam için {vazgeçilmezdir}.",
+"ex2": "Lo esencial es la salud.",
+"ex2Tr": "{Önemli olan} sağlık.",
+"usage": "Eş anlamlı: importante, relevante, fundamental. Öz la esencia."
+},
+{
+"en": "cautivador / cautivadora",
+"tr": "büyüleyici",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tiene una sonrisa cautivadora.",
+"exTr": "{Büyüleyici} bir gülüşü var.",
+"ex2": "Es una historia cautivadora.",
+"ex2Tr": "{Sürükleyici} bir hikâye.",
+"usage": "Eş anlamlı: interesante, fascinante, atractivo / atractiva. Büyülemek cautivar."
+},
+{
+"en": "monótono / monótona",
+"tr": "tekdüze",
+"type": "sıfat",
+"level": "B2",
+"ex": "Mi trabajo es muy monótono.",
+"exTr": "İşim çok {tekdüze}.",
+"ex2": "Habla con una voz monótona.",
+"ex2Tr": "{Tekdüze} bir sesle konuşuyor.",
+"usage": "Eş anlamlı: aburrido / aburrida, tedioso / tediosa. Tekdüzelik la monotonía."
+},
+{
+"en": "tedioso / tediosa",
+"tr": "usandırıcı, bıktırıcı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Rellenar formularios es tedioso.",
+"exTr": "Form doldurmak {bıktırıcı}.",
+"ex2": "Fue una reunión tediosa.",
+"ex2Tr": "{Usandırıcı} bir toplantıydı.",
+"usage": "Eş anlamlı: aburrido / aburrida, monótono / monótona, pesado / pesada. Can sıkıntısı el tedio."
+},
+{
+"en": "insólito / insólita",
+"tr": "alışılmadık, görülmemiş",
+"type": "sıfat",
+"level": "C1",
+"ex": "Fue un caso insólito.",
+"exTr": "{Görülmemiş} bir vakaydı.",
+"ex2": "Nevó en agosto, algo insólito.",
+"ex2Tr": "Ağustosta kar yağdı, {alışılmadık} bir şey.",
+"usage": "Eş anlamlı: raro / rara, extraño / extraña, extraordinario / extraordinaria."
+},
+{
+"en": "inseguro / insegura",
+"tr": "güvensiz; kendinden emin olmayan",
+"type": "sıfat",
+"level": "B1",
+"ex": "Este barrio es inseguro de noche.",
+"exTr": "Bu mahalle geceleri {güvensiz}.",
+"ex2": "Es una persona muy insegura.",
+"ex2Tr": "Kendine {güveni olmayan} biri.",
+"usage": "Eş anlamlı: peligroso / peligrosa, arriesgado / arriesgada. Zıttı seguro / segura."
+},
+{
+"en": "protegido / protegida",
+"tr": "korunan, korumalı",
+"type": "sıfat",
+"level": "B1",
+"ex": "Es una especie protegida.",
+"exTr": "{Koruma altındaki} bir tür.",
+"ex2": "Aquí estás protegido de la lluvia.",
+"ex2Tr": "Burada yağmurdan {korunursun}.",
+"usage": "Eş anlamlı: seguro / segura, fiable. Korumak proteger."
+},
+{
+"en": "acertado / acertada",
+"tr": "isabetli, doğru",
+"type": "sıfat",
+"level": "B2",
+"ex": "Fue una decisión acertada.",
+"exTr": "{İsabetli} bir karardı.",
+"ex2": "Tu respuesta es acertada.",
+"ex2Tr": "Cevabın {doğru}.",
+"usage": "Eş anlamlı: correcto / correcta, exacto / exacta, preciso / precisa. Tutturmak acertar."
+},
+{
+"en": "erróneo / errónea",
+"tr": "hatalı, yanlış",
+"type": "sıfat",
+"level": "B2",
+"ex": "Esa información es errónea.",
+"exTr": "O bilgi {yanlış}.",
+"ex2": "Tomó una decisión errónea.",
+"ex2Tr": "{Hatalı} bir karar verdi.",
+"usage": "Eş anlamlı: equivocado / equivocada, incorrecto / incorrecta, falso / falsa. Hata el error."
+},
+{
+"en": "célebre",
+"tr": "ünlü, meşhur",
+"type": "sıfat",
+"level": "B2",
+"ex": "Es un pintor célebre.",
+"exTr": "{Ünlü} bir ressam.",
+"ex2": "Pronunció una frase célebre.",
+"ex2Tr": "{Meşhur} bir söz söyledi.",
+"usage": "Eş anlamlı: famoso / famosa, conocido / conocida, popular. Ünlü kişi la celebridad."
+},
+{
+"en": "calmado / calmada",
+"tr": "sakin",
+"type": "sıfat",
+"level": "B1",
+"ex": "El mar está calmado.",
+"exTr": "Deniz {sakin}.",
+"ex2": "Se mantuvo calmada durante la crisis.",
+"ex2Tr": "Kriz boyunca {sakin} kaldı.",
+"usage": "Eş anlamlı: tranquilo / tranquila, sereno / serena, pacífico / pacífica. Sakinleştirmek calmar."
+},
+{
+"en": "sereno / serena",
+"tr": "dingin, soğukkanlı",
+"type": "sıfat",
+"level": "B2",
+"ex": "Tiene un carácter sereno.",
+"exTr": "{Dingin} bir yapısı var.",
+"ex2": "El cielo está sereno.",
+"ex2Tr": "Gökyüzü {açık}.",
+"usage": "Eş anlamlı: tranquilo / tranquila, calmado / calmada. Dinginlik la serenidad."
+},
+{
+"en": "escandaloso / escandalosa",
+"tr": "gürültülü; skandal yaratan",
+"type": "sıfat",
+"level": "B2",
+"ex": "Los vecinos son muy escandalosos.",
+"exTr": "Komşular çok {gürültücü}.",
+"ex2": "Es un precio escandaloso.",
+"ex2Tr": "{Akıl almaz} bir fiyat.",
+"usage": "Eş anlamlı: ruidoso / ruidosa, bullicioso / bulliciosa. Skandal el escándalo."
+},
+{
+"en": "bullicioso / bulliciosa",
+"tr": "hareketli, cıvıl cıvıl",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un mercado muy bullicioso.",
+"exTr": "Çok {hareketli} bir pazar.",
+"ex2": "Vivimos en una calle bulliciosa.",
+"ex2Tr": "{Kalabalık ve gürültülü} bir sokakta oturuyoruz.",
+"usage": "Eş anlamlı: ruidoso / ruidosa, escandaloso / escandalosa. Uğultu el bullicio."
+},
+{
+"en": "desprendido / desprendida",
+"tr": "eli açık, çıkarsız",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es muy desprendido con su dinero.",
+"exTr": "Parası konusunda çok {eli açık}.",
+"ex2": "Tiene una actitud desprendida.",
+"ex2Tr": "{Çıkarsız} bir tavrı var.",
+"usage": "Eş anlamlı: generoso / generosa, altruista, espléndido / espléndida. Kopmak desprenderse."
+},
+{
+"en": "altruista",
+"tr": "özgeci, fedakâr",
+"type": "sıfat",
+"level": "C1",
+"ex": "Hizo un gesto altruista.",
+"exTr": "{Fedakâr} bir davranışta bulundu.",
+"ex2": "Es una persona altruista.",
+"ex2Tr": "{Özgeci} biri.",
+"usage": "Eş anlamlı: generoso / generosa, desprendido / desprendida. Özgecilik el altruismo."
+},
+{
+"en": "espléndido / espléndida",
+"tr": "muhteşem; cömert",
+"type": "sıfat",
+"level": "B2",
+"ex": "Hace un día espléndido.",
+"exTr": "{Muhteşem} bir gün.",
+"ex2": "Mi abuelo era muy espléndido con nosotros.",
+"ex2Tr": "Dedem bize karşı çok {cömertti}.",
+"usage": "Eş anlamlı: generoso / generosa, desprendido / desprendida. İkinci anlam İspanya'da yaygın."
+},
+{
+"en": "tacaño / tacaña",
+"tr": "cimri",
+"type": "sıfat",
+"level": "B1",
+"ex": "No seas tacaño y paga la cena.",
+"exTr": "{Cimrilik} etme de yemeği öde.",
+"ex2": "Es la persona más tacaña que conozco.",
+"ex2Tr": "Tanıdığım en {cimri} kişi.",
+"usage": "Eş anlamlı: mezquino / mezquina, avaro / avara, rácano / rácana. Zıttı generoso / generosa."
+},
+{
+"en": "mezquino / mezquina",
+"tr": "pinti; bayağı, küçük hesaplı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Fue un comentario mezquino.",
+"exTr": "{Küçük hesaplı} bir yorumdu.",
+"ex2": "No seas mezquino con las propinas.",
+"ex2Tr": "Bahşişte {pintilik} etme.",
+"usage": "Eş anlamlı: tacaño / tacaña, avaro / avara. Cami la mezquita (ilgisiz)."
+},
+{
+"en": "avaro / avara",
+"tr": "açgözlü, hasis",
+"type": "sıfat",
+"level": "C1",
+"ex": "Era un hombre avaro.",
+"exTr": "{Hasis} bir adamdı.",
+"ex2": "El avaro guardaba todo su oro.",
+"ex2Tr": "{Hasis} adam bütün altınını saklıyordu.",
+"usage": "Eş anlamlı: tacaño / tacaña, mezquino / mezquina. Hırs la avaricia."
+},
+{
+"en": "rácano / rácana",
+"tr": "cimri (gündelik, İspanya)",
+"type": "sıfat",
+"level": "B2",
+"ex": "Mi jefe es un rácano.",
+"exTr": "Patronum {cimrinin teki}.",
+"ex2": "No seas rácana con la comida.",
+"ex2Tr": "Yemekte {cimrilik} etme.",
+"usage": "Eş anlamlı: tacaño / tacaña, mezquino / mezquina. Gündelik İspanya dilidir."
+},
+{
+"en": "audaz",
+"tr": "cüretkâr, gözü pek",
+"type": "sıfat",
+"level": "C1",
+"ex": "Fue una decisión audaz.",
+"exTr": "{Cüretkâr} bir karardı.",
+"ex2": "Es un piloto audaz.",
+"ex2Tr": "{Gözü pek} bir pilot.",
+"usage": "Eş anlamlı: valiente, atrevido / atrevida, intrépido / intrépida. Cüret la audacia."
+},
+{
+"en": "intrépido / intrépida",
+"tr": "korkusuz, yılmaz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Era un explorador intrépido.",
+"exTr": "{Korkusuz} bir kâşifti.",
+"ex2": "Una periodista intrépida destapó el caso.",
+"ex2Tr": "{Yılmaz} bir gazeteci olayı ortaya çıkardı.",
+"usage": "Eş anlamlı: valiente, audaz, atrevido / atrevida."
+},
+{
+"en": "cobarde",
+"tr": "korkak",
+"type": "sıfat",
+"level": "B1",
+"ex": "No seas cobarde.",
+"exTr": "{Korkak} olma.",
+"ex2": "Fue un ataque cobarde.",
+"ex2Tr": "{Alçakça} bir saldırıydı.",
+"usage": "Eş anlamlı: temeroso / temerosa, miedoso / miedosa. Korkaklık la cobardía. Zıttı valiente."
+},
+{
+"en": "temeroso / temerosa",
+"tr": "ürkek, korku dolu",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un niño temeroso.",
+"exTr": "{Ürkek} bir çocuk.",
+"ex2": "Esperaba temerosa la respuesta.",
+"ex2Tr": "Cevabı {korku içinde} bekliyordu.",
+"usage": "Eş anlamlı: cobarde, miedoso / miedosa. Korku el temor."
+},
+{
+"en": "miedoso / miedosa",
+"tr": "korkak, ödlek",
+"type": "sıfat",
+"level": "B1",
+"ex": "Mi perro es muy miedoso.",
+"exTr": "Köpeğim çok {korkak}.",
+"ex2": "No seas miedosa, el agua no está fría.",
+"ex2Tr": "{Korkak} olma, su soğuk değil.",
+"usage": "Eş anlamlı: cobarde, temeroso / temerosa. Korku el miedo."
+},
+{
+"en": "semejante",
+"tr": "benzer; böyle bir",
+"type": "sıfat",
+"level": "B2",
+"ex": "Tienen gustos semejantes.",
+"exTr": "{Benzer} zevkleri var.",
+"ex2": "Nunca he visto semejante desastre.",
+"ex2Tr": "Hiç {böyle bir} felaket görmedim.",
+"usage": "Eş anlamlı: igual, idéntico / idéntica, similar. İsim olarak hemcins: nuestros semejantes."
+},
+{
+"en": "manifiesto / manifiesta",
+"tr": "açık, belirgin",
+"type": "sıfat",
+"level": "C1",
+"ex": "Hay un interés manifiesto.",
+"exTr": "{Açık} bir ilgi var.",
+"ex2": "Su enfado era manifiesto.",
+"ex2Tr": "Öfkesi {belliydi}.",
+"usage": "Eş anlamlı: claro / clara, evidente, obvio / obvia. Poner de manifiesto = ortaya koymak; isim el manifiesto = bildiri."
+},
+{
+"en": "diáfano / diáfana",
+"tr": "berrak; apaçık",
+"type": "sıfat",
+"level": "C1",
+"ex": "El agua era diáfana.",
+"exTr": "Su {berraktı}.",
+"ex2": "Su explicación fue diáfana.",
+"ex2Tr": "Açıklaması {apaçıktı}.",
+"usage": "Eş anlamlı: claro / clara, inequívoco / inequívoca. Edebî ve resmî dildedir."
+},
+{
+"en": "inequívoco / inequívoca",
+"tr": "şüphe götürmez, kesin",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es una señal inequívoca de cambio.",
+"exTr": "Değişimin {şüphe götürmez} bir işareti.",
+"ex2": "Dio una respuesta inequívoca.",
+"ex2Tr": "{Kesin} bir cevap verdi.",
+"usage": "Eş anlamlı: claro / clara, evidente, diáfano / diáfana. Hata yapmak equivocarse."
+},
+{
+"en": "clandestino / clandestina",
+"tr": "gizli, kaçak",
+"type": "sıfat",
+"level": "C1",
+"ex": "Descubrieron un laboratorio clandestino.",
+"exTr": "{Kaçak} bir laboratuvar ortaya çıkardılar.",
+"ex2": "Mantenían una relación clandestina.",
+"ex2Tr": "{Gizli} bir ilişkileri vardı.",
+"usage": "Eş anlamlı: secreto / secreta, oculto / oculta, confidencial. Genellikle yasa dışı olan."
+},
+{
+"en": "confidencial",
+"tr": "gizli, mahrem",
+"type": "sıfat",
+"level": "B2",
+"ex": "Esta información es confidencial.",
+"exTr": "Bu bilgi {gizli}.",
+"ex2": "Recibió un documento confidencial.",
+"ex2Tr": "{Gizli} bir belge aldı.",
+"usage": "Eş anlamlı: secreto / secreta, oculto / oculta. Sır la confidencia."
+},
+{
+"en": "tratar de",
+"tr": "-meye çalışmak",
+"type": "fiil öbeği",
+"level": "B1",
+"ex": "Trato de dormir ocho horas.",
+"exTr": "Sekiz saat {uyumaya çalışıyorum}.",
+"ex2": "Traté de llamarte, pero no contestabas.",
+"ex2Tr": "Seni {aramaya çalıştım} ama açmadın.",
+"usage": "Eş anlamlı: intentar, procurar. Tratar tek başına = davranmak; tratarse de = söz konusu olmak."
+},
+{
+"en": "procurar",
+"tr": "gayret etmek, -meye özen göstermek",
+"type": "fiil",
+"level": "B2",
+"ex": "Procura llegar a tiempo.",
+"exTr": "Zamanında gelmeye {gayret et}.",
+"ex2": "Procuro no comer azúcar.",
+"ex2Tr": "Şeker yememeye {özen gösteriyorum}.",
+"usage": "Eş anlamlı: intentar, tratar de. Sağlamak anlamı da var: procurar alimento."
+},
+{
+"en": "perfeccionar",
+"tr": "mükemmelleştirmek, ilerletmek",
+"type": "fiil",
+"level": "B2",
+"ex": "Quiero perfeccionar mi español.",
+"exTr": "İspanyolcamı {ilerletmek} istiyorum.",
+"ex2": "Perfeccionaron el diseño.",
+"ex2Tr": "Tasarımı {mükemmelleştirdiler}.",
+"usage": "Eş anlamlı: mejorar, optimizar, progresar. Mükemmellik la perfección."
+},
+{
+"en": "optimizar",
+"tr": "en iyi hâle getirmek, optimize etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que optimizar los recursos.",
+"exTr": "Kaynakları {en verimli şekilde kullanmak} gerek.",
+"ex2": "Optimizamos la web para móviles.",
+"ex2Tr": "Siteyi mobil için {optimize ettik}.",
+"usage": "Eş anlamlı: mejorar, perfeccionar. En iyi óptimo / óptima."
+},
+{
+"en": "progresar",
+"tr": "ilerlemek, gelişmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Mi hijo progresa en matemáticas.",
+"exTr": "Oğlum matematikte {ilerliyor}.",
+"ex2": "La ciencia ha progresado mucho.",
+"ex2Tr": "Bilim çok {ilerledi}.",
+"usage": "Eş anlamlı: mejorar, perfeccionar, avanzar. İlerleme el progreso."
+},
+{
+"en": "incrementar",
+"tr": "artırmak",
+"type": "fiil",
+"level": "B2",
+"ex": "La empresa incrementó sus ventas.",
+"exTr": "Şirket satışlarını {artırdı}.",
+"ex2": "Hay que incrementar la seguridad.",
+"ex2Tr": "Güvenliği {artırmak} gerek.",
+"usage": "Eş anlamlı: aumentar, crecer, elevarse. Artış el incremento."
+},
+{
+"en": "elevarse",
+"tr": "yükselmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Los precios suelen elevarse en verano.",
+"exTr": "Fiyatlar yazın genellikle {yükselir}.",
+"ex2": "El edificio se eleva sobre la ciudad.",
+"ex2Tr": "Bina şehrin üzerinde {yükseliyor}.",
+"usage": "Eş anlamlı: aumentar, crecer, incrementar. Asansör el elevador (Amerika)."
+},
+{
+"en": "decrecer",
+"tr": "azalmak",
+"type": "fiil",
+"level": "C1",
+"ex": "La población decrece cada año.",
+"exTr": "Nüfus her yıl {azalıyor}.",
+"ex2": "El interés fue decreciendo.",
+"ex2Tr": "İlgi giderek {azaldı}.",
+"usage": "Eş anlamlı: disminuir, reducir, bajar. Zıttı crecer. c → zc: decrezco."
+},
+{
+"en": "alterar",
+"tr": "değiştirmek; bozmak",
+"type": "fiil",
+"level": "B2",
+"ex": "No alteres el orden de los documentos.",
+"exTr": "Belgelerin sırasını {değiştirme}.",
+"ex2": "La noticia lo alteró mucho.",
+"ex2Tr": "Haber onu çok {sarstı}.",
+"usage": "Eş anlamlı: cambiar, modificar, transformar. Değişiklik la alteración."
+},
+{
+"en": "escoger",
+"tr": "seçmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Escoge el color que más te guste.",
+"exTr": "En sevdiğin rengi {seç}.",
+"ex2": "Escogimos este hotel por la piscina.",
+"ex2Tr": "Havuzu yüzünden bu oteli {seçtik}.",
+"usage": "Eş anlamlı: elegir, seleccionar, optar. g → j: escojo."
+},
+{
+"en": "detallar",
+"tr": "ayrıntılandırmak",
+"type": "fiil",
+"level": "B2",
+"ex": "Detalla los gastos en la factura.",
+"exTr": "Masrafları faturada {ayrıntılı yaz}.",
+"ex2": "El informe detalla las causas.",
+"ex2Tr": "Rapor nedenleri {ayrıntılı anlatıyor}.",
+"usage": "Eş anlamlı: explicar, aclarar, exponer. Ayrıntı el detalle."
+},
+{
+"en": "exhibir",
+"tr": "sergilemek",
+"type": "fiil",
+"level": "B2",
+"ex": "El museo exhibe obras de Goya.",
+"exTr": "Müze Goya'nın eserlerini {sergiliyor}.",
+"ex2": "Le gusta exhibir su coche nuevo.",
+"ex2Tr": "Yeni arabasını {gösterip hava atmayı} seviyor.",
+"usage": "Eş anlamlı: mostrar, enseñar, demostrar. Sergi la exhibición."
+},
+{
+"en": "camuflar",
+"tr": "kamufle etmek, gizlemek",
+"type": "fiil",
+"level": "C1",
+"ex": "El soldado camufló su posición.",
+"exTr": "Asker mevzisini {kamufle etti}.",
+"ex2": "Intentó camuflar su nerviosismo.",
+"ex2Tr": "Sinirliliğini {gizlemeye} çalıştı.",
+"usage": "Eş anlamlı: esconder, ocultar, encubrir. Kamuflaj el camuflaje."
+},
+{
+"en": "encubrir",
+"tr": "örtbas etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Intentaron encubrir el escándalo.",
+"exTr": "Skandalı {örtbas etmeye} çalıştılar.",
+"ex2": "Lo acusaron de encubrir a un ladrón.",
+"ex2Tr": "Bir hırsızı {kollamakla} suçlandı.",
+"usage": "Eş anlamlı: esconder, ocultar, camuflar. Örtbas el encubrimiento."
+},
+{
+"en": "consentir",
+"tr": "razı olmak; şımartmak",
+"type": "fiil",
+"level": "C1",
+"ex": "No voy a consentir esa falta de respeto.",
+"exTr": "Bu saygısızlığa {göz yummayacağım}.",
+"ex2": "Sus abuelos lo consienten demasiado.",
+"ex2Tr": "Dedesiyle ninesi onu çok {şımartıyor}.",
+"usage": "Eş anlamlı: permitir, autorizar, dejar. Rıza el consentimiento. e → ie: consiento."
+},
+{
+"en": "impedir",
+"tr": "engellemek, önlemek",
+"type": "fiil",
+"level": "B2",
+"ex": "La lluvia nos impidió salir.",
+"exTr": "Yağmur çıkmamızı {engelledi}.",
+"ex2": "Hay que impedir que se repita.",
+"ex2Tr": "Tekrarlanmasını {önlemek} gerek.",
+"usage": "Eş anlamlı: prohibir, obstaculizar, entorpecer. e → i: impido. Engel el impedimento."
+},
+{
+"en": "vetar",
+"tr": "veto etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "El presidente vetó la ley.",
+"exTr": "Cumhurbaşkanı yasayı {veto etti}.",
+"ex2": "Le vetaron la entrada al club.",
+"ex2Tr": "Kulübe girişi {yasaklandı}.",
+"usage": "Eş anlamlı: prohibir, impedir, restringir. Veto el veto."
+},
+{
+"en": "denegar",
+"tr": "reddetmek (resmî)",
+"type": "fiil",
+"level": "C1",
+"ex": "Le denegaron el visado.",
+"exTr": "Vizesi {reddedildi}.",
+"ex2": "El juez denegó la petición.",
+"ex2Tr": "Hâkim talebi {reddetti}.",
+"usage": "Eş anlamlı: rechazar, negar, rehusar. e → ie: deniega."
+},
+{
+"en": "rehusar",
+"tr": "geri çevirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Rehusó la invitación con educación.",
+"exTr": "Daveti kibarca {geri çevirdi}.",
+"ex2": "Rehúsa hablar con la prensa.",
+"ex2Tr": "Basınla konuşmayı {reddediyor}.",
+"usage": "Eş anlamlı: rechazar, negar, denegar. Vurgulu biçim: rehúso."
+},
+{
+"en": "acordarse",
+"tr": "hatırlamak",
+"type": "fiil",
+"level": "A2",
+"ex": "Es difícil acordarse de todo.",
+"exTr": "Her şeyi {hatırlamak} zor.",
+"ex2": "No me acuerdo de su nombre.",
+"ex2Tr": "Adını {hatırlamıyorum}.",
+"usage": "Eş anlamlı: recordar, rememorar. de edatıyla: acordarse de algo. o → ue: me acuerdo."
+},
+{
+"en": "rememorar",
+"tr": "anmak, yâd etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Rememoramos los viejos tiempos.",
+"exTr": "Eski günleri {yâd ettik}.",
+"ex2": "Le gusta rememorar su infancia.",
+"ex2Tr": "Çocukluğunu {anmayı} seviyor.",
+"usage": "Eş anlamlı: recordar, acordarse. Edebî dildedir."
+},
+{
+"en": "omitir",
+"tr": "atlamak, söylememek",
+"type": "fiil",
+"level": "B2",
+"ex": "Omitió algunos detalles importantes.",
+"exTr": "Bazı önemli ayrıntıları {atladı}.",
+"ex2": "No omitas ningún dato.",
+"ex2Tr": "Hiçbir bilgiyi {atlama}.",
+"usage": "Eş anlamlı: olvidar, descuidar, pasar por alto. İhmal la omisión."
+},
+{
+"en": "inquietarse",
+"tr": "tedirgin olmak",
+"type": "fiil",
+"level": "C1",
+"ex": "No hay motivo para inquietarse.",
+"exTr": "{Tedirgin olmaya} gerek yok.",
+"ex2": "Se inquietó al no recibir noticias.",
+"ex2Tr": "Haber alamayınca {tedirgin oldu}.",
+"usage": "Eş anlamlı: preocuparse, angustiarse. Tedirgin inquieto / inquieta."
+},
+{
+"en": "angustiarse",
+"tr": "kaygıya kapılmak, bunalmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Es normal angustiarse antes de un examen.",
+"exTr": "Sınavdan önce {kaygıya kapılmak} normal.",
+"ex2": "No te angusties por eso.",
+"ex2Tr": "Bunun için {kendini yiyip bitirme}.",
+"usage": "Eş anlamlı: preocuparse, inquietarse. Bunalım la angustia."
+},
+{
+"en": "sorprenderse",
+"tr": "şaşırmak",
+"type": "fiil",
+"level": "B1",
+"ex": "Es fácil sorprenderse en esta ciudad.",
+"exTr": "Bu şehirde {şaşırmak} kolay.",
+"ex2": "No te sorprendas si llega tarde.",
+"ex2Tr": "Geç gelirse {şaşırma}.",
+"usage": "Eş anlamlı: asombrarse, admirarse. Şaşırtmak sorprender; sürpriz la sorpresa."
+},
+{
+"en": "asombrarse",
+"tr": "hayret etmek",
+"type": "fiil",
+"level": "B2",
+"ex": "Es imposible no asombrarse ante tanta belleza.",
+"exTr": "Bunca güzellik karşısında {hayret etmemek} imkânsız.",
+"ex2": "Me asombra tu paciencia.",
+"ex2Tr": "Sabrın beni {hayrete düşürüyor}.",
+"usage": "Eş anlamlı: sorprenderse, admirarse. Hayret el asombro."
+},
+{
+"en": "admirarse",
+"tr": "şaşakalmak, hayran kalmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Es difícil no admirarse de su talento.",
+"exTr": "Yeteneğine {hayran kalmamak} zor.",
+"ex2": "Todos se admiraron al oír la noticia.",
+"ex2Tr": "Haberi duyunca herkes {şaşakaldı}.",
+"usage": "Eş anlamlı: sorprenderse, asombrarse. Hayranlık duymak admirar."
+},
+{
+"en": "solucionar",
+"tr": "çözmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Tenemos que solucionar este problema.",
+"exTr": "Bu sorunu {çözmeliyiz}.",
+"ex2": "Ya está solucionado.",
+"ex2Tr": "Çoktan {çözüldü}.",
+"usage": "Eş anlamlı: resolver, arreglar, solventar. Çözüm la solución."
+},
+{
+"en": "solventar",
+"tr": "halletmek; ödemek",
+"type": "fiil",
+"level": "C1",
+"ex": "Solventamos el problema en una hora.",
+"exTr": "Sorunu bir saatte {hallettik}.",
+"ex2": "Tiene que solventar sus deudas.",
+"ex2Tr": "Borçlarını {kapatması} gerek.",
+"usage": "Eş anlamlı: resolver, solucionar, arreglar. Ödeme gücü olan solvente."
+},
+{
+"en": "formar",
+"tr": "oluşturmak; yetiştirmek",
+"type": "fiil",
+"level": "B1",
+"ex": "Formaron un equipo nuevo.",
+"exTr": "Yeni bir ekip {oluşturdular}.",
+"ex2": "La universidad forma a buenos médicos.",
+"ex2Tr": "Üniversite iyi doktorlar {yetiştiriyor}.",
+"usage": "Eş anlamlı: crear, producir, generar. Eğitim la formación."
+},
+{
+"en": "la meta",
+"tr": "hedef; bitiş çizgisi",
+"type": "isim · dişil",
+"level": "B1",
+"ex": "Mi meta es aprobar el examen.",
+"exTr": "{Hedefim} sınavı geçmek.",
+"ex2": "El corredor cruzó la meta.",
+"ex2Tr": "Koşucu {bitiş çizgisini} geçti.",
+"usage": "Eş anlamlı: el objetivo, el propósito, la finalidad."
+},
+{
+"en": "la finalidad",
+"tr": "amaç, gaye",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "¿Cuál es la finalidad de este proyecto?",
+"exTr": "Bu projenin {amacı} ne?",
+"ex2": "Lo hizo con la finalidad de ayudar.",
+"ex2Tr": "Yardım etme {amacıyla} yaptı.",
+"usage": "Eş anlamlı: el objetivo, la meta, el propósito. Resmî dildedir."
+},
+{
+"en": "el desenlace",
+"tr": "son, sonuç (olay, hikâye)",
+"type": "isim · eril",
+"level": "C1",
+"ex": "La película tiene un desenlace inesperado.",
+"exTr": "Filmin beklenmedik bir {sonu} var.",
+"ex2": "Esperamos el desenlace de la negociación.",
+"ex2Tr": "Müzakerenin {sonucunu} bekliyoruz.",
+"usage": "Eş anlamlı: el resultado, la consecuencia, el efecto."
+},
+{
+"en": "la coyuntura",
+"tr": "konjonktür, durum",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "La coyuntura económica es difícil.",
+"exTr": "Ekonomik {konjonktür} zor.",
+"ex2": "Aprovechó la coyuntura para invertir.",
+"ex2Tr": "{Durumu} fırsat bilip yatırım yaptı.",
+"usage": "Eş anlamlı: la oportunidad, la ocasión, la posibilidad. Eklem anlamı da var."
+},
+{
+"en": "la equivocación",
+"tr": "yanlışlık, hata",
+"type": "isim · dişil",
+"level": "B2",
+"ex": "Fue una equivocación mía.",
+"exTr": "Benim {hatamdı}.",
+"ex2": "Por equivocación tomé tu paraguas.",
+"ex2Tr": "{Yanlışlıkla} senin şemsiyeni aldım.",
+"usage": "Eş anlamlı: el error, el fallo, el defecto. Yanılmak equivocarse."
+},
+{
+"en": "el provecho",
+"tr": "fayda, yarar",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Sacó provecho de la experiencia.",
+"exTr": "Deneyimden {fayda sağladı}.",
+"ex2": "¡Buen provecho!",
+"ex2Tr": "{Afiyet olsun}!",
+"usage": "Eş anlamlı: la ventaja, el beneficio, la utilidad. Faydalı provechoso / provechosa."
+},
+{
+"en": "la utilidad",
+"tr": "fayda, yarar",
+"type": "isim · dişil",
+"level": "B2",
+"ex": "Este aparato tiene mucha utilidad.",
+"exTr": "Bu aletin çok {faydası} var.",
+"ex2": "No le veo la utilidad.",
+"ex2Tr": "{Yararını} göremiyorum.",
+"usage": "Eş anlamlı: la ventaja, el beneficio, el provecho. Faydalı útil."
+},
+{
+"en": "la desventaja",
+"tr": "dezavantaj",
+"type": "isim · dişil",
+"level": "B1",
+"ex": "Vivir lejos tiene sus desventajas.",
+"exTr": "Uzakta oturmanın {dezavantajları} var.",
+"ex2": "Están en desventaja.",
+"ex2Tr": "{Dezavantajlı} durumdalar.",
+"usage": "Eş anlamlı: el inconveniente, el perjuicio, el contra. Zıttı la ventaja."
+},
+{
+"en": "el inconveniente",
+"tr": "sakınca, sorun",
+"type": "isim · eril",
+"level": "B2",
+"ex": "No hay ningún inconveniente.",
+"exTr": "Hiçbir {sakıncası} yok.",
+"ex2": "El único inconveniente es el precio.",
+"ex2Tr": "Tek {sorun} fiyat.",
+"usage": "Eş anlamlı: la desventaja, el perjuicio. Sıfat olarak uygunsuz."
+},
+{
+"en": "el perjuicio",
+"tr": "zarar",
+"type": "isim · eril",
+"level": "C1",
+"ex": "La sequía causó graves perjuicios.",
+"exTr": "Kuraklık ciddi {zararlara} yol açtı.",
+"ex2": "Sin perjuicio de lo anterior...",
+"ex2Tr": "Yukarıdakine {halel gelmeksizin}...",
+"usage": "Eş anlamlı: la desventaja, el inconveniente. Zarar vermek perjudicar; önyargı el prejuicio."
+},
+{
+"en": "la colectividad",
+"tr": "topluluk, kolektif",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Trabaja por el bien de la colectividad.",
+"exTr": "{Toplumun} yararı için çalışıyor.",
+"ex2": "La colectividad turca de Madrid.",
+"ex2Tr": "Madrid'deki Türk {topluluğu}.",
+"usage": "Eş anlamlı: la sociedad, la comunidad, la población. Ortak colectivo / colectiva."
+},
+{
+"en": "el entorno",
+"tr": "çevre, ortam",
+"type": "isim · eril",
+"level": "B2",
+"ex": "Crecí en un entorno rural.",
+"exTr": "Kırsal bir {çevrede} büyüdüm.",
+"ex2": "Su entorno familiar lo apoya.",
+"ex2Tr": "Aile {çevresi} onu destekliyor.",
+"usage": "Eş anlamlı: el ambiente, el medio, la atmósfera."
+},
+{
+"en": "la atmósfera",
+"tr": "atmosfer; hava, ortam",
+"type": "isim · dişil",
+"level": "B2",
+"ex": "La atmósfera de la Tierra protege la vida.",
+"exTr": "Dünya'nın {atmosferi} yaşamı korur.",
+"ex2": "Había una atmósfera muy tensa.",
+"ex2Tr": "Çok gergin bir {hava} vardı.",
+"usage": "Eş anlamlı: el ambiente, el entorno, el medio."
+},
+{
+"en": "el pacto",
+"tr": "pakt, antlaşma",
+"type": "isim · eril",
+"level": "B2",
+"ex": "Firmaron un pacto de no agresión.",
+"exTr": "Saldırmazlık {paktı} imzaladılar.",
+"ex2": "Hicimos un pacto de silencio.",
+"ex2Tr": "Susma {anlaşması} yaptık.",
+"usage": "Eş anlamlı: el acuerdo, el convenio, el trato. Anlaşmak pactar."
+},
+{
+"en": "el convenio",
+"tr": "sözleşme, protokol",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Los sindicatos firmaron el convenio colectivo.",
+"exTr": "Sendikalar toplu {sözleşmeyi} imzaladı.",
+"ex2": "Hay un convenio entre las dos universidades.",
+"ex2Tr": "İki üniversite arasında bir {protokol} var.",
+"usage": "Eş anlamlı: el acuerdo, el pacto, el trato. Uygun conveniente."
+},
+{
+"en": "la destreza",
+"tr": "beceri, ustalık",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Maneja el cuchillo con destreza.",
+"exTr": "Bıçağı {ustalıkla} kullanıyor.",
+"ex2": "Este juego requiere destreza.",
+"ex2Tr": "Bu oyun {beceri} gerektirir.",
+"usage": "Eş anlamlı: la habilidad, la capacidad, el talento. Usta diestro / diestra."
+},
+{
+"en": "el dato",
+"tr": "veri, bilgi",
+"type": "isim · eril",
+"level": "B1",
+"ex": "Necesito tus datos personales.",
+"exTr": "Kişisel {bilgilerin} lazım.",
+"ex2": "Los datos muestran una mejora.",
+"ex2Tr": "{Veriler} bir iyileşme gösteriyor.",
+"usage": "Eş anlamlı: la información, el conocimiento. Veri tabanı la base de datos."
+},
+{
+"en": "ineludible",
+"tr": "kaçınılmaz, atlanamaz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es una cita ineludible.",
+"exTr": "{Kaçırılamaz} bir randevu.",
+"ex2": "Tenemos una responsabilidad ineludible.",
+"ex2Tr": "{Kaçınılmaz} bir sorumluluğumuz var.",
+"usage": "Eş anlamlı: inevitable, inexorable, forzoso / forzosa. Kaçınmak eludir."
+},
+{
+"en": "inexorable",
+"tr": "durdurulamaz, amansız",
+"type": "sıfat",
+"level": "C1",
+"ex": "El paso inexorable del tiempo.",
+"exTr": "Zamanın {durdurulamaz} akışı.",
+"ex2": "Fue un juez inexorable.",
+"ex2Tr": "{Amansız} bir hâkimdi.",
+"usage": "Eş anlamlı: inevitable, ineludible, forzoso / forzosa. Yazınsal dildedir."
+},
+{
+"en": "forzoso / forzosa",
+"tr": "zorunlu, mecburi",
+"type": "sıfat",
+"level": "C1",
+"ex": "El avión hizo un aterrizaje forzoso.",
+"exTr": "Uçak {zorunlu} iniş yaptı.",
+"ex2": "Es forzoso cumplir las normas.",
+"ex2Tr": "Kurallara uymak {zorunlu}.",
+"usage": "Eş anlamlı: inevitable, ineludible, obligatorio / obligatoria. Zorlamak forzar."
+},
+{
+"en": "efímero / efímera",
+"tr": "geçici, kısa ömürlü",
+"type": "sıfat",
+"level": "C1",
+"ex": "La fama es efímera.",
+"exTr": "Şöhret {geçicidir}.",
+"ex2": "Fue un amor efímero.",
+"ex2Tr": "{Kısa ömürlü} bir aşktı.",
+"usage": "Eş anlamlı: temporal, transitorio / transitoria, fugaz. Zıttı duradero / duradera."
+},
+{
+"en": "transitorio / transitoria",
+"tr": "geçici",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es una situación transitoria.",
+"exTr": "{Geçici} bir durum.",
+"ex2": "Aprobaron un gobierno transitorio.",
+"ex2Tr": "{Geçici} bir hükümet onaylandı.",
+"usage": "Eş anlamlı: temporal, efímero / efímera, fugaz. Geçiş la transición."
+},
+{
+"en": "fugaz",
+"tr": "kısa süren, anlık",
+"type": "sıfat",
+"level": "C1",
+"ex": "Vimos una estrella fugaz.",
+"exTr": "Bir {kayan} yıldız gördük.",
+"ex2": "Fue una visita fugaz.",
+"ex2Tr": "{Kısa} bir ziyaretti.",
+"usage": "Eş anlamlı: temporal, efímero / efímera, transitorio / transitoria. Kaçış la fuga."
+},
+{
+"en": "perpetuo / perpetua",
+"tr": "sürekli, ömür boyu",
+"type": "sıfat",
+"level": "C1",
+"ex": "Lo condenaron a cadena perpetua.",
+"exTr": "{Ömür boyu} hapse mahkûm edildi.",
+"ex2": "Vive en una nieve perpetua.",
+"ex2Tr": "{Daimi} karların arasında yaşıyor.",
+"usage": "Eş anlamlı: permanente, perenne, imperecedero / imperecedera. Sürdürmek perpetuar."
+},
+{
+"en": "perenne",
+"tr": "kalıcı; her dem yeşil",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un árbol de hoja perenne.",
+"exTr": "{Her dem yeşil} bir ağaç.",
+"ex2": "Siente una gratitud perenne.",
+"ex2Tr": "{Kalıcı} bir minnet duyuyor.",
+"usage": "Eş anlamlı: permanente, perpetuo / perpetua, imperecedero / imperecedera. Zıttı caduco / caduca."
+},
+{
+"en": "imperecedero / imperecedera",
+"tr": "ölümsüz, yok olmaz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Dejó un legado imperecedero.",
+"exTr": "{Ölümsüz} bir miras bıraktı.",
+"ex2": "Es una obra imperecedera.",
+"ex2Tr": "{Ölümsüz} bir eser.",
+"usage": "Eş anlamlı: permanente, perpetuo / perpetua, perenne. Ölmek perecer."
+},
+{
+"en": "abundante",
+"tr": "bol",
+"type": "sıfat",
+"level": "B2",
+"ex": "La comida era abundante.",
+"exTr": "Yemek {boldu}.",
+"ex2": "Es una región de lluvias abundantes.",
+"ex2Tr": "{Bol} yağışlı bir bölge.",
+"usage": "Eş anlamlı: copioso / copiosa, cuantioso / cuantiosa, profuso / profusa. Bolluk la abundancia."
+},
+{
+"en": "copioso / copiosa",
+"tr": "bol, çok",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tomamos una cena copiosa.",
+"exTr": "{Bol} bir akşam yemeği yedik.",
+"ex2": "Cayó una nevada copiosa.",
+"ex2Tr": "{Yoğun} kar yağdı.",
+"usage": "Eş anlamlı: abundante, cuantioso / cuantiosa, profuso / profusa. Yazınsaldır."
+},
+{
+"en": "cuantioso / cuantiosa",
+"tr": "yüklü, büyük (miktar)",
+"type": "sıfat",
+"level": "C1",
+"ex": "Hubo daños cuantiosos.",
+"exTr": "{Büyük} hasar oldu.",
+"ex2": "Recibió una herencia cuantiosa.",
+"ex2Tr": "{Yüklü} bir miras aldı.",
+"usage": "Eş anlamlı: abundante, copioso / copiosa. Miktar la cantidad."
+},
+{
+"en": "profuso / profusa",
+"tr": "bol, aşırı",
+"type": "sıfat",
+"level": "C1",
+"ex": "El libro tiene ilustraciones profusas.",
+"exTr": "Kitapta {bol} çizim var.",
+"ex2": "Sudaba de forma profusa.",
+"ex2Tr": "{Aşırı} terliyordu.",
+"usage": "Eş anlamlı: abundante, copioso / copiosa. Bolluk la profusión."
+},
+{
+"en": "escaso / escasa",
+"tr": "kıt, az",
+"type": "sıfat",
+"level": "B2",
+"ex": "El agua es escasa en verano.",
+"exTr": "Yazın su {kıt}.",
+"ex2": "Tenemos escaso tiempo.",
+"ex2Tr": "{Az} vaktimiz var.",
+"usage": "Eş anlamlı: exiguo / exigua, precario / precaria, insuficiente. Kıtlık la escasez."
+},
+{
+"en": "exiguo / exigua",
+"tr": "çok az, yetersiz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Cobra un sueldo exiguo.",
+"exTr": "{Çok az} bir maaş alıyor.",
+"ex2": "La victoria fue por un margen exiguo.",
+"ex2Tr": "Galibiyet {çok az} bir farkla geldi.",
+"usage": "Eş anlamlı: escaso / escasa, insuficiente. Resmî dildedir."
+},
+{
+"en": "precario / precaria",
+"tr": "güvencesiz, kötü (koşullar)",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tiene un trabajo precario.",
+"exTr": "{Güvencesiz} bir işi var.",
+"ex2": "Viven en condiciones precarias.",
+"ex2Tr": "{Kötü} koşullarda yaşıyorlar.",
+"usage": "Eş anlamlı: escaso / escasa, exiguo / exigua. Güvencesizlik la precariedad."
+},
+{
+"en": "incierto / incierta",
+"tr": "belirsiz",
+"type": "sıfat",
+"level": "C1",
+"ex": "El futuro es incierto.",
+"exTr": "Gelecek {belirsiz}.",
+"ex2": "Esa noticia es incierta.",
+"ex2Tr": "O haber {kesin değil}.",
+"usage": "Eş anlamlı: ambiguo / ambigua, impreciso / imprecisa, vago / vaga. Belirsizlik la incertidumbre."
+},
+{
+"en": "ambiguo / ambigua",
+"tr": "muğlak, iki anlamlı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Dio una respuesta ambigua.",
+"exTr": "{Muğlak} bir cevap verdi.",
+"ex2": "La frase es ambigua.",
+"ex2Tr": "Cümle {iki anlamlı}.",
+"usage": "Eş anlamlı: incierto / incierta, impreciso / imprecisa, vago / vaga. Muğlaklık la ambigüedad."
+},
+{
+"en": "impreciso / imprecisa",
+"tr": "kesin olmayan, belirsiz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Los datos son imprecisos.",
+"exTr": "Veriler {kesin değil}.",
+"ex2": "Hizo una descripción imprecisa.",
+"ex2Tr": "{Belirsiz} bir tarif yaptı.",
+"usage": "Eş anlamlı: incierto / incierta, ambiguo / ambigua, vago / vaga. Zıttı preciso / precisa."
+},
+{
+"en": "intrincado / intrincada",
+"tr": "girift, karışık",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un problema intrincado.",
+"exTr": "{Girift} bir sorun.",
+"ex2": "Caminamos por calles intrincadas.",
+"ex2Tr": "{Karışık} sokaklarda yürüdük.",
+"usage": "Eş anlamlı: complicado / complicada, enrevesado / enrevesada, complejo / compleja."
+},
+{
+"en": "enrevesado / enrevesada",
+"tr": "dolambaçlı, çetrefilli",
+"type": "sıfat",
+"level": "C1",
+"ex": "Las instrucciones son muy enrevesadas.",
+"exTr": "Talimatlar çok {çetrefilli}.",
+"ex2": "Tiene una letra enrevesada.",
+"ex2Tr": "El yazısı {karmakarışık}.",
+"usage": "Eş anlamlı: complicado / complicada, intrincado / intrincada. Gündelik dilde de kullanılır."
+},
+{
+"en": "nocivo / nociva",
+"tr": "zararlı",
+"type": "sıfat",
+"level": "C1",
+"ex": "El tabaco es nocivo para la salud.",
+"exTr": "Tütün sağlığa {zararlıdır}.",
+"ex2": "Emite gases nocivos.",
+"ex2Tr": "{Zararlı} gazlar yayıyor.",
+"usage": "Eş anlamlı: dañino / dañina, perjudicial, pernicioso / perniciosa."
+},
+{
+"en": "pernicioso / perniciosa",
+"tr": "çok zararlı, bozucu",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tiene una influencia perniciosa.",
+"exTr": "{Kötü} bir etkisi var.",
+"ex2": "Es un hábito pernicioso.",
+"ex2Tr": "{Çok zararlı} bir alışkanlık.",
+"usage": "Eş anlamlı: dañino / dañina, perjudicial, nocivo / nociva. Resmî dildedir."
+},
+{
+"en": "provechoso / provechosa",
+"tr": "faydalı, verimli",
+"type": "sıfat",
+"level": "C1",
+"ex": "Fue una reunión muy provechosa.",
+"exTr": "Çok {verimli} bir toplantıydı.",
+"ex2": "Es provechoso leer cada día.",
+"ex2Tr": "Her gün okumak {faydalıdır}.",
+"usage": "Eş anlamlı: beneficioso / beneficiosa, favorable, ventajoso / ventajosa. Fayda el provecho."
+},
+{
+"en": "ventajoso / ventajosa",
+"tr": "avantajlı, kârlı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Nos ofrecieron un acuerdo ventajoso.",
+"exTr": "Bize {avantajlı} bir anlaşma önerdiler.",
+"ex2": "Está en una posición ventajosa.",
+"ex2Tr": "{Avantajlı} bir konumda.",
+"usage": "Eş anlamlı: beneficioso / beneficiosa, provechoso / provechosa. Avantaj la ventaja."
+},
+{
+"en": "dudoso / dudosa",
+"tr": "şüpheli",
+"type": "sıfat",
+"level": "B2",
+"ex": "Es dudoso que venga.",
+"exTr": "Geleceği {şüpheli}.",
+"ex2": "Tiene una reputación dudosa.",
+"ex2Tr": "{Şüpheli} bir şöhreti var.",
+"usage": "Eş anlamlı: sospechoso / sospechosa, cuestionable, discutible. Şüphe la duda."
+},
+{
+"en": "cuestionable",
+"tr": "tartışmalı, sorgulanabilir",
+"type": "sıfat",
+"level": "C1",
+"ex": "Su decisión es cuestionable.",
+"exTr": "Kararı {tartışmalı}.",
+"ex2": "Usó métodos cuestionables.",
+"ex2Tr": "{Sorgulanabilir} yöntemler kullandı.",
+"usage": "Eş anlamlı: dudoso / dudosa, discutible, sospechoso / sospechosa. Sorgulamak cuestionar."
+},
+{
+"en": "discutible",
+"tr": "tartışılır",
+"type": "sıfat",
+"level": "B2",
+"ex": "Esa afirmación es discutible.",
+"exTr": "O iddia {tartışılır}.",
+"ex2": "Es un gusto discutible.",
+"ex2Tr": "{Tartışmaya açık} bir zevk.",
+"usage": "Eş anlamlı: dudoso / dudosa, cuestionable. Tartışmak discutir."
+},
+{
+"en": "disparatado / disparatada",
+"tr": "saçma sapan",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tuvo una idea disparatada.",
+"exTr": "{Saçma sapan} bir fikri vardı.",
+"ex2": "Pidió un precio disparatado.",
+"ex2Tr": "{Akıl almaz} bir fiyat istedi.",
+"usage": "Eş anlamlı: absurdo / absurda, ilógico / ilógica. Saçmalık el disparate."
+},
+{
+"en": "ilógico / ilógica",
+"tr": "mantıksız",
+"type": "sıfat",
+"level": "B2",
+"ex": "Su razonamiento es ilógico.",
+"exTr": "Akıl yürütmesi {mantıksız}.",
+"ex2": "Parece ilógico, pero funciona.",
+"ex2Tr": "{Mantıksız} görünüyor ama işe yarıyor.",
+"usage": "Eş anlamlı: absurdo / absurda, disparatado / disparatada, incongruente. Zıttı lógico / lógica."
+},
+{
+"en": "incongruente",
+"tr": "tutarsız, uyumsuz",
+"type": "sıfat",
+"level": "C1",
+"ex": "Su declaración es incongruente.",
+"exTr": "İfadesi {tutarsız}.",
+"ex2": "Lleva una ropa incongruente con la ocasión.",
+"ex2Tr": "Duruma {uymayan} kıyafetler giymiş.",
+"usage": "Eş anlamlı: absurdo / absurda, ilógico / ilógica. Tutarsızlık la incongruencia."
+},
+{
+"en": "superfluo / superflua",
+"tr": "gereksiz, fazlalık",
+"type": "sıfat",
+"level": "C1",
+"ex": "Elimina los gastos superfluos.",
+"exTr": "{Gereksiz} harcamaları kes.",
+"ex2": "Ese comentario es superfluo.",
+"ex2Tr": "O yorum {gereksiz}.",
+"usage": "Eş anlamlı: innecesario / innecesaria, prescindible, redundante."
+},
+{
+"en": "prescindible",
+"tr": "vazgeçilebilir",
+"type": "sıfat",
+"level": "C1",
+"ex": "Ese gasto es prescindible.",
+"exTr": "O harcamadan {vazgeçilebilir}.",
+"ex2": "Nadie es imprescindible ni prescindible del todo.",
+"ex2Tr": "Kimse tamamen {gözden çıkarılabilir} değildir.",
+"usage": "Eş anlamlı: innecesario / innecesaria, superfluo / superflua. Vazgeçmek prescindir de; zıttı imprescindible."
+},
+{
+"en": "redundante",
+"tr": "gereksiz tekrar içeren",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es una frase redundante.",
+"exTr": "{Gereksiz tekrar içeren} bir cümle.",
+"ex2": "Eliminamos la información redundante.",
+"ex2Tr": "{Fazlalık} bilgiyi çıkardık.",
+"usage": "Eş anlamlı: innecesario / innecesaria, superfluo / superflua. Gereksiz tekrar la redundancia."
+},
+{
+"en": "imperativo / imperativa",
+"tr": "zorunlu, şart",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es imperativo actuar ya.",
+"exTr": "Hemen harekete geçmek {şart}.",
+"ex2": "Tiene una necesidad imperativa de descansar.",
+"ex2Tr": "Dinlenmeye {acil} ihtiyacı var.",
+"usage": "Eş anlamlı: obligatorio / obligatoria, preceptivo / preceptiva, ineludible. Dilbilgisinde emir kipi el imperativo."
+},
+{
+"en": "preceptivo / preceptiva",
+"tr": "zorunlu (kurala göre)",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es preceptivo presentar el DNI.",
+"exTr": "Kimlik göstermek {zorunludur}.",
+"ex2": "El informe preceptivo llegó tarde.",
+"ex2Tr": "{Zorunlu} rapor geç geldi.",
+"usage": "Eş anlamlı: obligatorio / obligatoria, imperativo / imperativa. Kural el precepto. Resmî dildedir."
+},
+{
+"en": "riguroso / rigurosa",
+"tr": "titiz; sert",
+"type": "sıfat",
+"level": "C1",
+"ex": "Hicieron un análisis riguroso.",
+"exTr": "{Titiz} bir analiz yaptılar.",
+"ex2": "Fue un invierno riguroso.",
+"ex2Tr": "{Sert} bir kış oldu.",
+"usage": "Eş anlamlı: estricto / estricta, severo / severa, inflexible. Titizlik el rigor."
+},
+{
+"en": "inflexible",
+"tr": "katı, eğilmez",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es inflexible con los horarios.",
+"exTr": "Saatler konusunda {katı}.",
+"ex2": "Mantuvo una postura inflexible.",
+"ex2Tr": "{Taviz vermeyen} bir tutum sergiledi.",
+"usage": "Eş anlamlı: estricto / estricta, riguroso / rigurosa, severo / severa."
+},
+{
+"en": "terco / terca",
+"tr": "inatçı",
+"type": "sıfat",
+"level": "B2",
+"ex": "Es terco como una mula.",
+"exTr": "Katır gibi {inatçı}.",
+"ex2": "No seas terca y escúchame.",
+"ex2Tr": "{İnat etme} de beni dinle.",
+"usage": "Eş anlamlı: obstinado / obstinada, testarudo / testaruda, pertinaz. İnat la terquedad."
+},
+{
+"en": "obstinado / obstinada",
+"tr": "dik başlı, ısrarcı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un hombre obstinado.",
+"exTr": "{Dik başlı} bir adam.",
+"ex2": "Mantiene un silencio obstinado.",
+"ex2Tr": "{Israrla} susuyor.",
+"usage": "Eş anlamlı: terco / terca, testarudo / testaruda, pertinaz. Diretmek obstinarse."
+},
+{
+"en": "testarudo / testaruda",
+"tr": "keçi inatlı",
+"type": "sıfat",
+"level": "B2",
+"ex": "Mi abuelo es muy testarudo.",
+"exTr": "Dedem çok {inatçı}.",
+"ex2": "No seas testaruda, pide ayuda.",
+"ex2Tr": "{İnat etme}, yardım iste.",
+"usage": "Eş anlamlı: terco / terca, obstinado / obstinada, pertinaz. Gündelik dilde yaygındır."
+},
+{
+"en": "pertinaz",
+"tr": "inatçı; geçmek bilmeyen",
+"type": "sıfat",
+"level": "C1",
+"ex": "Sufre una tos pertinaz.",
+"exTr": "{Geçmek bilmeyen} bir öksürüğü var.",
+"ex2": "Fue un defensor pertinaz de sus ideas.",
+"ex2Tr": "Fikirlerinin {yılmaz} savunucusuydu.",
+"usage": "Eş anlamlı: terco / terca, obstinado / obstinada, testarudo / testaruda. Yazınsaldır."
+},
+{
+"en": "compatible",
+"tr": "uyumlu",
+"type": "sıfat",
+"level": "B2",
+"ex": "Este cargador es compatible con mi móvil.",
+"exTr": "Bu şarj aleti telefonumla {uyumlu}.",
+"ex2": "Son dos caracteres poco compatibles.",
+"ex2Tr": "Pek {uyumlu} olmayan iki karakter.",
+"usage": "Eş anlamlı: afín, congruente, armónico / armónica. Uyumluluk la compatibilidad."
+},
+{
+"en": "afín",
+"tr": "yakın, benzer (görüş, ilgi)",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tenemos ideas afines.",
+"exTr": "{Benzer} fikirlerimiz var.",
+"ex2": "Busca gente afín a sus intereses.",
+"ex2Tr": "İlgi alanlarına {yakın} insanlar arıyor.",
+"usage": "Eş anlamlı: compatible, congruente. Yakınlık la afinidad."
+},
+{
+"en": "congruente",
+"tr": "tutarlı, örtüşen",
+"type": "sıfat",
+"level": "C1",
+"ex": "Su conducta es congruente con sus palabras.",
+"exTr": "Davranışı sözleriyle {tutarlı}.",
+"ex2": "No es una respuesta congruente.",
+"ex2Tr": "{Tutarlı} bir cevap değil.",
+"usage": "Eş anlamlı: compatible, afín, coherente. Zıttı incongruente."
+},
+{
+"en": "armónico / armónica",
+"tr": "uyumlu, ahenkli",
+"type": "sıfat",
+"level": "C1",
+"ex": "Es un conjunto armónico de colores.",
+"exTr": "Renklerin {ahenkli} bir bütünü.",
+"ex2": "Buscan un desarrollo armónico.",
+"ex2Tr": "{Dengeli} bir gelişme hedefliyorlar.",
+"usage": "Eş anlamlı: compatible, afín. Uyum la armonía; mızıka la armónica."
+},
+{
+"en": "prodigioso / prodigiosa",
+"tr": "harika, olağanüstü",
+"type": "sıfat",
+"level": "C1",
+"ex": "Tiene una memoria prodigiosa.",
+"exTr": "{Olağanüstü} bir hafızası var.",
+"ex2": "Fue un niño prodigioso.",
+"ex2Tr": "{Harika} bir çocuktu.",
+"usage": "Eş anlamlı: extraordinario / extraordinaria, excepcional, insólito / insólita. Dâhi çocuk el niño prodigio."
+},
+{
+"en": "trivial",
+"tr": "önemsiz, sıradan",
+"type": "sıfat",
+"level": "B2",
+"ex": "Hablamos de temas triviales.",
+"exTr": "{Önemsiz} konulardan konuştuk.",
+"ex2": "No es un detalle trivial.",
+"ex2Tr": "{Sıradan} bir ayrıntı değil.",
+"usage": "Eş anlamlı: común, banal, cotidiano / cotidiana."
+},
+{
+"en": "banal",
+"tr": "basmakalıp, bayağı",
+"type": "sıfat",
+"level": "C1",
+"ex": "Fue una conversación banal.",
+"exTr": "{Basmakalıp} bir sohbetti.",
+"ex2": "Es una película banal.",
+"ex2Tr": "{Sıradan} bir film.",
+"usage": "Eş anlamlı: común, trivial. Bayağılık la banalidad."
+},
+{
+"en": "poner de manifiesto",
+"tr": "açığa çıkarmak, göstermek",
+"type": "fiil öbeği",
+"level": "C1",
+"ex": "El informe pone de manifiesto los errores.",
+"exTr": "Rapor hataları {açığa çıkarıyor}.",
+"ex2": "Quiero poner de manifiesto mi apoyo.",
+"ex2Tr": "Desteğimi {açıkça göstermek} istiyorum.",
+"usage": "Eş anlamlı: revelar, divulgar, desvelar. Açık, belirgin manifiesto / manifiesta."
+},
+{
+"en": "enfatizar",
+"tr": "vurgulamak",
+"type": "fiil",
+"level": "C1",
+"ex": "El profesor enfatizó la importancia del tema.",
+"exTr": "Öğretmen konunun önemini {vurguladı}.",
+"ex2": "Quiero enfatizar este punto.",
+"ex2Tr": "Bu noktayı {vurgulamak} istiyorum.",
+"usage": "Eş anlamlı: destacar, recalcar, subrayar. Vurgu el énfasis."
+},
+{
+"en": "recalcar",
+"tr": "üstüne basa basa söylemek",
+"type": "fiil",
+"level": "C1",
+"ex": "Recalcó que no tenía la culpa.",
+"exTr": "Suçu olmadığının {altını çizdi}.",
+"ex2": "Hay que recalcar este dato.",
+"ex2Tr": "Bu bilgiyi {vurgulamak} gerek.",
+"usage": "Eş anlamlı: destacar, enfatizar, subrayar. c → qu: recalqué."
+},
+{
+"en": "subrayar",
+"tr": "altını çizmek",
+"type": "fiil",
+"level": "B2",
+"ex": "Subraya las palabras nuevas.",
+"exTr": "Yeni kelimelerin {altını çiz}.",
+"ex2": "El ministro subrayó la necesidad de reformas.",
+"ex2Tr": "Bakan reform ihtiyacının {altını çizdi}.",
+"usage": "Eş anlamlı: destacar, enfatizar, recalcar. Hem kâğıt üzerinde hem mecazi."
+},
+{
+"en": "englobar",
+"tr": "kapsamak",
+"type": "fiil",
+"level": "C1",
+"ex": "El proyecto engloba varias áreas.",
+"exTr": "Proje birkaç alanı {kapsıyor}.",
+"ex2": "Este término engloba muchos conceptos.",
+"ex2Tr": "Bu terim birçok kavramı {içine alıyor}.",
+"usage": "Eş anlamlı: incluir, abarcar, comprender."
+},
+{
+"en": "mitigar",
+"tr": "hafifletmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Tomaron medidas para mitigar el impacto.",
+"exTr": "Etkiyi {hafifletmek} için önlem aldılar.",
+"ex2": "El medicamento mitiga el dolor.",
+"ex2Tr": "İlaç ağrıyı {hafifletir}.",
+"usage": "Eş anlamlı: aliviar, atenuar, paliar. g → gu: mitigué."
+},
+{
+"en": "atenuar",
+"tr": "azaltmak, yumuşatmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Las cortinas sirven para atenuar la luz.",
+"exTr": "Perdeler ışığı {yumuşatmaya} yarar.",
+"ex2": "Hay circunstancias que atenúan la culpa.",
+"ex2Tr": "Suçu {hafifleten} koşullar var.",
+"usage": "Eş anlamlı: aliviar, mitigar, paliar. Hukukta hafifletici sebep la atenuante."
+},
+{
+"en": "paliar",
+"tr": "hafifletmek, geçici olarak gidermek",
+"type": "fiil",
+"level": "C1",
+"ex": "Ayudas para paliar la crisis.",
+"exTr": "Krizi {hafifletmek} için yardımlar.",
+"ex2": "Intentan paliar el hambre.",
+"ex2Tr": "Açlığı {gidermeye} çalışıyorlar.",
+"usage": "Eş anlamlı: aliviar, mitigar, atenuar. Palyatif bakım los cuidados paliativos."
+},
+{
+"en": "empeorar",
+"tr": "kötüleşmek; kötüleştirmek",
+"type": "fiil",
+"level": "B1",
+"ex": "El tiempo va a empeorar.",
+"exTr": "Hava {kötüleşecek}.",
+"ex2": "Sus palabras empeoraron la situación.",
+"ex2Tr": "Sözleri durumu {kötüleştirdi}.",
+"usage": "Eş anlamlı: agravar, exacerbar, deteriorar. Daha kötü peor; zıttı mejorar."
+},
+{
+"en": "agravar",
+"tr": "ağırlaştırmak",
+"type": "fiil",
+"level": "C1",
+"ex": "La lluvia agravó las inundaciones.",
+"exTr": "Yağmur selleri {ağırlaştırdı}.",
+"ex2": "Su estado se agravó.",
+"ex2Tr": "Durumu {ağırlaştı}.",
+"usage": "Eş anlamlı: empeorar, exacerbar. Ağır grave."
+},
+{
+"en": "exacerbar",
+"tr": "şiddetlendirmek, körüklemek",
+"type": "fiil",
+"level": "C1",
+"ex": "El calor exacerba los síntomas.",
+"exTr": "Sıcak belirtileri {şiddetlendiriyor}.",
+"ex2": "Sus palabras exacerbaron el conflicto.",
+"ex2Tr": "Sözleri çatışmayı {körükledi}.",
+"usage": "Eş anlamlı: empeorar, agravar. Resmî dildedir."
+},
+{
+"en": "deteriorar",
+"tr": "yıpratmak, bozmak",
+"type": "fiil",
+"level": "C1",
+"ex": "El sol deteriora la pintura.",
+"exTr": "Güneş boyayı {yıpratıyor}.",
+"ex2": "La relación se deterioró con el tiempo.",
+"ex2Tr": "İlişki zamanla {bozuldu}.",
+"usage": "Eş anlamlı: empeorar, agravar. Yıpranma el deterioro."
+},
+{
+"en": "agilizar",
+"tr": "hızlandırmak (işlem)",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que agilizar los trámites.",
+"exTr": "İşlemleri {hızlandırmak} gerek.",
+"ex2": "La nueva app agiliza las reservas.",
+"ex2Tr": "Yeni uygulama rezervasyonları {hızlandırıyor}.",
+"usage": "Eş anlamlı: acelerar, impulsar, precipitar. Çevik ágil."
+},
+{
+"en": "precipitar",
+"tr": "hızlandırmak; aceleye getirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "La crisis precipitó su dimisión.",
+"exTr": "Kriz istifasını {hızlandırdı}.",
+"ex2": "No hay que precipitar las cosas.",
+"ex2Tr": "İşleri {aceleye getirmemek} gerek.",
+"usage": "Eş anlamlı: acelerar, agilizar. Aceleci davranmak precipitarse; yağış la precipitación."
+},
+{
+"en": "obstaculizar",
+"tr": "engel olmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Los coches obstaculizan el paso.",
+"exTr": "Arabalar geçişe {engel oluyor}.",
+"ex2": "No quiero obstaculizar tu trabajo.",
+"ex2Tr": "İşine {engel olmak} istemem.",
+"usage": "Eş anlamlı: impedir, entorpecer, frustrar. Engel el obstáculo."
+},
+{
+"en": "entorpecer",
+"tr": "aksatmak, güçleştirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "La nieve entorpece el tráfico.",
+"exTr": "Kar trafiği {aksatıyor}.",
+"ex2": "Sus quejas entorpecen la reunión.",
+"ex2Tr": "Şikâyetleri toplantıyı {zorlaştırıyor}.",
+"usage": "Eş anlamlı: impedir, obstaculizar. Beceriksiz torpe. c → zc: entorpezco."
+},
+{
+"en": "frustrar",
+"tr": "boşa çıkarmak; hayal kırıklığına uğratmak",
+"type": "fiil",
+"level": "B2",
+"ex": "La policía frustró el robo.",
+"exTr": "Polis soygunu {engelledi}.",
+"ex2": "Me frustra no entender.",
+"ex2Tr": "Anlamamak beni {hayal kırıklığına uğratıyor}.",
+"usage": "Eş anlamlı: impedir, obstaculizar, entorpecer. Hayal kırıklığı la frustración."
+},
+{
+"en": "erradicar",
+"tr": "kökünü kazımak",
+"type": "fiil",
+"level": "C1",
+"ex": "Quieren erradicar la pobreza.",
+"exTr": "Yoksulluğun {kökünü kazımak} istiyorlar.",
+"ex2": "La vacuna erradicó la enfermedad.",
+"ex2Tr": "Aşı hastalığı {ortadan kaldırdı}.",
+"usage": "Eş anlamlı: eliminar, suprimir, abolir. c → qu: erradiqué."
+},
+{
+"en": "suprimir",
+"tr": "kaldırmak, iptal etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Suprimieron el impuesto.",
+"exTr": "Vergiyi {kaldırdılar}.",
+"ex2": "Suprime las palabras innecesarias.",
+"ex2Tr": "Gereksiz kelimeleri {çıkar}.",
+"usage": "Eş anlamlı: eliminar, erradicar, abolir. Kaldırma la supresión."
+},
+{
+"en": "preservar",
+"tr": "korumak, muhafaza etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que preservar el medio ambiente.",
+"exTr": "Çevreyi {korumak} gerek.",
+"ex2": "Preservan las tradiciones del pueblo.",
+"ex2Tr": "Köyün geleneklerini {koruyorlar}.",
+"usage": "Eş anlamlı: mantener, sostener, perpetuar. Prezervatif el preservativo."
+},
+{
+"en": "perpetuar",
+"tr": "sürdürmek, kalıcılaştırmak",
+"type": "fiil",
+"level": "C1",
+"ex": "No queremos perpetuar los estereotipos.",
+"exTr": "Kalıp yargıları {sürdürmek} istemiyoruz.",
+"ex2": "El monumento perpetúa su memoria.",
+"ex2Tr": "Anıt onun hatırasını {yaşatıyor}.",
+"usage": "Eş anlamlı: mantener, preservar, sostener. Sürekli perpetuo / perpetua."
+},
+{
+"en": "vaticinar",
+"tr": "kehanette bulunmak, öngörmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Los expertos vaticinan una crisis.",
+"exTr": "Uzmanlar bir kriz {öngörüyor}.",
+"ex2": "Nadie vaticinó su victoria.",
+"ex2Tr": "Kimse zaferini {tahmin etmedi}.",
+"usage": "Eş anlamlı: adivinar, predecir, augurar. Kehanet el vaticinio."
+},
+{
+"en": "augurar",
+"tr": "müjdelemek, işaret etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Las nubes auguran tormenta.",
+"exTr": "Bulutlar fırtınaya {işaret ediyor}.",
+"ex2": "Le auguro mucho éxito.",
+"ex2Tr": "Size çok başarı {dilerim}.",
+"usage": "Eş anlamlı: adivinar, predecir, vaticinar. Kehanet, alamet el augurio."
+},
+{
+"en": "persuadir",
+"tr": "ikna etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Lo persuadí de que viniera.",
+"exTr": "Onu gelmeye {ikna ettim}.",
+"ex2": "Es difícil persuadir a mi padre.",
+"ex2Tr": "Babamı {ikna etmek} zor.",
+"usage": "Eş anlamlı: convencer, inducir. İkna la persuasión."
+},
+{
+"en": "imputar",
+"tr": "(suç) isnat etmek, itham etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "El juez lo imputó por fraude.",
+"exTr": "Hâkim onu dolandırıcılıkla {itham etti}.",
+"ex2": "Le imputan un delito grave.",
+"ex2Tr": "Ona ağır bir suç {isnat ediyorlar}.",
+"usage": "Eş anlamlı: culpar, acusar, incriminar. Sanık el imputado / la imputada."
+},
+{
+"en": "incriminar",
+"tr": "suçlu göstermek",
+"type": "fiil",
+"level": "C1",
+"ex": "Las pruebas lo incriminan.",
+"exTr": "Deliller onu {suçlu gösteriyor}.",
+"ex2": "Intentaron incriminar a un inocente.",
+"ex2Tr": "Masum birini {suçlu göstermeye} çalıştılar.",
+"usage": "Eş anlamlı: culpar, acusar, imputar."
+},
+{
+"en": "legitimar",
+"tr": "meşrulaştırmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Las elecciones legitimaron al gobierno.",
+"exTr": "Seçimler hükümeti {meşrulaştırdı}.",
+"ex2": "Nada puede legitimar la violencia.",
+"ex2Tr": "Hiçbir şey şiddeti {meşrulaştıramaz}.",
+"usage": "Eş anlamlı: justificar, respaldar, fundamentar. Meşru legítimo / legítima."
+},
+{
+"en": "fundamentar",
+"tr": "temellendirmek, dayandırmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Fundamenta tu opinión con datos.",
+"exTr": "Görüşünü verilerle {temellendir}.",
+"ex2": "La teoría se fundamenta en estudios recientes.",
+"ex2Tr": "Teori yeni çalışmalara {dayanıyor}.",
+"usage": "Eş anlamlı: justificar, respaldar, legitimar. Temel el fundamento."
+},
+{
+"en": "refutar",
+"tr": "çürütmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Refutó todos los argumentos.",
+"exTr": "Bütün argümanları {çürüttü}.",
+"ex2": "Es una teoría difícil de refutar.",
+"ex2Tr": "{Çürütülmesi} zor bir teori.",
+"usage": "Eş anlamlı: negar, desmentir, rebatir."
+},
+{
+"en": "desmentir",
+"tr": "yalanlamak",
+"type": "fiil",
+"level": "C1",
+"ex": "El ministro salió a desmentir la noticia.",
+"exTr": "Bakan haberi {yalanlamak} için açıklama yaptı.",
+"ex2": "Los hechos desmienten sus palabras.",
+"ex2Tr": "Olgular sözlerini {yalanlıyor}.",
+"usage": "Eş anlamlı: negar, refutar, rebatir. Yalanlama el desmentido. e → ie: desmiento."
+},
+{
+"en": "rebatir",
+"tr": "karşı çıkıp çürütmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Rebatió los argumentos del rival.",
+"exTr": "Rakibin argümanlarını {çürüttü}.",
+"ex2": "No supe qué rebatir.",
+"ex2Tr": "Ne {itiraz edeceğimi} bilemedim.",
+"usage": "Eş anlamlı: negar, refutar, desmentir. Tartışmalarda kullanılır."
+},
+{
+"en": "incitar",
+"tr": "kışkırtmak, teşvik etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Lo acusaron de incitar a la violencia.",
+"exTr": "Şiddete {kışkırtmakla} suçlandı.",
+"ex2": "El anuncio incita a comprar.",
+"ex2Tr": "Reklam satın almaya {teşvik ediyor}.",
+"usage": "Eş anlamlı: provocar, instigar, suscitar. Kışkırtma la incitación."
+},
+{
+"en": "instigar",
+"tr": "kışkırtmak, azmettirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Instigó a sus compañeros a protestar.",
+"exTr": "Arkadaşlarını protestoya {kışkırttı}.",
+"ex2": "Fue condenado por instigar el crimen.",
+"ex2Tr": "Suça {azmettirmekten} mahkûm oldu.",
+"usage": "Eş anlamlı: provocar, incitar. Azmettirici el instigador / la instigadora."
+},
+{
+"en": "suscitar",
+"tr": "uyandırmak, doğurmak",
+"type": "fiil",
+"level": "C1",
+"ex": "El tema suscitó un gran debate.",
+"exTr": "Konu büyük bir tartışma {doğurdu}.",
+"ex2": "Su actitud suscita sospechas.",
+"ex2Tr": "Tavrı şüphe {uyandırıyor}.",
+"usage": "Eş anlamlı: provocar, incitar, causar. Resmî dildedir."
+},
+{
+"en": "adecuarse",
+"tr": "uymak, uygun hâle gelmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que adecuarse a las nuevas normas.",
+"exTr": "Yeni kurallara {uyum sağlamak} gerek.",
+"ex2": "El precio se adecua a la calidad.",
+"ex2Tr": "Fiyat kaliteye {uygun}.",
+"usage": "Eş anlamlı: adaptarse, amoldarse, asimilarse. Uygun adecuado / adecuada."
+},
+{
+"en": "amoldarse",
+"tr": "kendini uydurmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Le cuesta amoldarse a la nueva ciudad.",
+"exTr": "Yeni şehre {alışmakta} zorlanıyor.",
+"ex2": "Se amoldó rápidamente al equipo.",
+"ex2Tr": "Takıma çabucak {uyum sağladı}.",
+"usage": "Eş anlamlı: adaptarse, adecuarse, asimilarse. Kalıp el molde."
+},
+{
+"en": "asimilarse",
+"tr": "benzeşmek, kaynaşmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Los inmigrantes tardaron en asimilarse.",
+"exTr": "Göçmenlerin {kaynaşması} zaman aldı.",
+"ex2": "Este sonido se asimila al siguiente.",
+"ex2Tr": "Bu ses bir sonrakine {benzeşir}.",
+"usage": "Eş anlamlı: adaptarse, adecuarse, amoldarse. Özümsemek asimilar."
+},
+{
+"en": "notar",
+"tr": "fark etmek, hissetmek",
+"type": "fiil",
+"level": "A2",
+"ex": "Noté que estaba triste.",
+"exTr": "Üzgün olduğunu {fark ettim}.",
+"ex2": "Se nota que has estudiado.",
+"ex2Tr": "Çalıştığın {belli oluyor}.",
+"usage": "Eş anlamlı: percibir, discernir, vislumbrar. Not (okul) la nota."
+},
+{
+"en": "discernir",
+"tr": "ayırt etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que discernir lo verdadero de lo falso.",
+"exTr": "Doğruyu yanlıştan {ayırt etmek} gerek.",
+"ex2": "En la niebla apenas discernía las formas.",
+"ex2Tr": "Siste şekilleri güçlükle {seçebiliyordum}.",
+"usage": "Eş anlamlı: notar, percibir, vislumbrar. Sağduyu el discernimiento. e → ie: discierno."
+},
+{
+"en": "vislumbrar",
+"tr": "belli belirsiz görmek",
+"type": "fiil",
+"level": "C1",
+"ex": "A lo lejos se vislumbraba el pueblo.",
+"exTr": "Uzakta köy {belli belirsiz görünüyordu}.",
+"ex2": "Empiezo a vislumbrar una solución.",
+"ex2Tr": "Bir çözümü {sezmeye} başlıyorum.",
+"usage": "Eş anlamlı: notar, percibir, discernir. Yazınsaldır."
+},
+{
+"en": "inclinarse por",
+"tr": "-den yana olmak, tercih etmek",
+"type": "fiil öbeği",
+"level": "C1",
+"ex": "Me inclino por la segunda opción.",
+"exTr": "İkinci seçenekten {yanayım}.",
+"ex2": "Es lógico inclinarse por la opción más barata.",
+"ex2Tr": "En ucuz seçenekten {yana olmak} mantıklı.",
+"usage": "Eş anlamlı: preferir, decantarse por, anteponer. Eğilim la inclinación."
+},
+{
+"en": "decantarse por",
+"tr": "-de karar kılmak",
+"type": "fiil öbeği",
+"level": "C1",
+"ex": "Al final me decanté por la playa.",
+"exTr": "Sonunda plajda {karar kıldım}.",
+"ex2": "Es difícil decantarse por uno solo.",
+"ex2Tr": "Yalnızca birinde {karar kılmak} zor.",
+"usage": "Eş anlamlı: preferir, inclinarse por. Gündelik ve basın dilinde yaygın."
+},
+{
+"en": "anteponer",
+"tr": "önde tutmak, önceliklendirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Antepone su familia al trabajo.",
+"exTr": "Ailesini işinin {önünde tutuyor}.",
+"ex2": "No antepongas tus intereses.",
+"ex2Tr": "Kendi çıkarlarını {öne koyma}.",
+"usage": "Eş anlamlı: preferir, priorizar. poner gibi çekimlenir: antepuse."
+},
+{
+"en": "sintetizar",
+"tr": "özetlemek, sentezlemek",
+"type": "fiil",
+"level": "C1",
+"ex": "Sintetiza el texto en diez líneas.",
+"exTr": "Metni on satırda {özetle}.",
+"ex2": "Las plantas sintetizan azúcar.",
+"ex2Tr": "Bitkiler şeker {sentezler}.",
+"usage": "Eş anlamlı: resumir, compendiar, recapitular. Sentez la síntesis."
+},
+{
+"en": "compendiar",
+"tr": "özet hâline getirmek",
+"type": "fiil",
+"level": "C1",
+"ex": "El libro compendia sus ideas.",
+"exTr": "Kitap fikirlerini {özetliyor}.",
+"ex2": "Hay que compendiar toda la información.",
+"ex2Tr": "Bütün bilgiyi {özetlemek} gerek.",
+"usage": "Eş anlamlı: resumir, sintetizar. Özet kitap el compendio."
+},
+{
+"en": "recapitular",
+"tr": "toparlamak, özetlemek",
+"type": "fiil",
+"level": "C1",
+"ex": "Recapitulemos lo que hemos visto hoy.",
+"exTr": "Bugün gördüklerimizi {toparlayalım}.",
+"ex2": "Al final, el profesor recapituló.",
+"ex2Tr": "Sonunda öğretmen {özet geçti}.",
+"usage": "Eş anlamlı: resumir, sintetizar. Özet la recapitulación."
+},
+{
+"en": "descifrar",
+"tr": "şifresini çözmek, sökmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Lograron descifrar el mensaje.",
+"exTr": "Mesajın {şifresini çözmeyi} başardılar.",
+"ex2": "No puedo descifrar tu letra.",
+"ex2Tr": "El yazını {sökemiyorum}.",
+"usage": "Eş anlamlı: interpretar, dilucidar. Rakam, şifre la cifra."
+},
+{
+"en": "dilucidar",
+"tr": "açıklığa kavuşturmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Hay que dilucidar quién tiene razón.",
+"exTr": "Kimin haklı olduğunu {açıklığa kavuşturmak} gerek.",
+"ex2": "El juicio dilucidará los hechos.",
+"ex2Tr": "Dava olayları {aydınlatacak}.",
+"usage": "Eş anlamlı: interpretar, descifrar, aclarar. Resmî dildedir."
+},
+{
+"en": "glosar",
+"tr": "açıklama, yorum yazmak",
+"type": "fiil",
+"level": "C1",
+"ex": "El profesor glosó el poema.",
+"exTr": "Öğretmen şiiri {yorumladı}.",
+"ex2": "Glosaba cada término del texto.",
+"ex2Tr": "Metindeki her terimi {açıklıyordu}.",
+"usage": "Eş anlamlı: interpretar, comentar. Şerh, açıklama la glosa."
+},
+{
+"en": "la traba",
+"tr": "engel, köstek",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Nos pusieron muchas trabas.",
+"exTr": "Bize çok {engel} çıkardılar.",
+"ex2": "La burocracia es una traba.",
+"ex2Tr": "Bürokrasi bir {köstek}.",
+"usage": "Eş anlamlı: el obstáculo, el impedimento, el escollo. Takılmak trabarse."
+},
+{
+"en": "el impedimento",
+"tr": "engel, mani",
+"type": "isim · eril",
+"level": "C1",
+"ex": "No hay ningún impedimento legal.",
+"exTr": "Hiçbir yasal {engel} yok.",
+"ex2": "Tiene un impedimento físico.",
+"ex2Tr": "Fiziksel bir {engeli} var.",
+"usage": "Eş anlamlı: el obstáculo, la traba, el escollo. Engellemek impedir."
+},
+{
+"en": "el escollo",
+"tr": "engel; kayalık",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Superamos el último escollo.",
+"exTr": "Son {engeli} aştık.",
+"ex2": "El barco chocó contra un escollo.",
+"ex2Tr": "Gemi bir {kayalığa} çarptı.",
+"usage": "Eş anlamlı: el obstáculo, la traba, el impedimento."
+},
+{
+"en": "el colapso",
+"tr": "çöküş; kilitlenme",
+"type": "isim · eril",
+"level": "C1",
+"ex": "El tráfico provocó el colapso de la ciudad.",
+"exTr": "Trafik şehri {kilitledi}.",
+"ex2": "La economía estaba al borde del colapso.",
+"ex2Tr": "Ekonomi {çöküşün} eşiğindeydi.",
+"usage": "Eş anlamlı: la crisis, la debacle, la hecatombe. Çökmek colapsar."
+},
+{
+"en": "la debacle",
+"tr": "büyük yenilgi, bozgun",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Fue una debacle electoral.",
+"exTr": "Seçimde {ağır bir yenilgiydi}.",
+"ex2": "La debacle de la bolsa asustó a todos.",
+"ex2Tr": "Borsadaki {çöküş} herkesi korkuttu.",
+"usage": "Eş anlamlı: la crisis, el colapso, la hecatombe. Fransızcadan."
+},
+{
+"en": "la hecatombe",
+"tr": "felaket, kıyım",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "El terremoto fue una hecatombe.",
+"exTr": "Deprem tam bir {felaketti}.",
+"ex2": "El examen fue una hecatombe: suspendió casi todo el mundo.",
+"ex2Tr": "Sınav bir {kıyımdı}: neredeyse herkes kaldı.",
+"usage": "Eş anlamlı: la crisis, el colapso, la debacle. Mecazi olarak da kullanılır."
+},
+{
+"en": "la cima",
+"tr": "zirve, doruk",
+"type": "isim · dişil",
+"level": "B1",
+"ex": "Llegamos a la cima de la montaña.",
+"exTr": "Dağın {zirvesine} ulaştık.",
+"ex2": "Está en la cima de su carrera.",
+"ex2Tr": "Kariyerinin {zirvesinde}.",
+"usage": "Eş anlamlı: la cumbre, el apogeo, el auge."
+},
+{
+"en": "el apogeo",
+"tr": "doruk, en parlak dönem",
+"type": "isim · eril",
+"level": "C1",
+"ex": "El imperio vivió su apogeo en el siglo XVI.",
+"exTr": "İmparatorluk {en parlak dönemini} 16. yüzyılda yaşadı.",
+"ex2": "La fiesta estaba en su apogeo.",
+"ex2Tr": "Parti {doruğundaydı}.",
+"usage": "Eş anlamlı: la cima, la cumbre, el auge."
+},
+{
+"en": "la caída",
+"tr": "düşüş, düşme",
+"type": "isim · dişil",
+"level": "B1",
+"ex": "Sufrió una caída por la escalera.",
+"exTr": "Merdivenden {düştü}.",
+"ex2": "Hubo una caída de los precios.",
+"ex2Tr": "Fiyatlarda {düşüş} oldu.",
+"usage": "Eş anlamlı: el declive, la decadencia, el retroceso. Düşmek caer."
+},
+{
+"en": "el declive",
+"tr": "gerileme, eğim",
+"type": "isim · eril",
+"level": "C1",
+"ex": "La industria está en declive.",
+"exTr": "Sanayi {gerilemede}.",
+"ex2": "El terreno tiene un ligero declive.",
+"ex2Tr": "Arazide hafif bir {eğim} var.",
+"usage": "Eş anlamlı: la caída, la decadencia, el retroceso."
+},
+{
+"en": "la decadencia",
+"tr": "çöküş, gerileme (uzun süreli)",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "La decadencia del Imperio Romano.",
+"exTr": "Roma İmparatorluğu'nun {çöküşü}.",
+"ex2": "El barrio entró en decadencia.",
+"ex2Tr": "Mahalle {gerilemeye} girdi.",
+"usage": "Eş anlamlı: la caída, el declive, el retroceso. Gerileyen decadente."
+},
+{
+"en": "el retroceso",
+"tr": "geri gidiş, gerileme",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Es un retroceso en los derechos sociales.",
+"exTr": "Sosyal haklarda bir {geri adım}.",
+"ex2": "La economía sufrió un retroceso.",
+"ex2Tr": "Ekonomi {geriledi}.",
+"usage": "Eş anlamlı: la caída, el declive, la decadencia. Geri gitmek retroceder."
+},
+{
+"en": "la paradoja",
+"tr": "paradoks, çelişki",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Es una paradoja: cuanto más tengo, menos disfruto.",
+"exTr": "Bir {paradoks}: ne kadar çok şeyim olursa o kadar az keyif alıyorum.",
+"ex2": "Vivimos la paradoja de la abundancia.",
+"ex2Tr": "Bolluk {paradoksunu} yaşıyoruz.",
+"usage": "Eş anlamlı: la contradicción, la discrepancia, la incongruencia. Paradoksal paradójico / paradójica."
+},
+{
+"en": "la discrepancia",
+"tr": "uyuşmazlık, görüş ayrılığı",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Hay discrepancias entre los datos.",
+"exTr": "Veriler arasında {uyuşmazlıklar} var.",
+"ex2": "Expresó su discrepancia con el plan.",
+"ex2Tr": "Plana {katılmadığını} belirtti.",
+"usage": "Eş anlamlı: la contradicción, la paradoja, la incongruencia. Katılmamak discrepar."
+},
+{
+"en": "la incongruencia",
+"tr": "tutarsızlık",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Detectaron incongruencias en su declaración.",
+"exTr": "İfadesinde {tutarsızlıklar} tespit ettiler.",
+"ex2": "Es una incongruencia pedir silencio y gritar.",
+"ex2Tr": "Sessizlik isteyip bağırmak bir {tutarsızlık}.",
+"usage": "Eş anlamlı: la contradicción, la paradoja, la discrepancia. Tutarsız incongruente."
+},
+{
+"en": "el atributo",
+"tr": "nitelik, özellik",
+"type": "isim · eril",
+"level": "C1",
+"ex": "La paciencia es su mejor atributo.",
+"exTr": "Sabır onun en iyi {niteliği}.",
+"ex2": "Cada producto tiene varios atributos.",
+"ex2Tr": "Her ürünün birkaç {özelliği} var.",
+"usage": "Eş anlamlı: la característica, el rasgo, la peculiaridad. Atfetmek atribuir."
+},
+{
+"en": "la peculiaridad",
+"tr": "özgünlük, ayırt edici özellik",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Cada región tiene sus peculiaridades.",
+"exTr": "Her bölgenin kendine {özgü yanları} var.",
+"ex2": "Una peculiaridad del español es la ñ.",
+"ex2Tr": "İspanyolcanın bir {özelliği} ñ harfi.",
+"usage": "Eş anlamlı: la característica, el rasgo, el atributo. Özgün peculiar."
+},
+{
+"en": "la inclinación",
+"tr": "eğilim; eğim",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Tiene inclinación por la música.",
+"exTr": "Müziğe {eğilimi} var.",
+"ex2": "La inclinación de la torre es famosa.",
+"ex2Tr": "Kulenin {eğimi} ünlüdür.",
+"usage": "Eş anlamlı: la tendencia, la propensión, el sesgo. Eğilmek inclinarse."
+},
+{
+"en": "la propensión",
+"tr": "yatkınlık",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Tiene propensión a engordar.",
+"exTr": "Kilo almaya {yatkınlığı} var.",
+"ex2": "Hay una propensión al ahorro.",
+"ex2Tr": "Tasarrufa {eğilim} var.",
+"usage": "Eş anlamlı: la tendencia, la inclinación. Yatkın propenso / propensa."
+},
+{
+"en": "el sesgo",
+"tr": "yanlılık, önyargı (veri, görüş)",
+"type": "isim · eril",
+"level": "C1",
+"ex": "El estudio tiene un sesgo evidente.",
+"exTr": "Çalışmada açık bir {yanlılık} var.",
+"ex2": "Hay que evitar el sesgo de confirmación.",
+"ex2Tr": "Doğrulama {yanlılığından} kaçınmak gerek.",
+"usage": "Eş anlamlı: la tendencia, la inclinación, la parcialidad. Asıl anlamı verev, çapraz."
+},
+{
+"en": "la parcialidad",
+"tr": "taraflılık",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Acusaron al árbitro de parcialidad.",
+"exTr": "Hakemi {taraflılıkla} suçladılar.",
+"ex2": "Hay que juzgar sin parcialidad.",
+"ex2Tr": "{Tarafsız} yargılamak gerek.",
+"usage": "Eş anlamlı: el prejuicio, el sesgo, la predisposición. Kısmi, taraflı parcial."
+},
+{
+"en": "la predisposición",
+"tr": "yatkınlık; peşin hüküm",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Tiene predisposición genética a la enfermedad.",
+"exTr": "Hastalığa genetik {yatkınlığı} var.",
+"ex2": "Llegó con buena predisposición.",
+"ex2Tr": "İyi bir {niyetle} geldi.",
+"usage": "Eş anlamlı: el prejuicio, la parcialidad, la propensión."
+},
+{
+"en": "la prerrogativa",
+"tr": "ayrıcalık, yetki",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Es una prerrogativa del presidente.",
+"exTr": "Bu cumhurbaşkanının {yetkisi}.",
+"ex2": "Los diputados tienen ciertas prerrogativas.",
+"ex2Tr": "Milletvekillerinin bazı {ayrıcalıkları} var.",
+"usage": "Eş anlamlı: el privilegio, la prebenda. Resmî dildedir."
+},
+{
+"en": "la prebenda",
+"tr": "kıyak, çıkar sağlayan ayrıcalık",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Repartían prebendas entre sus amigos.",
+"exTr": "Arkadaşları arasında {kıyak} dağıtıyorlardı.",
+"ex2": "Rechazó cualquier prebenda.",
+"ex2Tr": "Her türlü {ayrıcalığı} reddetti.",
+"usage": "Eş anlamlı: el privilegio, la prerrogativa. Olumsuz çağrışımlıdır."
+},
+{
+"en": "el vestigio",
+"tr": "kalıntı, iz",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Encontraron vestigios de una ciudad romana.",
+"exTr": "Bir Roma kentinin {kalıntılarını} buldular.",
+"ex2": "No quedó ni un vestigio de su paso.",
+"ex2Tr": "Geçtiğine dair bir {iz} bile kalmadı.",
+"usage": "Eş anlamlı: la señal, el indicio, la huella."
+},
+{
+"en": "la envergadura",
+"tr": "kapsam, büyüklük; kanat açıklığı",
+"type": "isim · dişil",
+"level": "C1",
+"ex": "Es un proyecto de gran envergadura.",
+"exTr": "Büyük {çaplı} bir proje.",
+"ex2": "El águila tiene dos metros de envergadura.",
+"ex2Tr": "Kartalın iki metre {kanat açıklığı} var.",
+"usage": "Eş anlamlı: el alcance, la magnitud, el ámbito."
+},
+{
+"en": "el desconcierto",
+"tr": "şaşkınlık, karışıklık",
+"type": "isim · eril",
+"level": "C1",
+"ex": "La noticia causó desconcierto.",
+"exTr": "Haber {şaşkınlığa} yol açtı.",
+"ex2": "Me miró con desconcierto.",
+"ex2Tr": "Bana {şaşkınlıkla} baktı.",
+"usage": "Eş anlamlı: la confusión, el caos, el desorden. Şaşırtmak desconcertar."
+},
+{
+"en": "ahora bien",
+"tr": "ama, şu var ki",
+"type": "zarf öbeği",
+"level": "B2",
+"ex": "Es caro; ahora bien, la calidad es excelente.",
+"exTr": "Pahalı; {ama} kalitesi mükemmel.",
+"ex2": "Puedes ir. Ahora bien, vuelve antes de las diez.",
+"ex2Tr": "Gidebilirsin. {Şu var ki} saat ondan önce dön.",
+"usage": "Eş anlamlı: pero, sin embargo, no obstante. Tartışmada karşı görüşü açar."
+},
+{
+"en": "de igual modo",
+"tr": "aynı şekilde",
+"type": "zarf öbeği",
+"level": "B2",
+"ex": "Él te ayudó; de igual modo, tú debes ayudarlo.",
+"exTr": "O sana yardım etti; {aynı şekilde} sen de ona yardım etmelisin.",
+"ex2": "Hazlo de igual modo que ayer.",
+"ex2Tr": "Dünkü {gibi} yap.",
+"usage": "Eş anlamlı: también, asimismo, igualmente, además."
+},
+{
+"en": "ya que",
+"tr": "çünkü, -dığı için",
+"type": "bağlaç",
+"level": "B1",
+"ex": "No salgo, ya que está lloviendo.",
+"exTr": "Çıkmıyorum, {çünkü} yağmur yağıyor.",
+"ex2": "Ya que estás aquí, ayúdame.",
+"ex2Tr": "Madem buradasın, bana yardım et ({-dığına göre}).",
+"usage": "Eş anlamlı: porque, puesto que, dado que. Ya que = madem anlamı da taşır."
+},
+{
+"en": "puesto que",
+"tr": "-dığı için, madem",
+"type": "bağlaç",
+"level": "B2",
+"ex": "Puesto que no viene, empezamos.",
+"exTr": "Gelmediği {için} başlıyoruz.",
+"ex2": "Lo acepto, puesto que no hay otra opción.",
+"ex2Tr": "Başka seçenek olmadığı {için} kabul ediyorum.",
+"usage": "Eş anlamlı: porque, ya que, dado que. Biraz resmîdir."
+},
+{
+"en": "dado que",
+"tr": "-dığı için, göz önüne alınırsa",
+"type": "bağlaç",
+"level": "B2",
+"ex": "Dado que llueve, nos quedamos en casa.",
+"exTr": "Yağmur yağdığı {için} evde kalıyoruz.",
+"ex2": "Dado que es tarde, mejor lo dejamos.",
+"ex2Tr": "Geç olduğuna {göre} bırakalım.",
+"usage": "Eş anlamlı: porque, ya que, puesto que. Resmî ve yazılı dilde yaygındır."
+},
+{
+"en": "en vista de que",
+"tr": "-dığını görünce, -dığına göre",
+"type": "bağlaç öbeği",
+"level": "C1",
+"ex": "En vista de que no llegaba, empezamos sin él.",
+"exTr": "Gelmediğini {görünce} onsuz başladık.",
+"ex2": "En vista de que nadie protesta, seguimos.",
+"ex2Tr": "Kimse itiraz etmediğine {göre} devam ediyoruz.",
+"usage": "Eş anlamlı: porque, ya que, dado que. Görünüm la vista."
+},
+{
+"en": "por consiguiente",
+"tr": "dolayısıyla, bu nedenle",
+"type": "zarf öbeği",
+"level": "C1",
+"ex": "No estudió; por consiguiente, suspendió.",
+"exTr": "Çalışmadı; {dolayısıyla} kaldı.",
+"ex2": "Los costes subieron y, por consiguiente, los precios.",
+"ex2Tr": "Maliyetler arttı, {bu nedenle} fiyatlar da.",
+"usage": "Eş anlamlı: por eso, por lo tanto, en consecuencia. Resmî dildedir."
+},
+{
+"en": "a pesar de que",
+"tr": "-dığı hâlde, -masına rağmen",
+"type": "bağlaç öbeği",
+"level": "B1",
+"ex": "Salió a pesar de que llovía.",
+"exTr": "Yağmur yağdığı {hâlde} çıktı.",
+"ex2": "A pesar de que es rico, vive con sencillez.",
+"ex2Tr": "Zengin olmasına {rağmen} sade yaşıyor.",
+"usage": "Eş anlamlı: aunque, pese a que, aun cuando. İsimle: a pesar de la lluvia."
+},
+{
+"en": "pese a que",
+"tr": "-masına rağmen",
+"type": "bağlaç öbeği",
+"level": "C1",
+"ex": "Pese a que estaba cansado, siguió trabajando.",
+"exTr": "Yorgun olmasına {rağmen} çalışmaya devam etti.",
+"ex2": "Ganaron pese a que jugaron con diez.",
+"ex2Tr": "On kişi oynamalarına {rağmen} kazandılar.",
+"usage": "Eş anlamlı: aunque, a pesar de que, aun cuando. Basın dilinde sık."
+},
+{
+"en": "aun cuando",
+"tr": "-se bile, -dığı hâlde",
+"type": "bağlaç öbeği",
+"level": "C1",
+"ex": "Lo haré aun cuando no me paguen.",
+"exTr": "Bana para ödemeseler {bile} yapacağım.",
+"ex2": "Aun cuando lo sabía, no dijo nada.",
+"ex2Tr": "Bildiği {hâlde} hiçbir şey söylemedi.",
+"usage": "Eş anlamlı: aunque, a pesar de que, pese a que. Aun (vurgusuz) = bile; aún = hâlâ."
+},
+{
+"en": "por ejemplo",
+"tr": "örneğin",
+"type": "zarf öbeği",
+"level": "A1",
+"ex": "Me gustan las frutas, por ejemplo, las fresas.",
+"exTr": "Meyveleri severim, {örneğin} çilek.",
+"ex2": "Puedes venir otro día, por ejemplo, el lunes.",
+"ex2Tr": "Başka bir gün gelebilirsin, {mesela} pazartesi.",
+"usage": "Eş anlamlı: como, a modo de ejemplo, pongamos por caso. Örnek el ejemplo."
+},
+{
+"en": "a modo de ejemplo",
+"tr": "örnek olarak",
+"type": "zarf öbeği",
+"level": "C1",
+"ex": "A modo de ejemplo, citaré dos casos.",
+"exTr": "{Örnek olarak} iki vaka aktaracağım.",
+"ex2": "Lo menciono solo a modo de ejemplo.",
+"ex2Tr": "Sadece {örnek olsun diye} söylüyorum.",
+"usage": "Eş anlamlı: por ejemplo, pongamos por caso. Yol, biçim el modo."
+},
+{
+"en": "pongamos por caso",
+"tr": "diyelim ki, farz edelim",
+"type": "zarf öbeği",
+"level": "C1",
+"ex": "Pongamos por caso que pierdes el tren.",
+"exTr": "{Diyelim ki} treni kaçırdın.",
+"ex2": "Si alguien, pongamos por caso, tu jefe, te llama...",
+"ex2Tr": "Biri, {sözgelimi} patronun, seni ararsa...",
+"usage": "Eş anlamlı: por ejemplo, a modo de ejemplo. Varsayım kurarken kullanılır."
+},
+{
+"en": "en resumen",
+"tr": "özetle",
+"type": "zarf öbeği",
+"level": "B1",
+"ex": "En resumen, fue un buen año.",
+"exTr": "{Özetle}, iyi bir yıldı.",
+"ex2": "En resumen, necesitamos más tiempo.",
+"ex2Tr": "{Kısacası} daha fazla zamana ihtiyacımız var.",
+"usage": "Eş anlamlı: en conclusión, en síntesis, en definitiva. Özetlemek resumir."
+},
+{
+"en": "en conclusión",
+"tr": "sonuç olarak",
+"type": "zarf öbeği",
+"level": "B2",
+"ex": "En conclusión, el proyecto es viable.",
+"exTr": "{Sonuç olarak} proje uygulanabilir.",
+"ex2": "En conclusión, hay que actuar ya.",
+"ex2Tr": "{Sonuç olarak} hemen harekete geçmeliyiz.",
+"usage": "Eş anlamlı: en resumen, en síntesis, en definitiva. Sonuç la conclusión."
+},
+{
+"en": "en síntesis",
+"tr": "kısaca, özetle",
+"type": "zarf öbeği",
+"level": "C1",
+"ex": "En síntesis, la propuesta tiene tres partes.",
+"exTr": "{Kısaca}, öneri üç bölümden oluşuyor.",
+"ex2": "En síntesis, todos estamos de acuerdo.",
+"ex2Tr": "{Özetle} hepimiz aynı fikirdeyiz.",
+"usage": "Eş anlamlı: en resumen, en conclusión. Sentez la síntesis."
+},
+{
+"en": "acerca de",
+"tr": "hakkında",
+"type": "edat öbeği",
+"level": "B1",
+"ex": "Hablamos acerca de tu futuro.",
+"exTr": "Geleceğin {hakkında} konuştuk.",
+"ex2": "Leí un libro acerca de Egipto.",
+"ex2Tr": "Mısır {hakkında} bir kitap okudum.",
+"usage": "Eş anlamlı: sobre, en cuanto a, respecto a. Yaklaşmak acercarse."
+},
+{
+"en": "en cuanto a",
+"tr": "-e gelince",
+"type": "edat öbeği",
+"level": "B2",
+"ex": "En cuanto a la comida, todo estaba rico.",
+"exTr": "Yemeğe {gelince}, her şey lezzetliydi.",
+"ex2": "En cuanto al precio, lo hablamos luego.",
+"ex2Tr": "Fiyata {gelince}, sonra konuşuruz.",
+"usage": "Eş anlamlı: sobre, acerca de, respecto a. En cuanto (fiille) = -er -mez."
+},
+{
+"en": "respecto a",
+"tr": "ile ilgili olarak",
+"type": "edat öbeği",
+"level": "B2",
+"ex": "No sé nada respecto a ese tema.",
+"exTr": "O konu {hakkında} hiçbir şey bilmiyorum.",
+"ex2": "Respecto a tu pregunta, la respuesta es sí.",
+"ex2Tr": "Sorunla {ilgili olarak} cevap evet.",
+"usage": "Eş anlamlı: sobre, acerca de, en cuanto a. Biçimi: con respecto a."
+},
+{
+"en": "en caso de que",
+"tr": "-mesi durumunda",
+"type": "bağlaç öbeği",
+"level": "B2",
+"ex": "En caso de que llueva, cancelamos la excursión.",
+"exTr": "Yağmur yağması {durumunda} geziyi iptal ederiz.",
+"ex2": "Llámame en caso de que necesites algo.",
+"ex2Tr": "Bir şeye ihtiyacın {olursa} beni ara.",
+"usage": "Eş anlamlı: si, siempre y cuando, a condición de que. Subjuntivo ister."
+},
+{
+"en": "siempre y cuando",
+"tr": "yeter ki, şartıyla",
+"type": "bağlaç öbeği",
+"level": "C1",
+"ex": "Puedes salir, siempre y cuando vuelvas pronto.",
+"exTr": "Çıkabilirsin, {yeter ki} erken dön.",
+"ex2": "Lo acepto siempre y cuando sea legal.",
+"ex2Tr": "Yasal olması {şartıyla} kabul ediyorum.",
+"usage": "Eş anlamlı: si, en caso de que, a condición de que. Subjuntivo ister."
+},
+{
+"en": "a condición de que",
+"tr": "-mek şartıyla",
+"type": "bağlaç öbeği",
+"level": "C1",
+"ex": "Te lo presto a condición de que me lo devuelvas.",
+"exTr": "Geri vermen {şartıyla} sana ödünç veririm.",
+"ex2": "Firmó a condición de que cambiaran una cláusula.",
+"ex2Tr": "Bir maddeyi değiştirmeleri {şartıyla} imzaladı.",
+"usage": "Eş anlamlı: si, siempre y cuando, en caso de que. Şart la condición."
+},
+{
+"en": "antes",
+"tr": "önce, eskiden",
+"type": "zarf",
+"level": "A1",
+"ex": "Antes vivía en Sevilla.",
+"exTr": "{Eskiden} Sevilla'da yaşıyordum.",
+"ex2": "Llámame antes.",
+"ex2Tr": "{Önceden} beni ara.",
+"usage": "Eş anlamlı: previamente, con anterioridad. Bir şeyden önce: antes de comer."
+},
+{
+"en": "previamente",
+"tr": "önceden",
+"type": "zarf",
+"level": "C1",
+"ex": "Hay que reservar previamente.",
+"exTr": "{Önceden} rezervasyon yapmak gerek.",
+"ex2": "Como dije previamente, no hay cambios.",
+"ex2Tr": "{Daha önce} dediğim gibi değişiklik yok.",
+"usage": "Eş anlamlı: antes, con anterioridad. Önceki previo / previa."
+},
+{
+"en": "con anterioridad",
+"tr": "daha önce, önceden",
+"type": "zarf öbeği",
+"level": "C1",
+"ex": "Debe solicitarlo con anterioridad.",
+"exTr": "{Önceden} başvurmanız gerekir.",
+"ex2": "Ya lo habíamos hablado con anterioridad.",
+"ex2Tr": "Bunu {daha önce} konuşmuştuk.",
+"usage": "Eş anlamlı: antes, previamente. Resmî dildedir; zıttı con posterioridad."
+},
+{
+"en": "luego",
+"tr": "sonra",
+"type": "zarf",
+"level": "A1",
+"ex": "Primero comemos y luego paseamos.",
+"exTr": "Önce yemek yiyoruz, {sonra} geziyoruz.",
+"ex2": "¡Hasta luego!",
+"ex2Tr": "{Görüşürüz}!",
+"usage": "Eş anlamlı: después, más tarde, posteriormente. Desde luego = elbette."
+},
+{
+"en": "posteriormente",
+"tr": "daha sonra",
+"type": "zarf",
+"level": "C1",
+"ex": "Posteriormente se mudó a Madrid.",
+"exTr": "{Daha sonra} Madrid'e taşındı.",
+"ex2": "Lo analizaremos posteriormente.",
+"ex2Tr": "Bunu {sonra} inceleyeceğiz.",
+"usage": "Eş anlamlı: después, luego, más tarde. Sonraki posterior."
+},
+{
+"en": "ulteriormente",
+"tr": "sonradan (resmî)",
+"type": "zarf",
+"level": "C1",
+"ex": "El caso fue revisado ulteriormente.",
+"exTr": "Dava {sonradan} yeniden incelendi.",
+"ex2": "Se informará ulteriormente.",
+"ex2Tr": "{Daha sonra} bilgi verilecek.",
+"usage": "Eş anlamlı: después, luego, posteriormente. Çok resmîdir."
+},
+{
+"en": "elevado / elevada",
+"tr": "yüksek",
+"type": "sıfat",
+"level": "B2",
+"ex": "El precio es muy elevado.",
+"exTr": "Fiyat çok {yüksek}.",
+"ex2": "Tiene un nivel elevado de inglés.",
+"ex2Tr": "İngilizcesi {yüksek} seviyede.",
+"usage": "Eş anlamlı: caro / cara, costoso / costosa. Yükselmek elevarse."
+},
+{
+"en": "económico / económica",
+"tr": "ekonomik; ucuz",
+"type": "sıfat",
+"level": "B1",
+"ex": "Es un restaurante muy económico.",
+"exTr": "Çok {uygun fiyatlı} bir restoran.",
+"ex2": "La crisis económica afectó a todos.",
+"ex2Tr": "{Ekonomik} kriz herkesi etkiledi.",
+"usage": "Eş anlamlı: barato / barata, asequible. Ekonomi la economía."
+},
+{
+"en": "el cabello",
+"tr": "saç (resmî)",
+"type": "isim · eril",
+"level": "B1",
+"ex": "Tiene el cabello rizado.",
+"exTr": "{Saçları} kıvırcık.",
+"ex2": "Usa un champú para el cabello seco.",
+"ex2Tr": "Kuru {saç} için şampuan kullanıyor.",
+"usage": "Eş anlamlı: el pelo. Pelo gündeliktir; cabello resmî ve reklam dilinde."
+},
+{
+"en": "el rostro",
+"tr": "yüz, çehre",
+"type": "isim · eril",
+"level": "B2",
+"ex": "Tenía una sonrisa en el rostro.",
+"exTr": "{Yüzünde} bir gülümseme vardı.",
+"ex2": "Su rostro me resulta familiar.",
+"ex2Tr": "{Yüzü} bana tanıdık geliyor.",
+"usage": "Eş anlamlı: la cara. Yazınsal ve resmî."
+},
+{
+"en": "suceder",
+"tr": "olmak, meydana gelmek",
+"type": "fiil",
+"level": "B1",
+"ex": "¿Qué sucedió ayer?",
+"exTr": "Dün ne {oldu}?",
+"ex2": "Esto sucede a menudo.",
+"ex2Tr": "Bu sık sık {olur}.",
+"usage": "Eş anlamlı: pasar, ocurrir. Olay el suceso; halef el sucesor."
+},
+{
+"en": "arrojar",
+"tr": "fırlatmak, atmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Prohibido arrojar basura.",
+"exTr": "Çöp {atmak} yasaktır.",
+"ex2": "Los datos arrojan resultados positivos.",
+"ex2Tr": "Veriler olumlu sonuçlar {ortaya koyuyor}.",
+"usage": "Eş anlamlı: tirar, lanzar. Mecazen sonuç vermek."
+},
+{
+"en": "currar",
+"tr": "çalışmak (gündelik, İspanya)",
+"type": "fiil",
+"level": "B2",
+"ex": "Mañana tengo que currar.",
+"exTr": "Yarın {çalışmam} lazım.",
+"ex2": "Curra en un bar.",
+"ex2Tr": "Bir barda {çalışıyor}.",
+"usage": "Eş anlamlı: trabajar, laborar. İş el curro (gündelik)."
+},
+{
+"en": "laborar",
+"tr": "çalışmak (resmî)",
+"type": "fiil",
+"level": "C1",
+"ex": "Laboró durante años en la empresa.",
+"exTr": "Şirkette yıllarca {çalıştı}.",
+"ex2": "Laboran por el bien común.",
+"ex2Tr": "Ortak iyilik için {çalışıyorlar}.",
+"usage": "Eş anlamlı: trabajar, currar. İş gücü laboral; laboratuvar el laboratorio."
+},
+{
+"en": "sumamente",
+"tr": "son derece",
+"type": "zarf",
+"level": "C1",
+"ex": "Es un tema sumamente delicado.",
+"exTr": "{Son derece} hassas bir konu.",
+"ex2": "Estoy sumamente agradecido.",
+"ex2Tr": "{Son derece} minnettarım.",
+"usage": "Eş anlamlı: muy, extremadamente. En yüksek sumo / suma."
+},
+{
+"en": "el temor",
+"tr": "korku, endişe",
+"type": "isim · eril",
+"level": "B2",
+"ex": "Tiene temor a volar.",
+"exTr": "Uçmaktan {korkuyor}.",
+"ex2": "Existe el temor de una nueva crisis.",
+"ex2Tr": "Yeni bir kriz {endişesi} var.",
+"usage": "Eş anlamlı: el miedo, el pavor, el terror. Korkmak temer."
+},
+{
+"en": "el pavor",
+"tr": "dehşet, aşırı korku",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Les tiene pavor a las arañas.",
+"exTr": "Örümceklerden {ödü kopuyor}.",
+"ex2": "Sintió pavor al ver el fuego.",
+"ex2Tr": "Ateşi görünce {dehşete düştü}.",
+"usage": "Eş anlamlı: el miedo, el temor, el terror. Korkunç pavoroso / pavorosa."
+},
+{
+"en": "el gozo",
+"tr": "sevinç, haz",
+"type": "isim · eril",
+"level": "C1",
+"ex": "Sintió un gran gozo al verla.",
+"exTr": "Onu görünce büyük bir {sevinç} duydu.",
+"ex2": "Mi gozo en un pozo.",
+"ex2Tr": "{Sevincim} kursağımda kaldı (deyim).",
+"usage": "Eş anlamlı: la alegría, la felicidad, la dicha. Keyfini çıkarmak gozar."
+},
+{
+"en": "cabreado / cabreada",
+"tr": "kızgın (gündelik, İspanya)",
+"type": "sıfat",
+"level": "B2",
+"ex": "Está cabreado con su jefe.",
+"exTr": "Patronuna {kızgın}.",
+"ex2": "Me tiene cabreada con sus mentiras.",
+"ex2Tr": "Yalanlarıyla beni {kızdırıyor}.",
+"usage": "Eş anlamlı: enfadado / enfadada, molesto / molesta, furioso / furiosa. Kızmak cabrearse."
+},
+{
+"en": "escapar",
+"tr": "kaçmak",
+"type": "fiil",
+"level": "B1",
+"ex": "El perro escapó de casa.",
+"exTr": "Köpek evden {kaçtı}.",
+"ex2": "No dejes escapar esta oportunidad.",
+"ex2Tr": "Bu fırsatı {kaçırma}.",
+"usage": "Eş anlamlı: huir, fugarse. Kaçış la escapada."
+},
+{
+"en": "fugarse",
+"tr": "firar etmek",
+"type": "fiil",
+"level": "C1",
+"ex": "Tres presos lograron fugarse.",
+"exTr": "Üç mahkûm {firar etmeyi} başardı.",
+"ex2": "Se fugó con su novio.",
+"ex2Tr": "Sevgilisiyle {kaçtı}.",
+"usage": "Eş anlamlı: huir, escapar. Firar la fuga."
+},
+{
+"en": "aguardar",
+"tr": "beklemek",
+"type": "fiil",
+"level": "C1",
+"ex": "Aguardamos su respuesta.",
+"exTr": "Cevabınızı {bekliyoruz}.",
+"ex2": "Nos aguarda un largo viaje.",
+"ex2Tr": "Bizi uzun bir yolculuk {bekliyor}.",
+"usage": "Eş anlamlı: esperar. Resmî ve yazınsal."
+},
+{
+"en": "posponer",
+"tr": "ertelemek",
+"type": "fiil",
+"level": "B2",
+"ex": "Pospusieron la reunión.",
+"exTr": "Toplantıyı {ertelediler}.",
+"ex2": "No pospongas tus sueños.",
+"ex2Tr": "Hayallerini {erteleme}.",
+"usage": "Eş anlamlı: aplazar, postergar, demorar. poner gibi çekimlenir."
+},
+{
+"en": "postergar",
+"tr": "ertelemek, geri plana atmak",
+"type": "fiil",
+"level": "C1",
+"ex": "Postergaron la decisión.",
+"exTr": "Kararı {ertelediler}.",
+"ex2": "Se siente postergado en el trabajo.",
+"ex2Tr": "İşte {geri plana atıldığını} hissediyor.",
+"usage": "Eş anlamlı: aplazar, posponer, demorar. g → gu: postergué."
+},
+{
+"en": "demorar",
+"tr": "geciktirmek, oyalanmak",
+"type": "fiil",
+"level": "B2",
+"ex": "El vuelo se demoró dos horas.",
+"exTr": "Uçuş iki saat {gecikti}.",
+"ex2": "No demores la respuesta.",
+"ex2Tr": "Cevabı {geciktirme}.",
+"usage": "Eş anlamlı: aplazar, posponer, postergar. Gecikme la demora."
 }
+],
+"esler": [
+[
+"bonito / bonita",
+"hermoso / hermosa",
+"precioso / preciosa",
+"bello / bella"
+],
+[
+"feo / fea",
+"horrible",
+"espantoso / espantosa"
+],
+[
+"grande",
+"enorme",
+"gigante"
+],
+[
+"pequeño / pequeña",
+"diminuto / diminuta",
+"menudo / menuda"
+],
+[
+"bueno / buena",
+"genial",
+"estupendo / estupenda",
+"excelente"
+],
+[
+"malo / mala",
+"terrible",
+"pésimo / pésima"
+],
+[
+"feliz",
+"contento / contenta",
+"alegre"
+],
+[
+"triste",
+"apenado / apenada",
+"deprimido / deprimida"
+],
+[
+"rápido / rápida",
+"veloz",
+"ágil"
+],
+[
+"lento / lenta",
+"pausado / pausada",
+"tardo / tarda"
+],
+[
+"difícil",
+"complicado / complicada",
+"duro / dura"
+],
+[
+"fácil",
+"sencillo / sencilla",
+"simple"
+],
+[
+"caliente",
+"cálido / cálida",
+"caluroso / calurosa"
+],
+[
+"frío / fría",
+"el helado",
+"fresco / fresca"
+],
+[
+"nuevo / nueva",
+"reciente",
+"moderno / moderna"
+],
+[
+"viejo / vieja",
+"antiguo / antigua",
+"usado / usada"
+],
+[
+"rico / rica",
+"adinerado / adinerada",
+"millonario / millonaria"
+],
+[
+"pobre",
+"necesitado / necesitada",
+"humilde"
+],
+[
+"inteligente",
+"listo / lista",
+"brillante"
+],
+[
+"cansado / cansada",
+"agotado / agotada",
+"fatigado / fatigada"
+],
+[
+"hambriento / hambrienta",
+"famélico / famélica"
+],
+[
+"limpio / limpia",
+"aseado / aseada",
+"impecable"
+],
+[
+"sucio / sucia",
+"manchado / manchada",
+"mugriento / mugrienta"
+],
+[
+"empezar",
+"comenzar",
+"iniciar"
+],
+[
+"terminar",
+"acabar",
+"finalizar"
+],
+[
+"hablar",
+"conversar",
+"charlar"
+],
+[
+"mirar",
+"ver",
+"observar"
+],
+[
+"escuchar",
+"oír",
+"atender"
+],
+[
+"caminar",
+"andar",
+"pasear"
+],
+[
+"correr",
+"trotar",
+"apresurarse"
+],
+[
+"entender",
+"comprender",
+"captar"
+],
+[
+"querer",
+"desear",
+"anhelar"
+],
+[
+"gustar",
+"encantar",
+"agradar"
+],
+[
+"tomar",
+"coger",
+"agarrar"
+],
+[
+"dar",
+"entregar",
+"ofrecer"
+],
+[
+"responder",
+"contestar",
+"replicar"
+],
+[
+"preguntar",
+"consultar",
+"interrogar"
+],
+[
+"pensar",
+"creer",
+"opinar"
+],
+[
+"encontrar",
+"hallar",
+"descubrir"
+],
+[
+"ayudar",
+"colaborar",
+"apoyar"
+],
+[
+"poner",
+"colocar",
+"meter"
+],
+[
+"sacar",
+"quitar",
+"retirar"
+],
+[
+"volver",
+"regresar",
+"retornar"
+],
+[
+"la casa",
+"el hogar",
+"el piso",
+"la vivienda"
+],
+[
+"el coche",
+"el automóvil",
+"el vehículo"
+],
+[
+"el trabajo",
+"el empleo",
+"la ocupación"
+],
+[
+"el dinero",
+"la pasta",
+"el efectivo"
+],
+[
+"el amigo / la amiga",
+"el compañero / la compañera",
+"el / la colega"
+],
+[
+"el niño / la niña",
+"el chico",
+"el crío / la cría",
+"el chaval / la chavala"
+],
+[
+"el / la estudiante",
+"el alumno / la alumna",
+"el / la escolar"
+],
+[
+"el profesor / la profesora",
+"el maestro / la maestra",
+"el / la docente"
+],
+[
+"el camino",
+"el sendero",
+"la ruta"
+],
+[
+"el problema",
+"la dificultad",
+"el lío"
+],
+[
+"la comida",
+"el alimento",
+"el plato"
+],
+[
+"la habitación",
+"cuarto / cuarta",
+"el dormitorio"
+],
+[
+"el regalo",
+"el obsequio",
+"el presente"
+],
+[
+"la idea",
+"el pensamiento",
+"la ocurrencia"
+],
+[
+"importante",
+"relevante",
+"fundamental",
+"esencial"
+],
+[
+"interesante",
+"fascinante",
+"atractivo / atractiva",
+"cautivador / cautivadora"
+],
+[
+"aburrido / aburrida",
+"monótono / monótona",
+"tedioso / tediosa",
+"pesado / pesada"
+],
+[
+"raro / rara",
+"extraño / extraña",
+"peculiar",
+"insólito / insólita"
+],
+[
+"peligroso / peligrosa",
+"arriesgado / arriesgada",
+"inseguro / insegura"
+],
+[
+"seguro / segura",
+"protegido / protegida",
+"fiable"
+],
+[
+"correcto / correcta",
+"exacto / exacta",
+"preciso / precisa",
+"acertado / acertada"
+],
+[
+"equivocado / equivocada",
+"erróneo / errónea",
+"incorrecto / incorrecta",
+"falso / falsa"
+],
+[
+"famoso / famosa",
+"conocido / conocida",
+"célebre",
+"popular"
+],
+[
+"tranquilo / tranquila",
+"calmado / calmada",
+"sereno / serena",
+"pacífico / pacífica"
+],
+[
+"ruidoso / ruidosa",
+"escandaloso / escandalosa",
+"bullicioso / bulliciosa"
+],
+[
+"generoso / generosa",
+"desprendido / desprendida",
+"altruista",
+"espléndido / espléndida"
+],
+[
+"tacaño / tacaña",
+"mezquino / mezquina",
+"avaro / avara",
+"rácano / rácana"
+],
+[
+"valiente",
+"atrevido / atrevida",
+"audaz",
+"intrépido / intrépida"
+],
+[
+"cobarde",
+"temeroso / temerosa",
+"miedoso / miedosa"
+],
+[
+"suficiente",
+"bastante",
+"adecuado / adecuada"
+],
+[
+"diferente",
+"distinto / distinta",
+"diverso / diversa",
+"variado / variada"
+],
+[
+"igual",
+"idéntico / idéntica",
+"similar",
+"semejante"
+],
+[
+"claro / clara",
+"evidente",
+"obvio / obvia",
+"manifiesto / manifiesta",
+"explícito / explícita",
+"diáfano / diáfana",
+"inequívoco / inequívoca"
+],
+[
+"el secreto",
+"oculto / oculta",
+"clandestino / clandestina",
+"confidencial"
+],
+[
+"lograr",
+"conseguir",
+"alcanzar"
+],
+[
+"intentar",
+"tratar de",
+"procurar",
+"probar"
+],
+[
+"mejorar",
+"perfeccionar",
+"optimizar",
+"progresar"
+],
+[
+"aumentar",
+"crecer",
+"incrementar",
+"elevarse"
+],
+[
+"disminuir",
+"reducir",
+"bajar",
+"decrecer"
+],
+[
+"cambiar",
+"modificar",
+"alterar",
+"transformar"
+],
+[
+"elegir",
+"escoger",
+"seleccionar",
+"optar"
+],
+[
+"explicar",
+"aclarar",
+"detallar",
+"exponer"
+],
+[
+"mostrar",
+"enseñar",
+"exhibir",
+"demostrar"
+],
+[
+"esconder",
+"ocultar",
+"camuflar",
+"encubrir"
+],
+[
+"permitir",
+"dejar",
+"autorizar",
+"consentir"
+],
+[
+"prohibir",
+"impedir",
+"vetar",
+"restringir"
+],
+[
+"aceptar",
+"admitir",
+"aprobar",
+"consentir"
+],
+[
+"rechazar",
+"negar",
+"denegar",
+"rehusar"
+],
+[
+"recordar",
+"acordarse",
+"rememorar",
+"evocar"
+],
+[
+"olvidar",
+"descuidar",
+"omitir",
+"pasar por alto"
+],
+[
+"preocuparse",
+"inquietarse",
+"angustiarse"
+],
+[
+"sorprenderse",
+"asombrarse",
+"admirarse"
+],
+[
+"resolver",
+"solucionar",
+"arreglar",
+"solventar"
+],
+[
+"crear",
+"formar",
+"producir",
+"generar"
+],
+[
+"el objetivo",
+"la meta",
+"el propósito",
+"la finalidad"
+],
+[
+"el resultado",
+"la consecuencia",
+"el efecto",
+"el desenlace"
+],
+[
+"la razón",
+"el motivo",
+"la causa",
+"el origen"
+],
+[
+"la oportunidad",
+"la ocasión",
+"la posibilidad",
+"la coyuntura"
+],
+[
+"el error",
+"el fallo",
+"la equivocación",
+"el defecto"
+],
+[
+"la ventaja",
+"el beneficio",
+"el provecho",
+"la utilidad"
+],
+[
+"la desventaja",
+"el inconveniente",
+"el perjuicio",
+"contra"
+],
+[
+"el desarrollo",
+"el progreso",
+"el avance",
+"la evolución"
+],
+[
+"la sociedad",
+"la comunidad",
+"la población",
+"la colectividad"
+],
+[
+"el ambiente",
+"el entorno",
+"medio / media",
+"la atmósfera"
+],
+[
+"la discusión",
+"el debate",
+"polémico / polémica",
+"la disputa"
+],
+[
+"el acuerdo",
+"el pacto",
+"el convenio",
+"el trato"
+],
+[
+"la habilidad",
+"la capacidad",
+"la destreza",
+"el talento"
+],
+[
+"la información",
+"el dato",
+"el conocimiento",
+"saber"
+],
+[
+"inevitable",
+"ineludible",
+"inexorable",
+"forzoso / forzosa"
+],
+[
+"temporal",
+"efímero / efímera",
+"transitorio / transitoria",
+"fugaz"
+],
+[
+"permanente",
+"perpetuo / perpetua",
+"perenne",
+"imperecedero / imperecedera"
+],
+[
+"abundante",
+"copioso / copiosa",
+"cuantioso / cuantiosa",
+"profuso / profusa"
+],
+[
+"escaso / escasa",
+"exiguo / exigua",
+"insuficiente",
+"precario / precaria"
+],
+[
+"incierto / incierta",
+"ambiguo / ambigua",
+"impreciso / imprecisa",
+"vago / vaga"
+],
+[
+"complicado / complicada",
+"intrincado / intrincada",
+"enrevesado / enrevesada",
+"complejo / compleja"
+],
+[
+"dañino / dañina",
+"perjudicial",
+"nocivo / nociva",
+"pernicioso / perniciosa"
+],
+[
+"beneficioso / beneficiosa",
+"provechoso / provechosa",
+"favorable",
+"ventajoso / ventajosa"
+],
+[
+"dudoso / dudosa",
+"sospechoso / sospechosa",
+"cuestionable",
+"discutible"
+],
+[
+"absurdo / absurda",
+"disparatado / disparatada",
+"ilógico / ilógica",
+"incongruente"
+],
+[
+"innecesario / innecesaria",
+"superfluo / superflua",
+"prescindible",
+"redundante"
+],
+[
+"obligatorio / obligatoria",
+"imperativo / imperativa",
+"preceptivo / preceptiva",
+"ineludible"
+],
+[
+"delicado / delicada",
+"sutil",
+"frágil",
+"vulnerable"
+],
+[
+"estricto / estricta",
+"riguroso / rigurosa",
+"severo / severa",
+"inflexible"
+],
+[
+"terco / terca",
+"obstinado / obstinada",
+"testarudo / testaruda",
+"pertinaz"
+],
+[
+"compatible",
+"afín",
+"congruente",
+"armónico / armónica"
+],
+[
+"extraordinario / extraordinaria",
+"excepcional",
+"insólito / insólita",
+"prodigioso / prodigiosa"
+],
+[
+"común",
+"trivial",
+"banal",
+"cotidiano / cotidiana"
+],
+[
+"revelar",
+"divulgar",
+"desvelar",
+"poner de manifiesto"
+],
+[
+"destacar",
+"enfatizar",
+"recalcar",
+"subrayar"
+],
+[
+"incluir",
+"abarcar",
+"englobar",
+"comprender"
+],
+[
+"aliviar",
+"mitigar",
+"atenuar",
+"paliar"
+],
+[
+"empeorar",
+"agravar",
+"exacerbar",
+"deteriorar"
+],
+[
+"acelerar",
+"agilizar",
+"impulsar",
+"precipitar"
+],
+[
+"impedir",
+"obstaculizar",
+"entorpecer",
+"frustrar"
+],
+[
+"eliminar",
+"erradicar",
+"suprimir",
+"abolir"
+],
+[
+"mantener",
+"sostener",
+"preservar",
+"perpetuar"
+],
+[
+"adivinar",
+"predecir",
+"vaticinar",
+"augurar"
+],
+[
+"convencer",
+"persuadir",
+"inducir"
+],
+[
+"culpar",
+"acusar",
+"imputar",
+"incriminar"
+],
+[
+"justificar",
+"respaldar",
+"legitimar",
+"fundamentar"
+],
+[
+"negar",
+"refutar",
+"desmentir",
+"rebatir"
+],
+[
+"provocar",
+"incitar",
+"instigar",
+"suscitar"
+],
+[
+"adaptarse",
+"adecuarse",
+"amoldarse",
+"asimilarse"
+],
+[
+"notar",
+"percibir",
+"discernir",
+"vislumbrar"
+],
+[
+"preferir",
+"inclinarse por",
+"decantarse por",
+"anteponer"
+],
+[
+"resumir",
+"sintetizar",
+"compendiar",
+"recapitular"
+],
+[
+"interpretar",
+"descifrar",
+"dilucidar",
+"glosar"
+],
+[
+"el obstáculo",
+"la traba",
+"el impedimento",
+"el escollo"
+],
+[
+"la crisis",
+"el colapso",
+"la debacle",
+"la hecatombe"
+],
+[
+"la cima",
+"la cumbre",
+"el apogeo",
+"el auge"
+],
+[
+"la caída",
+"el declive",
+"la decadencia",
+"el retroceso"
+],
+[
+"la contradicción",
+"la paradoja",
+"la discrepancia",
+"la incongruencia"
+],
+[
+"la característica",
+"el rasgo",
+"el atributo",
+"la peculiaridad"
+],
+[
+"la tendencia",
+"la inclinación",
+"la propensión",
+"el sesgo"
+],
+[
+"el prejuicio",
+"la parcialidad",
+"la predisposición",
+"la prevención"
+],
+[
+"el privilegio",
+"la prerrogativa",
+"la prebenda",
+"la concesión"
+],
+[
+"la señal",
+"el indicio",
+"el vestigio",
+"el síntoma"
+],
+[
+"el alcance",
+"la envergadura",
+"la magnitud",
+"el ámbito"
+],
+[
+"la confusión",
+"el caos",
+"el desorden",
+"el desconcierto"
+],
+[
+"pero",
+"sin embargo",
+"no obstante",
+"ahora bien"
+],
+[
+"también",
+"además",
+"asimismo",
+"igualmente",
+"de igual modo"
+],
+[
+"porque",
+"ya que",
+"puesto que",
+"dado que",
+"en vista de que"
+],
+[
+"por eso",
+"por lo tanto",
+"por consiguiente",
+"en consecuencia"
+],
+[
+"aunque",
+"a pesar de que",
+"pese a que",
+"aun cuando"
+],
+[
+"por ejemplo",
+"como",
+"a modo de ejemplo",
+"pongamos por caso"
+],
+[
+"en resumen",
+"en conclusión",
+"en síntesis",
+"en definitiva"
+],
+[
+"sobre",
+"acerca de",
+"en cuanto a",
+"respecto a"
+],
+[
+"si",
+"en caso de que",
+"siempre y cuando",
+"a condición de que"
+],
+[
+"antes",
+"previamente",
+"con anterioridad"
+],
+[
+"después",
+"luego",
+"más tarde",
+"posteriormente",
+"ulteriormente"
+],
+[
+"caro / cara",
+"costoso / costosa",
+"elevado / elevada"
+],
+[
+"barato / barata",
+"económico / económica",
+"asequible"
+],
+[
+"el lugar",
+"el sitio",
+"el espacio"
+],
+[
+"el pelo",
+"el cabello"
+],
+[
+"caro / cara",
+"el rostro"
+],
+[
+"pasar",
+"ocurrir",
+"suceder"
+],
+[
+"tirar",
+"lanzar",
+"arrojar"
+],
+[
+"trabajar",
+"currar",
+"laborar"
+],
+[
+"muy",
+"sumamente",
+"extremadamente"
+],
+[
+"el miedo",
+"el temor",
+"el pavor",
+"el terror"
+],
+[
+"la alegría",
+"la felicidad",
+"el gozo",
+"la dicha"
+],
+[
+"enfadado / enfadada",
+"molesto / molesta",
+"furioso / furiosa",
+"cabreado / cabreada"
+],
+[
+"huir",
+"escapar",
+"fugarse"
+],
+[
+"esperar",
+"aguardar"
+],
+[
+"aplazar",
+"posponer",
+"postergar",
+"demorar"
+]
 ]
 };
