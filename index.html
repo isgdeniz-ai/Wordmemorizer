@@ -23,7 +23,7 @@
             ko: { ad: 'Korece', bayrak: '🇰🇷', tts: 'ko-KR', rx: /^ko/i, test: true, alt: 'TOPIK 1–6 · okunuşlu' }
         };
         window.DIL_PAKET_SURUM = '110';
-        window.GRAMER_SURUM = '8';
+        window.GRAMER_SURUM = '33';
         (function () {
             var d = 'en', test = false;
             try {
@@ -2325,8 +2325,13 @@
         .ss-ses-b { flex: 1; border: 1.5px solid #cfe9e1; background: #eef8f5; color: #0b6457; font-weight: 800; font-size: 15px; padding: 12px; border-radius: 14px; cursor: pointer; font-family: inherit; }
         .ss-yaz { display: block; width: 100%; font-size: 17px; padding: 12px 14px; border: 2px solid #e3e8f1; border-radius: 14px; background: #fff; color: #172033; font-family: inherit; resize: none; outline: none; }
         .ss-yaz:focus { border-color: #0f8a77; }
-        .ss-harfler { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-        .ss-harfler button { min-width: 40px; height: 40px; border: 1px solid #d6dde8; background: #fff; border-radius: 10px; font-size: 17px; font-weight: 700; color: #172033; cursor: pointer; font-family: inherit; }
+        .ss-yaz-k { border: 2px solid #e3e8f1; border-radius: 14px; background: #fff; overflow: hidden; }
+        .ss-yaz-k:focus-within { border-color: #0f8a77; }
+        .ss-yaz-k .ss-yaz { border: 0; border-radius: 0; }
+        .ss-harf-s { padding: 7px 10px 9px; border-top: 1px dashed #e3e8f1; background: #f8fafc; }
+        .ss-harf-s small { display: block; font-size: 12px; font-weight: 600; color: #8a93a3; margin-bottom: 6px; }
+        .ss-harf-s div { display: flex; flex-wrap: wrap; gap: 5px; }
+        .ss-harf-s button { width: 34px; height: 34px; padding: 0; border: 1px solid #dfe4ec; background: #fff; border-radius: 9px; font-size: 16px; font-weight: 600; color: #33415a; cursor: pointer; font-family: inherit; }
         .ss-hiza { display: flex; flex-wrap: wrap; gap: 6px; font-size: 17px; margin: 4px 0 10px; }
         .ss-w { display: inline-flex; flex-direction: column; align-items: center; padding: 4px 8px; border-radius: 8px; font-weight: 700; line-height: 1.25; }
         .ss-w small { font-size: 11.5px; font-weight: 600; text-decoration: line-through; opacity: .85; }
@@ -2398,8 +2403,8 @@
         html.karanlik .ss-adimc .gecti i { background: #12301c; color: #8adc9e; border-color: #1f4a2e; }
         html.karanlik .ss-acik, html.karanlik .ss-skor-y p, html.karanlik .ss-pop-t, html.karanlik .ss-davet p { color: #c9d1de; }
         html.karanlik .ss-not, html.karanlik .ss-durum, html.karanlik .ss-hak, html.karanlik .ss-onceki, html.karanlik .ss-plan-s small, html.karanlik .ss-c-t, html.karanlik .ss-tr, html.karanlik .ss-mik-y, html.karanlik .ss-skor-y span, html.karanlik .ss-skor-d small, html.karanlik .ss-sec-k, html.karanlik .ss-m-bas small, html.karanlik .ss-bilinmeyen > p, html.karanlik .ss-bk small, html.karanlik .ss-cvp span, html.karanlik .ss-b-y b small, html.karanlik .ss-lejant { color: #9aa4b5; }
-        html.karanlik .ss-plan-s, html.karanlik .ss-dinle, html.karanlik .ss-skor, html.karanlik .ss-metin, html.karanlik .ss-hedef-tr, html.karanlik .ss-okunacak, html.karanlik .ss-beceri, html.karanlik .ss-bilinmeyen, html.karanlik .ss-pop, html.karanlik .ss-yaz, html.karanlik .ss-oz-b, html.karanlik .ss-cip, html.karanlik .ss-harfler button, html.karanlik .ss-k-b { background: #1d1912; border-color: #4a3d22; }
-        html.karanlik .ss-plan-s b, html.karanlik .ss-oynat-y, html.karanlik .ss-skor-d b, html.karanlik .ss-skor-y b, html.karanlik .ss-m-bas, html.karanlik .ss-c-y, html.karanlik .ss-pop-ust b, html.karanlik .ss-yaz, html.karanlik .ss-harfler button, html.karanlik .ss-hedef-tr, html.karanlik .ss-cip, html.karanlik .ss-okunacak, html.karanlik .ss-b-y b, html.karanlik .ss-b em, html.karanlik .ss-bilinmeyen > b, html.karanlik .ss-bk b, html.karanlik .ss-cvp b, html.karanlik .ss-duydum, html.karanlik .ss-k-b, html.karanlik .ss-oz-b { color: #e8ecf3; }
+        html.karanlik .ss-plan-s, html.karanlik .ss-dinle, html.karanlik .ss-skor, html.karanlik .ss-metin, html.karanlik .ss-hedef-tr, html.karanlik .ss-okunacak, html.karanlik .ss-beceri, html.karanlik .ss-bilinmeyen, html.karanlik .ss-pop, html.karanlik .ss-yaz, html.karanlik .ss-oz-b, html.karanlik .ss-cip, html.karanlik .ss-k-b, html.karanlik .ss-yaz-k { background: #1d1912; border-color: #4a3d22; }
+        html.karanlik .ss-plan-s b, html.karanlik .ss-oynat-y, html.karanlik .ss-skor-d b, html.karanlik .ss-skor-y b, html.karanlik .ss-m-bas, html.karanlik .ss-c-y, html.karanlik .ss-pop-ust b, html.karanlik .ss-yaz, html.karanlik .ss-hedef-tr, html.karanlik .ss-cip, html.karanlik .ss-okunacak, html.karanlik .ss-b-y b, html.karanlik .ss-b em, html.karanlik .ss-bilinmeyen > b, html.karanlik .ss-bk b, html.karanlik .ss-cvp b, html.karanlik .ss-duydum, html.karanlik .ss-k-b, html.karanlik .ss-oz-b { color: #e8ecf3; }
         html.karanlik .ss-oynat, html.karanlik .ss-mik, html.karanlik .ss-k-b.ana, html.karanlik .ss-ekle { background: #f5a623; color: #1b1300; border-color: #f5a623; box-shadow: none; }
         html.karanlik .ss-oynat:disabled { background: #3a3326; color: #7d7464; }
         html.karanlik .ss-mik.dinliyor { background: #ff9f43; }
@@ -2421,7 +2426,10 @@
         html.karanlik .ss-pop-l, html.karanlik .ss-ekli, html.karanlik .ss-bk em { color: #ffd166; }
         html.karanlik .ss-pop-s, html.karanlik .ss-bk { border-color: #3a3326; }
         html.karanlik .ss-ses-b { background: #3a2c10; border-color: #f5a623; color: #ffd166; }
-        html.karanlik .ss-yaz:focus { border-color: #f5a623; }
+        html.karanlik .ss-yaz-k:focus-within { border-color: #f5a623; }
+        html.karanlik .ss-harf-s { background: #241f16; border-color: #4a3d22; }
+        html.karanlik .ss-harf-s small { color: #9aa4b5; }
+        html.karanlik .ss-harf-s button { background: #2e281c; border-color: #4a3d22; color: #ffe39a; }
         html.karanlik .ss-w.tam { background: #12301c; color: #8adc9e; }
         html.karanlik .ss-w.aksan { background: #3a2c10; color: #ffd166; }
         html.karanlik .ss-w.yanlis { background: #2e1a10; color: #ff9f43; }
@@ -2444,6 +2452,17 @@
         html.karanlik .gr-ders.ss-satir { background: #1d1912; border-color: #4a3d22; }
         html.karanlik .gr-ders.ss-satir .gr-no { background: #3a2c10; color: #ffd166; }
         html.karanlik .gr-ders.ss-satir.bitti .gr-no { background: #f5a623; color: #1b1300; }
+        .if-gr-ders { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 14px; margin-bottom: 12px; border: 1.5px solid #0f8a77; border-radius: 16px; background: #e3f5ee; cursor: pointer; text-align: left; font-family: inherit; }
+        .if-gr-i { font-size: 24px; flex: none; }
+        .if-gr-y { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+        .if-gr-y b { font-size: 15.5px; color: #0b6457; }
+        .if-gr-y small { font-size: 12.5px; color: #33415a; }
+        .if-gr-ders em { font-style: normal; font-size: 22px; font-weight: 800; color: #0b6457; }
+        .if-gr-alt { font-size: 12.5px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: #6b7385; margin: 4px 2px 8px; }
+        html.karanlik .if-gr-ders { background: #3a2c10; border-color: #f5a623; }
+        html.karanlik .if-gr-y b, html.karanlik .if-gr-ders em { color: #ffd166; }
+        html.karanlik .if-gr-y small { color: #e8ecf3; }
+        html.karanlik .if-gr-alt { color: #9aa4b5; }
         html.karanlik .gr-basla { background: #f5a623 !important; color: #1b1300; }
         html.karanlik .gr-ikincil { background: #3a3326; color: #f3ecdf; border: 1px solid #5a4a2a; }
         html.karanlik .gr-ders.bitti .gr-sag em { color: #ffd166; }
@@ -3043,7 +3062,7 @@
         <div class="ck-grup">
             <div class="ck-gb">OKU VE ÖĞREN</div>
             <button class="ck-oge sadece-en" onclick="cekmeceGit('metin')"><span class="ck-ik" style="background:#fff1e0;color:#c46a00"><i data-ikon="kitap"></i></span><span><b>Metinler</b><small>Sesli hikâyeler ve podcastler</small></span></button>
-            <button class="ck-oge sadece-yeni" onclick="cekmeceGit('gramer')"><span class="ck-ik" style="background:#e3f5ee;color:#0f8a77"><i data-ikon="katman"></i></span><span><b>Gramer Dersleri<span class="ck-yeni">YENİ</span></b><small>Kısa dersler ve alıştırmalar</small></span></button>
+            <button class="ck-oge sadece-yeni" id="ck-gramer" onclick="cekmeceGit('gramer')"><span class="ck-ik" style="background:#e3f5ee;color:#0f8a77"><i data-ikon="katman"></i></span><span><b>Gramer Dersleri<span class="ck-yeni">YENİ</span></b><small>Kısa dersler ve alıştırmalar</small></span></button>
             <button class="ck-oge sadece-en" onclick="cekmeceGit('ifade')"><span class="ck-ik" style="background:#f0eaff;color:#6b3fd4"><i data-ikon="katman"></i></span><span><b>Gramer & Deyimler</b><small>Deyimler, gramer, sokak ağzı</small></span></button>
             <button class="ck-oge sadece-en" onclick="cekmeceGit('diyalog')"><span class="ck-ik" style="background:#e3f5ee;color:#0f7a5c"><i data-ikon="sohbet"></i></span><span><b>Diyaloglar<span class="ck-yeni">YENİ</span></b><small>Konuşmaya katıl, gramerle öğren</small></span></button>
         </div>
@@ -10887,7 +10906,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-01 · es-a1-son · b2-gr-tam · g2';
+        const YAPIM = '2026-12-02 · en-gr-yayin · ss-2bolum · g2';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -13638,11 +13657,16 @@
 
             document.getElementById('if-sayi').textContent = liste.length + ' kayıt';
             const el = document.getElementById('if-liste');
+            // Gramer sekmesinde once adim adim dersler, altinda metinlerdeki yapilar
+            const ders = (ifSekme === 'gramer' && typeof gramerGorunur === 'function' && gramerGorunur())
+                ? '<button class="if-gr-ders" onclick="gramerAc()"><span class="if-gr-i">📗</span><span class="if-gr-y"><b>Gramer Dersleri</b><small>A1\'den C1\'e adım adım dersler ve alıştırmalar</small></span><em>›</em></button>' +
+                  '<div class="if-gr-alt">Metinlerdeki yapılar</div>'
+                : '';
             if (!liste.length) {
-                el.innerHTML = '<div class="if-bos">Sonuç bulunamadı.</div>';
+                el.innerHTML = ders + '<div class="if-bos">Sonuç bulunamadı.</div>';
                 return;
             }
-            el.innerHTML = liste.map(x =>
+            el.innerHTML = ders + liste.map(x =>
                 '<div class="if-kart ' + x.tip + '" onclick="ifadeAc(&#39;' + x.k.replace(/'/g, "\'") + '&#39;)">' +
                 '<b>' + x.ad + '</b>' + (x.tr ? '<div class="if-tr">' + x.tr + '</div>' : '') +
                 '</div>').join('');
@@ -16937,7 +16961,7 @@
             }
             h += '</section>';
 
-            // 2b) gramer dersleri (yeni diller)
+            // 2b) gramer dersleri
             h += gramerPanoKart();
 
             // 3) gunun kelimesi
@@ -17033,30 +17057,32 @@
             _grDers = null; _grTest = null;
             var P = window.GRAMER_PAKET, d = gramerDurum(), oz = gramerOzet();
             _grUst('Gramer Dersleri', dilAd() + ' · ' + oz.tamam + ' / ' + oz.toplam + ' ders tamamlandı');
-            var h = '<p class="gr-giris">Kelime kartlarındaki "gramer dersi" notları burada. Her ders birkaç dakika sürer ve sonunda kısa bir alıştırma var.</p>';
+            var h = '<p class="gr-giris">' + (P.giris || 'Kelime kartlarındaki "gramer dersi" notları burada. Her ders birkaç dakika sürer ve sonunda kısa bir alıştırma var.') + '</p>';
             h += '<div class="gr-ilerleme"><i style="width:' + Math.round(oz.toplam ? oz.tamam / oz.toplam * 100 : 0) + '%"></i></div>';
-            var svAd = { 'A1': 'Başlangıç', 'A2': 'Temel', 'B1': 'Orta', 'B2': 'İyi', 'TOPIK 1': 'Başlangıç', 'TOPIK 2': 'Temel', 'TOPIK 3': 'Orta', 'TOPIK 4': 'İyi' };
-            var svler = []; P.dersler.forEach(function (x) { if (svler.indexOf(x.seviye) < 0) svler.push(x.seviye); });
+            var svAd = Object.assign({ 'A1': 'Başlangıç', 'A2': 'Temel', 'B1': 'Orta', 'B2': 'İyi', 'C1': 'İleri', 'TOPIK 1': 'Başlangıç', 'TOPIK 2': 'Temel', 'TOPIK 3': 'Orta', 'TOPIK 4': 'İyi' }, P.seviyeAd || {});
+            // Satirlar: yazilmis dersler ve "yakinda" konular. Plan ogesi metin ya da { sv, b, ss }.
+            var satir = P.dersler.map(function (x) { return { x: x, sv: x.seviye }; }).concat((P.plan || []).map(function (p) {
+                return typeof p === 'string' ? { p: p, sv: null } : { p: p.b, sv: p.sv, ss: !!p.ss };
+            }));
+            var svler = []; satir.forEach(function (s) { if (s.sv && svler.indexOf(s.sv) < 0) svler.push(s.sv); });
             var svOnceki = null, no = 0;
-            h += '<div class="gr-liste">' + P.dersler.map(function (x, i) {
-                var t = d[x.id], bas = '', ss = x.tur === 'seviye-sonu';
+            h += '<div class="gr-liste">' + satir.map(function (s) {
+                var x = s.x, bas = '', ss = x ? x.tur === 'seviye-sonu' : s.ss;
                 if (!ss) no++;
-                if (svler.length > 1 && x.seviye !== svOnceki) {
-                    svOnceki = x.seviye;
-                    var grup = P.dersler.filter(function (y) { return y.seviye === x.seviye; });
-                    var bit = grup.filter(function (y) { return d[y.id]; }).length;
-                    bas = '<div class="gr-seviye"><span class="gr-sv">' + _kacis(x.seviye) + '</span><b>' + _kacis(svAd[x.seviye] || '') + '</b><small>' + bit + ' / ' + grup.length + '</small></div>';
+                if (svler.length > 1 && s.sv && s.sv !== svOnceki) {
+                    svOnceki = s.sv;
+                    var grup = satir.filter(function (y) { return y.sv === s.sv; });
+                    var bit = grup.filter(function (y) { return y.x && d[y.x.id]; }).length;
+                    bas = '<div class="gr-seviye"><span class="gr-sv">' + _kacis(s.sv) + '</span><b>' + _kacis(svAd[s.sv] || '') + '</b><small>' + bit + ' / ' + grup.length + '</small></div>';
                 }
+                if (!x) return bas + '<div class="gr-ders yakinda' + (ss ? ' ss-satir' : '') + '"><span class="gr-no">' + (ss ? '🎧' : no) + '</span>' +
+                                     '<span class="gr-yazi"><b>' + _kacis(s.p) + '</b><small>Yakında</small></span></div>';
+                var t = d[x.id];
                 return bas + '<button class="gr-ders' + (ss ? ' ss-satir' : '') + (t ? ' bitti' : '') + (oz.sonraki && oz.sonraki.id === x.id ? ' siradaki' : '') + '" onclick="gramerDersAc(\'' + x.id + '\')">' +
                     '<span class="gr-no">' + (t ? '✓' : (ss ? '🎧' : no)) + '</span>' +
                     '<span class="gr-yazi"><b>' + _kacis(x.baslik) + '</b><small>' + _kacis(x.kisa || '') + '</small></span>' +
                     '<span class="gr-sag">' + (t ? '<em>' + (ss ? '%' + t.skor : t.skor + '/' + t.toplam) + '</em>' : '<em>' + (x.sure || 5) + ' dk</em>') + '</span></button>';
-            }).join('');
-            (P.plan || []).forEach(function (ad, i) {
-                h += '<div class="gr-ders yakinda"><span class="gr-no">' + (no + i + 1) + '</span>' +
-                     '<span class="gr-yazi"><b>' + _kacis(ad) + '</b><small>Yakında</small></span></div>';
-            });
-            h += '</div>';
+            }).join('') + '</div>';
             var g = document.getElementById('gr-govde');
             g.innerHTML = h; g.scrollTop = 0;
         }
@@ -17076,7 +17102,7 @@
                     h += '<section class="gr-metin">' + (b.h ? '<h3>' + _kacis(b.h) + '</h3>' : '') + '<p>' + _grMetin(b.m) + '</p></section>';
                 } else if (b.t === 'kiyas') {
                     h += '<section class="gr-kiyas"><h3>' + _kacis(b.h || 'Türkçeyle yan yana') + '</h3>' + (b.m ? '<p>' + _grMetin(b.m) + '</p>' : '') + '<div class="gr-ky-liste">' + b.l.map(function (o) {
-                        return '<div class="gr-ky"><span class="gr-ky-h tr"><i>🇹🇷</i><b>' + _grRenk(o[0]) + '</b></span><span class="gr-ky-ok">↔</span><span class="gr-ky-h"><i>' + (ko ? '🇰🇷' : '🇪🇸') + '</i><b>' + _grRenk(o[1]) + (o[2] ? '<small class="gr-rom">' + _grRenk(o[2]) + '</small>' : '') + '</b></span></div>';
+                        return '<div class="gr-ky"><span class="gr-ky-h tr"><i>🇹🇷</i><b>' + _grRenk(o[0]) + '</b></span><span class="gr-ky-ok">↔</span><span class="gr-ky-h"><i>' + ((window.DIL_BILGI || {}).bayrak || '🇬🇧') + '</i><b>' + _grRenk(o[1]) + (o[2] ? '<small class="gr-rom">' + _grRenk(o[2]) + '</small>' : '') + '</b></span></div>';
                     }).join('') + '</div></section>';
                 } else if (b.t === 'ipucu') {
                     h += '<section class="gr-ipucu"><b>💡 ' + _kacis(b.h || 'İpucu') + '</b><p>' + _grMetin(b.m) + '</p></section>';
@@ -17161,9 +17187,12 @@
             var g = document.getElementById('gr-govde');
             g.innerHTML = h; g.scrollTop = 0;
         }
-        // Ana sayfa kartı (yalnızca yeni diller)
+        // Gramer dersleri bütün dillerde görünür. İngilizce dersler 2026-12-02'de yayına alındı;
+        // İspanyolca ve Korece henüz dil düzeyinde test modunda (DILLER[..].test).
+        function gramerGorunur() { return true; }
+        (function () { var b = document.getElementById('ck-gramer'); if (b && window.DIL === 'en' && gramerGorunur()) b.classList.remove('sadece-yeni'); })();
         function gramerPanoKart() {
-            if (window.DIL === 'en') return '';
+            if (!gramerGorunur()) return '';
             var oz = gramerOzet();
             if (!oz) { gramerPaketYukle(function (ok) { if (ok) { try { anaSayfaCiz(); } catch (e) { } } }); return ''; }
             var oran = oz.toplam ? oz.tamam / oz.toplam : 0;
@@ -17185,17 +17214,18 @@
         // Yoksa tarayicinin konusma tanimasi, o da yoksa kendini degerlendirme.
         // ==========================================
         var _ss = null;                    // acik birimin durumu; ekran kapansa da oturum boyunca kalir
-        var _ssTok = 0, _ssUtt = null, _ssZ = null, _ssTn = null, _ssTnSay = 0, _ssTanimaYok = false;
+        var _ssTok = 0, _ssUttler = [], _ssTn = null, _ssTnSay = 0, _ssTanimaYok = false;
         var SS_HAK = 2;                    // metinsiz dinleme hakki
         var SS_TAHMIN = [['Neredeyse hepsini', 90], ['Çoğunu', 70], ['Yarısını', 50], ['Çok azını', 20]];
         var SS_ADIMLAR = ['Dinle', 'Metinle dinle', 'Alıştırmalar', 'Sonuç'];
         var SS_HARF = { es: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü'] };
         var SS_TUR = { dikte: ['✍️', 'Dinle ve yaz'], sirala: ['🧩', 'Kelimeleri sırala'], oku: ['🎤', 'Sesli oku'], kelime: ['📚', 'Kelime sorusu'] };
-        var _ssNoktaRx = (function () { try { return new RegExp('[^\\p{L}\\p{N}\\s]', 'gu'); } catch (e) { return /[.,;:!?¿¡"'«»()\-–—…]/g; } })();
+        // Kesme işareti (it's, don't) kelimenin parçası sayılır; diğer noktalama atılır
+        var _ssNoktaRx = (function () { try { return new RegExp("[^\\p{L}\\p{N}\\s']", 'gu'); } catch (e) { return /[.,;:!?¿¡"«»()\-–—…]/g; } })();
 
         function _ssYeni(x) {
             return { x: x, adim: 'dinle', giriste: true, basladi: false,
-                     cal: { sira: 0, oynuyor: false, biten: 0, hata: false, calisti: false },
+                     cal: { sira: 0, oynuyor: false, biten: 0, hata: false },
                      tahmin: null, anl: null, puanAnlama: null,
                      metin: { tr: false, yavas: false, oynuyor: false },
                      bakilan: {}, bilinmeyen: {}, egz: null, son: null };
@@ -17220,9 +17250,10 @@
         }
         // Karsilastirma icin sade bicim: kucuk harf, noktalama yok; aksanKalsin yoksa aksansiz (ñ -> n)
         function _ssSade(s, aksanKalsin) {
-            var t = String(s || '').toLowerCase();
+            var t = String(s || '').toLowerCase().replace(/[’‘`´]/g, "'");
             if (!aksanKalsin && t.normalize) t = t.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
-            return t.replace(_ssNoktaRx, ' ').replace(/\s+/g, ' ').trim();
+            if (!aksanKalsin) t = t.replace(/'/g, '');
+            return t.replace(_ssNoktaRx, ' ').replace(/(^|\s)'+|'+(?=\s|$)/g, '$1').replace(/\s+/g, ' ').trim();
         }
         function _ssMesafe(a, b) {
             var d = [], i, j;
@@ -17238,34 +17269,64 @@
             return (typeof g[0] === 'string' ? [g] : g).map(function (a) { return a[2]; }).filter(Boolean);
         }
 
-        // ---- seslendirme: cumle cumle, onend gelmezse yedek zamanlayici ilerletir ----
-        function _ssKonus(metin, hiz, bitti, gecikme) {
-            var tok = _ssTok, cagrildi = false, z = null;
-            var son = function (ok) {
-                if (cagrildi) return;
-                cagrildi = true; clearTimeout(z);
+        // ---- seslendirme ----
+        // Cumleler motora tek seferde sirayla verilir (kuyruk): motor aralarinda yalnizca dogal cumle
+        // duraklamasi birakir, okuma akici olur. Her cumlenin baslangici 'her' ile bildirilir (vurgu,
+        // ilerleme). onstart/onend gelmeyen cihazlarda bekci, tahmini sure dolunca sonraki cumleye gecer.
+        function _ssKuyruk(metinler, hiz, her, bitti, gecikme) {
+            var tok = _ssTok, n = metinler.length, simdi = -1, son = false, bekci = null, sonOlay = 0, sesGeldi = false;
+            hiz = hiz || 0.9;
+            var bitir = function (ok) {
+                if (son) return;
+                son = true; clearInterval(bekci);
                 if (tok === _ssTok && bitti) bitti(ok);
             };
-            if (!('speechSynthesis' in window)) { setTimeout(function () { son(false); }, 0); return; }
+            var git = function (i) {
+                if (son || tok !== _ssTok || i >= n) return;
+                sonOlay = Date.now();
+                if (i === simdi) return;
+                simdi = i;
+                if (her) her(i);
+            };
+            if (!('speechSynthesis' in window) || !n) { setTimeout(function () { bitir(false); }, 0); return; }
             var basla = function () {
                 if (tok !== _ssTok) return;
-                var synth = window.speechSynthesis;
+                var synth = window.speechSynthesis, v = _pickEnglishVoice();
                 try { synth.resume(); } catch (e) { }
-                var u = new SpeechSynthesisUtterance(metin);
-                u.lang = DIL_TTS; u.rate = hiz || 0.9;
-                var v = _pickEnglishVoice(); if (v) u.voice = v;
-                u.onend = function () { son(true); };
-                u.onerror = function (e) { var h = e && e.error; son(h === 'interrupted' || h === 'canceled' ? 'iptal' : false); };
-                _ssUtt = u;   // referanssiz kalan soz bazi tarayicilarda yarida kesilir, onend gelmez
-                var n = String(metin).split(/\s+/).length;
-                z = setTimeout(function () { son(true); }, Math.max(3500, n * 650 / (hiz || 0.9)) + 2500);
-                try { synth.speak(u); } catch (e) { son(false); }
+                // referanslar saklanir: sahipsiz kalan sozun onend'i bazi tarayicilarda hic gelmez
+                _ssUttler = metinler.map(function (m, i) {
+                    var u = new SpeechSynthesisUtterance(m);
+                    u.lang = DIL_TTS; u.rate = hiz;
+                    if (v) u.voice = v;
+                    u.onstart = function () { sesGeldi = true; git(i); };
+                    u.onend = function () {
+                        if (son || tok !== _ssTok) return;
+                        sesGeldi = true;
+                        if (i === n - 1) bitir(true); else git(i + 1);
+                    };
+                    u.onerror = function (e) {
+                        var h = e && e.error;
+                        if (h === 'interrupted' || h === 'canceled') { bitir('iptal'); return; }
+                        if (!sesGeldi && i === 0) { bitir(false); try { synth.cancel(); } catch (x) { } return; }
+                        if (i === n - 1) bitir(true); else git(i + 1);
+                    };
+                    return u;
+                });
+                git(0);
+                _ssUttler.forEach(function (u) { try { synth.speak(u); } catch (e) { } });
+                bekci = setInterval(function () {
+                    if (son || tok !== _ssTok) { clearInterval(bekci); return; }
+                    var k = String(metinler[Math.max(0, simdi)]).split(/\s+/).length;
+                    if (Date.now() - sonOlay > k * 650 / hiz + 2500) {
+                        if (simdi + 1 < n) git(simdi + 1); else bitir(true);
+                    }
+                }, 400);
             };
             if (gecikme) setTimeout(basla, gecikme); else basla();
         }
+        function _ssKonus(metin, hiz, bitti, gecikme) { _ssKuyruk([metin], hiz, null, bitti, gecikme); }
         function ssSesDur() {
             _ssTok++;
-            clearTimeout(_ssZ);
             try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) { }
             if (_ss) { _ss.cal.oynuyor = false; _ss.metin.oynuyor = false; }
         }
@@ -17295,6 +17356,9 @@
             }).join('') + '</div>';
             var d = gramerDurum(), eksik = window.GRAMER_PAKET.dersler.filter(function (y) { return y.seviye === x.seviye && y.tur !== 'seviye-sonu' && !d[y.id]; }).length;
             if (eksik) h += '<div class="ss-bilgi">' + x.seviye + ' derslerinden ' + eksik + ' tanesini henüz bitirmedin. Yine de deneyebilirsin.</div>';
+            // hikaye iki bolumse: once onceki bolumu oner
+            var _PL = window.GRAMER_PAKET.dersler, _once = _PL[_PL.indexOf(x) - 1];
+            if (_once && _once.tur === 'seviye-sonu' && _once.seviye === x.seviye && !d[_once.id]) h += '<div class="ss-bilgi">Bu bölüm hikâyenin devamı. Önce bir önceki bölümü dinlemeni öneririm.</div>';
             if (kayit) h += '<div class="ss-onceki">En iyi sonucun: <b>%' + kayit.skor + '</b></div>';
             if (!('speechSynthesis' in window)) h += '<div class="ss-uyari">Bu tarayıcı sesli okumayı desteklemiyor; dinleme adımları çalışmayabilir.</div>';
             if (_ss.basladi && _ss.adim !== 'sonuc') h += '<button class="primary-btn gr-basla" onclick="ssDevam()">Kaldığın yerden devam et</button><button class="gr-ikincil" onclick="ssBastan()">Baştan başla</button>';
@@ -17346,20 +17410,21 @@
             ssSesDur();
             c.oynuyor = true; c.hata = false;
             ssDinle();
-            _ssDinleCal(c.sira, 80);
+            _ssDinleOynat(c.sira);
         }
-        function _ssDinleCal(i, gecikme) {
+        // Kalan cumleler tek kuyrukta, arada bekleme olmadan okunur
+        function _ssDinleOynat(bas) {
             var c = _ss.cal, C = _ss.x.hikaye.cumleler;
-            c.sira = i;
-            _ssDinleIlerle();
-            _ssKonus(_grDuz(C[i][0]), 0.9, function (ok) {
+            _ssKuyruk(C.slice(bas).map(function (x) { return _grDuz(x[0]); }), 0.9, function (j) {
                 if (!_ss || _ss.adim !== 'dinle' || !c.oynuyor) return;
-                if (ok === 'iptal') { c.oynuyor = false; ssDinle(); return; }
-                if (ok === false && !c.calisti) { c.oynuyor = false; c.hata = true; c.sira = 0; ssDinle(); return; }
-                if (ok === true) c.calisti = true;
-                if (i + 1 < C.length) _ssZ = setTimeout(function () { if (c.oynuyor) _ssDinleCal(i + 1); }, 350);
-                else { c.oynuyor = false; c.sira = 0; c.biten++; ssDinle(); }
-            }, gecikme);
+                c.sira = bas + j; _ssDinleIlerle();
+            }, function (ok) {
+                if (!_ss || _ss.adim !== 'dinle' || !c.oynuyor) return;
+                c.oynuyor = false;
+                if (ok === 'iptal') { ssDinle(); return; }
+                if (ok === false) { c.hata = true; c.sira = 0; ssDinle(); return; }
+                c.sira = 0; c.biten++; ssDinle();
+            }, 80);
         }
 
         // ---- 1. adim: tahmin ve anlama sorulari ----
@@ -17468,24 +17533,21 @@
             if (_ss.metin.oynuyor) { ssSesDur(); _ssAktif(-1); _ssKontrolGuncelle(); return; }
             ssSesDur();
             _ss.metin.oynuyor = true; _ssKontrolGuncelle();
-            _ssMetinCal(0, 80, true);
+            _ssMetinOynat(0, _ss.x.hikaye.cumleler.length);
         }
         function ssCumleCal(i) {
             _warmTTS();
             ssSesDur(); _ssKontrolGuncelle();
-            _ssMetinCal(i, 80, false);
+            _ssMetinOynat(i, i + 1);
         }
-        function _ssMetinCal(i, gecikme, devam) {
+        function _ssMetinOynat(bas, bit) {
             var M = _ss.metin, C = _ss.x.hikaye.cumleler;
-            _ssAktif(i);
-            _ssKonus(_grDuz(C[i][0]), M.yavas ? 0.65 : 0.9, function (ok) {
+            _ssKuyruk(C.slice(bas, bit).map(function (x) { return _grDuz(x[0]); }), M.yavas ? 0.65 : 0.9, function (j) {
+                if (_ss && _ss.adim === 'metin') _ssAktif(bas + j);
+            }, function () {
                 if (!_ss || _ss.adim !== 'metin') return;
-                if (devam && M.oynuyor && ok !== 'iptal' && i + 1 < C.length) {
-                    _ssZ = setTimeout(function () { if (M.oynuyor) _ssMetinCal(i + 1, 0, true); }, 350);
-                    return;
-                }
                 M.oynuyor = false; _ssAktif(-1); _ssKontrolGuncelle();
-            }, gecikme);
+            }, 80);
         }
         function _ssAktif(i) {
             document.querySelectorAll('#gr-govde .ss-c.aktif').forEach(function (e) { e.classList.remove('aktif'); });
@@ -17602,9 +17664,13 @@
             var h = '<p class="ss-acik">Cümleyi dinle ve duyduğunu yaz. İstediğin kadar dinleyebilirsin; büyük-küçük harf ve noktalama önemli değil.</p>';
             h += '<div class="ss-ses-sira"><button class="ss-ses-b" onclick="ssEgzSes(0.9)">▶ Dinle</button><button class="ss-ses-b" onclick="ssEgzSes(0.6)">🐢 Yavaş dinle</button></div>';
             if (!d.sonuc) {
-                h += '<textarea id="ss-yaz" class="ss-yaz" rows="2" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Duyduğunu buraya yaz…" oninput="_ss.egz.d.yazi=this.value" onkeydown="if(event.key===\'Enter\'){event.preventDefault();ssDikteKontrol();}"></textarea>';
+                h += '<div class="ss-yaz-k"><textarea id="ss-yaz" class="ss-yaz" rows="2" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Duyduğunu buraya yaz…" oninput="_ss.egz.d.yazi=this.value" onkeydown="if(event.key===\'Enter\'){event.preventDefault();ssDikteKontrol();}"></textarea>';
                 var H = SS_HARF[window.DIL] || [];
-                if (H.length) h += '<div class="ss-harfler">' + H.map(function (c) { return '<button onmousedown="event.preventDefault()" onclick="ssHarf(this)">' + c + '</button>'; }).join('') + '</div>';
+                // Klavyede olmayan harfler icin yardimci tuslar: kutunun alt seridinde, aciklamasiyla
+                if (H.length) h += '<div class="ss-harf-s"><small>Klavyende yoksa buradan ekleyebilirsin:</small><div>' + H.map(function (c) {
+                    return '<button onmousedown="event.preventDefault()" onclick="ssHarf(this)" aria-label="' + c + ' harfini ekle">' + c + '</button>';
+                }).join('') + '</div></div>';
+                h += '</div>';
                 h += '<button class="primary-btn gr-basla" onclick="ssDikteKontrol()">Kontrol et</button>';
                 return h;
             }
@@ -17612,7 +17678,7 @@
             h += '<div class="ss-hiza">' + S.l.map(function (w) {
                 return '<span class="ss-w ' + w.d + '">' + _kacis(w.h) + (w.y && w.d !== 'tam' ? '<small>' + _kacis(w.y) + '</small>' : '') + '</span>';
             }).join('') + (S.fazla.length ? '<span class="ss-w fazla">' + _kacis(S.fazla.join(' ')) + '</span>' : '') + '</div>';
-            if (p < 100) h += '<div class="ss-lejant"><span class="tam">doğru</span><span class="aksan">aksan / harf hatası</span><span class="yanlis">yanlış</span><span class="eksik">eksik</span></div>';
+            if (p < 100) h += '<div class="ss-lejant"><span class="tam">doğru</span><span class="aksan">' + (window.DIL === 'es' ? 'aksan / harf hatası' : 'küçük yazım hatası') + '</span><span class="yanlis">yanlış</span><span class="eksik">eksik</span></div>';
             h += '<div class="gr-geri ' + (p >= 80 ? 'iyi' : 'kotu') + '"><b>' + (p === 100 ? '✓ Kusursuz!' : '%' + p + ' doğru') + '</b><p>' + _kacis(o[0]) + '<br><span class="ss-tr">' + _kacis(o[1]) + '</span></p></div>';
             h += '<button class="primary-btn gr-basla" onclick="ssEgzSonraki()">' + _ssSonrakiEtiket() + '</button>';
             return h;
@@ -17878,11 +17944,25 @@
         // ---- 4. adim: sonuc ----
         var SS_ONERI = {
             'Dinlediğini anlama': 'Hikâyeyi metinle birlikte birkaç kez dinle, sonra metni kapatıp yeniden dene.',
-            'Dinle-yaz': 'Kısa cümleleri yavaş hızda dinleyip yaz; aksanlı harflere (á, é, ñ) dikkat et.',
-            'Kelime sıralama': 'Fiilin yerine dikkat et: İspanyolcada fiil genelde özneden hemen sonra gelir, olumsuzlukta no fiilin önüne geçer.',
+            'Dinle-yaz': 'Kısa cümleleri yavaş hızda dinleyip yaz; kelimelerin yazılışına dikkat et.',
+            'Kelime sıralama': 'Önce özneyi ve fiili bul, cümleyi onların etrafında kur.',
             'Sesli okuma': 'Önce cümleyi yavaş dinle, sonra kelime kelime tekrar ederek oku.',
             'Kelime bilgisi': 'Aşağıdaki kelimeleri listene ekle; günlük çalışmanda karşına çıksınlar.'
         };
+        var SS_ONERI_DIL = {
+            es: {
+                'Dinle-yaz': 'Kısa cümleleri yavaş hızda dinleyip yaz; aksanlı harflere (á, é, ñ) dikkat et.',
+                'Kelime sıralama': 'Fiilin yerine dikkat et: İspanyolcada fiil genelde özneden hemen sonra gelir, olumsuzlukta no fiilin önüne geçer.'
+            },
+            en: {
+                'Dinle-yaz': 'Kısa cümleleri yavaş hızda dinleyip yaz; their / there, it\'s / its gibi aynı okunan kelimelere dikkat et.',
+                'Kelime sıralama': 'İngilizcede sıra özne + fiil + nesnedir; soruda yardımcı fiil (do, is, can) başa geçer.'
+            }
+        };
+        function _ssOneri(a) {
+            var x = _ss && _ss.x;
+            return (x && x.oneri && x.oneri[a]) || (SS_ONERI_DIL[window.DIL] || {})[a] || SS_ONERI[a];
+        }
         function ssSonuc() {
             ssSesDur(); ssTanimaDur();
             _ss.adim = 'sonuc'; _ss.giriste = false;
@@ -17908,17 +17988,20 @@
                 gramerKaydet(dd);
             }
             var S = _ss.son, g = S.genel;
+            // ayni seviyede sonraki birim de seviye sonuysa bu bir ara bolumdur
+            var _PL = window.GRAMER_PAKET.dersler, devam = _PL[_PL.indexOf(x) + 1];
+            if (!(devam && devam.tur === 'seviye-sonu' && devam.seviye === x.seviye)) devam = null;
             _grUst('Sonuç', x.hikaye.baslik);
             var h = _ssAdimCubugu(4);
             h += '<div class="gr-sonuc"><div class="gr-sonuc-ikon">' + (g >= 85 ? '🏆' : (g >= 60 ? '🎉' : '💪')) + '</div><h2>Genel puanın: %' + g + '</h2><p>' +
-                 (g >= 85 ? x.seviye + ' seviyesini rahatça tamamladın. Bir sonraki seviyeye hazırsın!'
+                 (g >= 85 ? (devam ? 'Bu bölümü rahatça tamamladın. Hikâyenin devamı seni bekliyor!' : x.seviye + ' seviyesini rahatça tamamladın. Bir sonraki seviyeye hazırsın!')
                   : (g >= 60 ? 'Güzel bir sonuç! Devam edebilirsin; düşük kalan beceride biraz daha pratik yapmanı öneririm.'
                   : x.seviye + ' konularını biraz daha tekrar etmen iyi olur. Hikâyeyi metinle yeniden dinlemek de çok işe yarar.')) + '</p></div>';
             h += '<div class="ss-beceri">' + S.B.map(function (b) {
                 return '<div class="ss-b"><span class="ss-b-i">' + b.i + '</span><div class="ss-b-y"><b>' + b.a + (b.not ? ' <small>(' + b.not + ')</small>' : '') + '</b><i><u style="width:' + b.p + '%"></u></i></div><em>%' + b.p + '</em></div>';
             }).join('') + '</div>';
             var zayif = S.B.slice().sort(function (a, b) { return a.p - b.p; })[0];
-            if (zayif && zayif.p < 70 && SS_ONERI[zayif.a]) h += '<section class="gr-ipucu"><b>💡 ' + zayif.a + ' için öneri</b><p>' + SS_ONERI[zayif.a] + '</p></section>';
+            if (zayif && zayif.p < 70 && _ssOneri(zayif.a)) h += '<section class="gr-ipucu"><b>💡 ' + zayif.a + ' için öneri</b><p>' + _ssOneri(zayif.a) + '</p></section>';
             // bakilan, yanlis yazilan ve bilinmeyen kelimeler (destede karti olanlar)
             var K = {};
             Object.keys(_ss.bakilan).forEach(function (s) { _ssSozlukKartlari(s).forEach(function (k) { K[k] = 1; }); });
@@ -17933,7 +18016,8 @@
                 }).join('') + (liste.some(function (k) { return wordStatus(k) === 'new'; }) ? '<button class="gr-ikincil" onclick="ssListeyeEkle()">＋ Seçilenleri listeme ekle</button>' : '') + '</section>';
             }
             var oz2 = gramerOzet(), sonraki = oz2 && oz2.sonraki;
-            if (sonraki) h += '<button class="primary-btn gr-basla" onclick="gramerDersAc(\'' + sonraki.id + '\')">Sıradaki ders: ' + _kacis(sonraki.baslik) + '</button>';
+            if (devam) h += '<button class="primary-btn gr-basla" onclick="gramerDersAc(\'' + devam.id + '\')">🎧 Hikâyenin devamı: ' + _kacis((devam.hikaye && devam.hikaye.tr) || devam.baslik) + '</button>';
+            else if (sonraki) h += '<button class="primary-btn gr-basla" onclick="gramerDersAc(\'' + sonraki.id + '\')">' + (sonraki.tur === 'seviye-sonu' ? '🎧 Seviye sonu: ' + _kacis((sonraki.hikaye && sonraki.hikaye.tr) || sonraki.baslik) : 'Sıradaki ders: ' + _kacis(sonraki.baslik)) + '</button>';
             h += '<button class="gr-ikincil" onclick="ssMetin()">📖 Hikâyeyi metinle tekrar dinle</button>';
             h += '<button class="gr-ikincil" onclick="ssBastan()">↻ Baştan dene</button>';
             h += '<button class="gr-ikincil" onclick="gramerListe()">Ders listesine dön</button>';
