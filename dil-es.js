@@ -51705,5 +51705,936 @@ window.DIL_PAKET = {
 "postergar",
 "demorar"
 ]
+],
+"cark": [
+{
+"ad": "Duygular",
+"aileler": [
+[
+"enfadado / enfadada",
+0,
+[
+"cabreado / cabreada",
+"molesto / molesta",
+"furioso / furiosa",
+"amargo / amarga",
+"el enfado",
+"frustrado / frustrada",
+"hostil",
+"la rabia",
+"la indignación"
+]
+],
+[
+"avergonzado / avergonzada",
+16,
+[
+"tímido / tímida",
+"culpable",
+"incómodo / incómoda",
+"torpe",
+"la vergüenza",
+"la culpabilidad"
+]
+],
+[
+"emocionado / emocionada",
+30,
+[
+"emocionante",
+"la emoción",
+"enérgico / enérgica",
+"ansioso / ansiosa",
+"entusiasta",
+"apasionado / apasionada",
+"el entusiasmo",
+"impaciente",
+"dinámico / dinámica"
+]
+],
+[
+"feliz",
+47,
+[
+"contento / contenta",
+"sonreír",
+"afortunado / afortunada",
+"alegre",
+"agradecido / agradecida",
+"encantado / encantada",
+"la alegría",
+"satisfecho / satisfecha",
+"optimista",
+"la gloria",
+"esperanzado / esperanzada",
+"la dicha",
+"la sonrisa",
+"el gozo"
+]
+],
+[
+"tranquilo / tranquila",
+150,
+[
+"calmado / calmada",
+"callado / callada",
+"silencioso / silenciosa",
+"relajarse",
+"paciente",
+"cómodo / cómoda",
+"seguro / segura",
+"descansar",
+"la paz",
+"relajado / relajada",
+"aliviado / aliviada",
+"pacífico / pacífica",
+"suave",
+"el alivio",
+"estable",
+"la armonía"
+]
+],
+[
+"cansado / cansada",
+186,
+[
+"aburrido / aburrida",
+"dormir",
+"el sueño",
+"débil",
+"perezoso / perezosa",
+"el estrés",
+"fatigado / fatigada",
+"agotado / agotada",
+"agobiado / agobiada"
+]
+],
+[
+"triste",
+212,
+[
+"llorar",
+"infeliz",
+"decepcionado / decepcionada",
+"disgustado / disgustada",
+"apenado / apenada",
+"solo / sola",
+"deprimido / deprimida",
+"desesperado / desesperada",
+"desgraciado / desgraciada",
+"arrepentirse",
+"la depresión",
+"el duelo"
+]
+],
+[
+"asustado / asustada",
+240,
+[
+"el miedo",
+"dar miedo",
+"nervioso / nerviosa",
+"preocupado / preocupada",
+"preocuparse",
+"tenso / tensa",
+"el terror",
+"el susto",
+"el temor",
+"el pánico",
+"temeroso / temerosa"
+]
+],
+[
+"sorprendido / sorprendida",
+268,
+[
+"la sorpresa",
+"confundido / confundida",
+"increíble",
+"raro / rara",
+"asombrado / asombrada",
+"preguntarse",
+"curioso / curiosa",
+"asombroso / asombrosa",
+"conmocionado / conmocionada",
+"la conmoción",
+"inesperado / inesperada",
+"extraño / extraña"
+]
+],
+[
+"orgulloso / orgullosa",
+298,
+[
+"fuerte",
+"tener éxito",
+"la confianza",
+"valiente",
+"poderoso / poderosa",
+"el valor",
+"atrevido / atrevida",
+"el orgullo",
+"el honor",
+"la dignidad"
+]
+],
+[
+"el amor",
+334,
+[
+"querer",
+"disfrutar",
+"cuidar",
+"cálido / cálida",
+"romántico / romántica",
+"la pasión",
+"admirar",
+"abrazar",
+"el abrazo",
+"el cariño",
+"el afecto",
+"tierno / tierna",
+"la compasión"
+]
+]
+]
+},
+{
+"ad": "İş Hayatı",
+"aileler": [
+[
+"el problema",
+2,
+[
+"el error",
+"el lío",
+"resolver",
+"la solución",
+"el asunto",
+"la dificultad",
+"la queja",
+"el riesgo",
+"el reto",
+"el inconveniente",
+"la crisis",
+"el conflicto",
+"el fallo",
+"el obstáculo"
+]
+],
+[
+"ocupado / ocupada",
+18,
+[
+"el estrés",
+"la energía",
+"la prisa",
+"la presión",
+"inmediato / inmediata",
+"apresurarse",
+"urgente",
+"eficiente",
+"productivo / productiva"
+]
+],
+[
+"el plan",
+34,
+[
+"el proyecto",
+"el objetivo",
+"el propósito",
+"la estrategia",
+"la meta",
+"la intención",
+"el plazo",
+"la prioridad",
+"la misión",
+"la finalidad"
+]
+],
+[
+"el dinero",
+140,
+[
+"pagar",
+"costar",
+"el sueldo",
+"ganar",
+"ahorrar",
+"cobrar",
+"el pago",
+"el impuesto",
+"el gasto",
+"invertir",
+"el salario",
+"la ganancia",
+"los ingresos",
+"el presupuesto",
+"la inversión",
+"las finanzas",
+"la deuda",
+"la prima"
+]
+],
+[
+"ayudar",
+166,
+[
+"la ayuda",
+"el consejo",
+"apoyar",
+"el / la guía",
+"recomendar",
+"el entrenamiento",
+"la recomendación",
+"cooperar",
+"colaborar",
+"respaldar",
+"la asistencia",
+"el mentor / la mentora"
+]
+],
+[
+"el correo electrónico",
+192,
+[
+"el mensaje",
+"la carta",
+"enviar",
+"responder",
+"el informe",
+"la nota",
+"el documento",
+"contestar",
+"copiar",
+"el archivo",
+"adjuntar",
+"el contrato",
+"la firma",
+"el archivo adjunto",
+"la correspondencia",
+"el memorando",
+"el correo basura"
+]
+],
+[
+"el trabajo",
+212,
+[
+"trabajar",
+"la tarea",
+"el papel",
+"el empleado / la empleada",
+"el empleador / la empleadora",
+"contratar",
+"el empleo",
+"la carrera",
+"la profesión",
+"el deber",
+"parado / parada",
+"currar",
+"despedir",
+"la ocupación",
+"la plaza fija"
+]
+],
+[
+"la empresa",
+232,
+[
+"el negocio",
+"la oficina",
+"el cliente / la clienta",
+"la organización",
+"el departamento",
+"la industria",
+"el comercio",
+"la sucursal",
+"la corporación",
+"la sede",
+"la agencia",
+"el sector",
+"la entidad"
+]
+],
+[
+"la reunión",
+262,
+[
+"quedar",
+"la entrevista",
+"discutir",
+"el horario",
+"la conferencia",
+"la discusión",
+"la presentación",
+"la cita",
+"la agenda",
+"negociar",
+"el seminario",
+"la sesión",
+"el debate"
+]
+],
+[
+"el jefe / la jefa",
+290,
+[
+"el equipo",
+"el director / la directora",
+"el gerente / la gerente",
+"el / la líder",
+"el asistente / la asistente",
+"el secretario / la secretaria",
+"el / la colega",
+"el personal",
+"el socio / la socia",
+"el ejecutivo / la ejecutiva",
+"el supervisor / la supervisora",
+"el administrador / la administradora"
+]
+]
+]
+},
+{
+"ad": "Havacılık",
+"aileler": [
+[
+"el vuelo",
+205,
+[
+"volar",
+"el avión",
+"la aerolínea",
+"internacional",
+"nacional",
+"la ruta",
+"el destino",
+"despegar",
+"el aterrizaje",
+"la escala",
+"embarcarse"
+]
+],
+[
+"el aeropuerto",
+185,
+[
+"el pasaporte",
+"la puerta",
+"el control",
+"la frontera",
+"la aduana",
+"la terminal",
+"el visado",
+"la inmigración",
+"la pista"
+]
+],
+[
+"el pasajero / la pasajera",
+165,
+[
+"el billete",
+"el asiento",
+"el cinturón",
+"el equipaje",
+"la maleta",
+"llevar",
+"el pasillo",
+"el viajero / la viajera",
+"el pasaje"
+]
+],
+[
+"viajar",
+140,
+[
+"el viaje",
+"el / la turista",
+"el hotel",
+"el turismo",
+"las vacaciones",
+"extranjero / extranjera",
+"en el extranjero",
+"el trayecto",
+"la reserva",
+"la moneda",
+"la divisa",
+"el alojamiento",
+"el complejo turístico"
+]
+],
+[
+"el horario",
+95,
+[
+"llegar",
+"tarde",
+"temprano",
+"esperar",
+"anunciar",
+"el aviso",
+"la llegada",
+"el retraso",
+"la salida",
+"partir",
+"cancelar",
+"aplazar"
+]
+],
+[
+"el / la piloto",
+48,
+[
+"el capitán / la capitana",
+"el uniforme",
+"el personal",
+"el turno",
+"el / la auxiliar de vuelo",
+"la tripulación",
+"el mecánico / la mecánica"
+]
+],
+[
+"el motor",
+30,
+[
+"la velocidad",
+"el ala",
+"el combustible",
+"el freno",
+"frenar",
+"el radar",
+"la navegación"
+]
+],
+[
+"reparar",
+15,
+[
+"arreglar",
+"revisar",
+"examinar",
+"el daño",
+"dañar",
+"la revisión",
+"la inspección",
+"el mantenimiento"
+]
+],
+[
+"la seguridad",
+0,
+[
+"el accidente",
+"las instrucciones",
+"el peligro",
+"la emergencia",
+"la alarma",
+"el riesgo",
+"chocar",
+"la colisión",
+"el procedimiento",
+"la alerta",
+"evacuar",
+"el oxígeno",
+"la máscara"
+]
+],
+[
+"el tiempo",
+285,
+[
+"la lluvia",
+"la nieve",
+"nevar",
+"la tormenta",
+"el viento",
+"la nube",
+"la temperatura",
+"el trueno",
+"el pronóstico",
+"la turbulencia"
+],
+"hava (durumu)"
+],
+[
+"la carga",
+245,
+[
+"el peso",
+"enviar",
+"el paquete",
+"el producto",
+"el recipiente",
+"entregar",
+"la entrega",
+"transportar",
+"cargar",
+"el envío",
+"el almacén"
+]
+]
+]
+},
+{
+"ad": "İnşaat",
+"aileler": [
+[
+"construir",
+30,
+[
+"el proyecto",
+"desarrollar",
+"la arquitectura",
+"la construcción",
+"el desarrollo",
+"cavar",
+"instalar",
+"la instalación",
+"erigir"
+]
+],
+[
+"el edificio",
+50,
+[
+"la pared",
+"el suelo",
+"el piso",
+"la estructura",
+"el tejado",
+"el techo",
+"el pasillo",
+"la base",
+"el sótano"
+]
+],
+[
+"el material",
+95,
+[
+"el metal",
+"la piedra",
+"la madera",
+"el plástico",
+"la arena",
+"el cable",
+"la tubería",
+"el tubo",
+"el acero",
+"el ladrillo",
+"la goma",
+"el alambre",
+"el cemento",
+"el hormigón"
+]
+],
+[
+"la herramienta",
+140,
+[
+"la máquina",
+"el camión",
+"el instrumento",
+"el vehículo",
+"la escalera",
+"el dispositivo",
+"el martillo",
+"la grúa",
+"el taladro",
+"el aparato",
+"la maquinaria"
+]
+],
+[
+"el trabajador / la trabajadora",
+175,
+[
+"el ingeniero / la ingeniera",
+"el arquitecto / la arquitecta",
+"el gerente / la gerente",
+"el turno",
+"la mano de obra",
+"el supervisor / la supervisora",
+"el contratista / la contratista"
+]
+],
+[
+"la seguridad",
+205,
+[
+"proteger",
+"cuidadoso / cuidadosa",
+"con cuidado",
+"el entrenamiento",
+"el aviso",
+"la emergencia",
+"el casco",
+"la protección",
+"protector / protectora"
+]
+],
+[
+"medir",
+240,
+[
+"el metro",
+"la altura",
+"el peso",
+"exacto / exacta",
+"la longitud",
+"la anchura",
+"la profundidad",
+"el ángulo",
+"la medida",
+"la medición",
+"acertado / acertada",
+"preciso / precisa"
+]
+],
+[
+"el plan",
+270,
+[
+"el diseño",
+"el dibujo",
+"costar",
+"el horario",
+"el presupuesto",
+"calcular",
+"estimar",
+"el plazo",
+"el cálculo",
+"el boceto",
+"la distribución"
+]
+],
+[
+"reparar",
+300,
+[
+"arreglar",
+"pintar",
+"la pintura",
+"sustituir",
+"el daño",
+"destruir",
+"mantener",
+"restaurar",
+"la grieta",
+"la fuga",
+"el mantenimiento"
+]
+],
+[
+"la regla",
+330,
+[
+"la ley",
+"el permiso",
+"permitir",
+"estándar",
+"legal",
+"el contrato",
+"la regulación",
+"la aprobación",
+"el inspector / la inspectora",
+"la norma",
+"autorizar",
+"la inspección"
+]
+],
+[
+"el peligro",
+355,
+[
+"peligroso / peligrosa",
+"caerse",
+"el accidente",
+"herir",
+"el riesgo",
+"la herida",
+"el perjuicio",
+"dañino / dañina"
+]
+]
+]
+},
+{
+"ad": "Hizmet",
+"aileler": [
+[
+"el cliente / la clienta",
+205,
+[
+"el / la visitante",
+"el invitado / la invitada",
+"el usuario / la usuaria",
+"el consumidor / la consumidora",
+"leal",
+"la lealtad"
+]
+],
+[
+"el personal",
+240,
+[
+"el equipo",
+"el empleado / la empleada",
+"el gerente / la gerente",
+"el uniforme",
+"el entrenamiento",
+"el sueldo",
+"contratar",
+"el turno",
+"el salario",
+"reclutar",
+"el reclutamiento",
+"el cuadrante"
+]
+],
+[
+"el hotel",
+270,
+[
+"quedarse",
+"la habitación",
+"la recepción",
+"el / la recepcionista",
+"las vistas",
+"permanecer",
+"la reserva",
+"el alojamiento",
+"la suite"
+]
+],
+[
+"amable",
+330,
+[
+"simpático / simpática",
+"bienvenido / bienvenida",
+"educado / educada",
+"sonreír",
+"saludar",
+"útil",
+"grosero / grosera",
+"profesional",
+"la actitud",
+"el respeto",
+"la paciencia",
+"la cortesía"
+]
+],
+[
+"quejarse",
+0,
+[
+"lo siento",
+"el problema",
+"resolver",
+"la queja",
+"reclamar",
+"disculparse",
+"la opinión",
+"la disculpa",
+"el reembolso",
+"exigente",
+"la indemnización"
+]
+],
+[
+"el restaurante",
+30,
+[
+"el camarero / la camarera",
+"el menú",
+"la comida",
+"el pedido",
+"la cocina",
+"el cocinero / la cocinera",
+"el plato",
+"la propina",
+"el sabor",
+"la porción",
+"vegetariano / vegetariana",
+"la bebida"
+]
+],
+[
+"la calidad",
+50,
+[
+"limpio / limpia",
+"rápido / rápida",
+"fresco / fresca",
+"excelente",
+"recomendar",
+"fiable",
+"estándar",
+"eficiente",
+"satisfecho / satisfecha",
+"la satisfacción",
+"la puntuación"
+]
+],
+[
+"la entrega",
+95,
+[
+"llegar",
+"la dirección",
+"enviar",
+"el paquete",
+"entregar",
+"distribuir",
+"el envío",
+"las existencias",
+"el almacén"
+]
+],
+[
+"pagar",
+140,
+[
+"el precio",
+"costar",
+"la cuenta",
+"la factura",
+"el efectivo",
+"devolver",
+"el recibo",
+"cobrar",
+"el impuesto",
+"el total",
+"el pago",
+"el descuento",
+"la tarifa",
+"asequible",
+"la cuota"
+]
+],
+[
+"el servicio",
+180,
+[
+"servir",
+"ofrecer",
+"proporcionar",
+"apoyar",
+"disponible",
+"pedir",
+"esperar",
+"ayudar",
+"las instalaciones",
+"garantizar",
+"atender"
+]
+]
+]
+}
 ]
 };

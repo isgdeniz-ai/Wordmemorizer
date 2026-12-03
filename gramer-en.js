@@ -1682,7 +1682,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-a1-son", tur: "seviye-sonu", seviye: "A1", sure: 12,
       baslik: "A1 seviye sonu: Kerem Edinburgh'da",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "A1 derslerinin hepsi bu kısa hikâyede: to be, Present Simple ve Continuous, geçmiş zaman, karşılaştırma, can, going to ve would like to. Önce metni görmeden dinle, sonra metinle birlikte takip et, en sonda alıştırmaları yap.",
       hikaye: {
         baslik: "A Week in Edinburgh",
@@ -3779,7 +3779,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-a2-son", tur: "seviye-sonu", seviye: "A2", sure: 15,
       baslik: "A2 seviye sonu: Murat Dublin'de",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "A2 derslerinin çoğu bu hikâyede: Present Perfect, used to, karşılaştırmalar, too ve enough, koşul cümleleri, ilgi zamirleri, hareket edatları, bağlaçlar ve question tag. Önce metni görmeden dinle, sonra metinle birlikte takip et, en sonda alıştırmaları yap.",
       hikaye: {
         baslik: "A New Life in Dublin",
@@ -6043,12 +6043,12 @@ window.GRAMER_PAKET = {
     },
     {
       id: "en-b1-son", tur: "seviye-sonu", seviye: "B1", sure: 18,
-      baslik: "B1 seviye sonu: Dedemin sayıları",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      baslik: "B1 seviye sonu: Piyango bileti",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "B1 derslerinin çoğu bu hikâyede: Past Perfect, dolaylı anlatım, used to, wish, tahmin modalları, passive, ilgi cümleleri, was going to ve koşul cümleleri. Önce metni görmeden dinle, sonra metinle birlikte takip et, en sonda alıştırmaları yap.",
       hikaye: {
-        baslik: "Grandpa's Numbers",
-        tr: "Dedemin sayıları",
+        baslik: "The Lottery Ticket",
+        tr: "Piyango bileti",
         // her cümle: [ingilizce, türkçe]
         cumleler: [
           ["My name is Aylin, and I'm a primary school teacher in Eskişehir.", "Adım Aylin; Eskişehir'de ilkokul öğretmeniyim."],
@@ -8476,7 +8476,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-b2-son", tur: "seviye-sonu", seviye: "B2", sure: 12,
       baslik: "B2 seviye sonu (1. bölüm): Deniz fenercisinin kızı",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "B2 derslerinin çoğu bu hikâyede: ek bilgi veren ilgi cümleleri, alışkanlık bildiren would, participle clauses (Built …, Having finished …, Sitting …), It is said to have…, nevertheless, provided that, the more … the more, insist that + yalın fiil, wish ve Weak as he was. Hikâye iki bölüm; bu birinci bölüm. Önce metni görmeden dinle, sonra metinle birlikte takip et, en sonda alıştırmaları yap.",
       hikaye: {
         baslik: "The Lighthouse Keeper's Daughter (Part 1)",
@@ -8678,7 +8678,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-b2-son2", tur: "seviye-sonu", seviye: "B2", sure: 12,
       baslik: "B2 seviye sonu (2. bölüm): Deniz fenercisinin kızı",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "Hikâyenin ikinci bölümü. 1. bölümde Elena, babası düşüp bacağını kırınca şehirden fenere döndü ve fırtınalı gecelerde ışığı yakmaya başladı. Bu bölümde: cleft cümleler (It was Elena who…, What she has learned is…), must have, karışık koşul, devrik yapı (Never had Elena felt…), Once … had, Instead of, most of whom ve dolaylı soru.",
       hikaye: {
         baslik: "The Lighthouse Keeper's Daughter (Part 2)",
@@ -10986,7 +10986,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-c1-son", tur: "seviye-sonu", seviye: "C1", sure: 15,
       baslik: "C1 seviye sonu (1. bölüm): Yokluğun haritacısı",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "C1 derslerinin çoğu bu hikâyede: devrik yapılar (Had she read it…, Never … had she…), was to, mutlak yapı, albeit, most of whom, cleft ve wh-cleft cümleler, eksiltme, aktarma fiilleri (insisted, accused, claimed), Admittedly ve if … were. Hikâye iki bölüm; bu birinci bölüm. Önce metni görmeden dinle, sonra metinle birlikte takip et, en sonda alıştırmaları yap.",
       hikaye: {
         baslik: "The Cartographer of Absence (Part 1)",
@@ -11314,7 +11314,7 @@ window.GRAMER_PAKET = {
     {
       id: "en-c1-son2", tur: "seviye-sonu", seviye: "C1", sure: 15,
       baslik: "C1 seviye sonu (2. bölüm): Yokluğun haritacısı",
-      kisa: "Hikâye dinle · anla · yaz · sesli oku",
+      kisa: "Hikâye dinle · anla · cümle kur · sesli oku",
       giris: "Hikâyenin ikinci bölümü. 1. bölümde haritacı Ilana Vey, baraj gölü için sular altında bırakılacak Kestrel Hollow köyüne geldi ve binaların yanında insanların hikâyelerini de toplamaya başladı. Bu bölümde: Only then did she…, isim cümlecikleri, subjunctive (suggested that … be displayed), Only with … could, aktarma, karışık devrik koşul (Had she not…, nobody would…) ve wh-cleft.",
       hikaye: {
         baslik: "The Cartographer of Absence (Part 2)",
