@@ -10934,7 +10934,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-03 · es-ko-yayin · es-ko-diyalog · en-deyimler · g36';
+        const YAPIM = '2026-12-03 · es-ko-yayin · ses-dilleri · en-deyimler · g36';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -13362,6 +13362,8 @@
             if (/^en[-_]us/i.test(v.lang)) p += 40;
             else if (/^en[-_](gb|au|ca|ie|in|za|nz)/i.test(v.lang)) p += 8;
             else if (/^en/i.test(v.lang)) p += 6;
+            // Uygulama Ispanya Ispanyolcasi ogretir: es-ES sesleri one
+            else if (/^es[-_]es/i.test(v.lang)) p += 40;
             if (/natural|neural|enhanced|premium|wavenet/.test(ad)) p += 45;
             if (/google/.test(ad)) p += 28;
             // Amerikan aksanli tanidik sesler (libby/sonia cikarildi: onlar Ingiliz)
@@ -13402,8 +13404,8 @@
                  '<div class="ws-tr" style="font-size:14px;font-weight:600;">Okuma sesini seç</div></div>';
 
             if (!liste.length) {
-                h += '<div class="ses-not">Bu cihazda İngilizce ses bulunamadı. Telefon ayarlarından ' +
-                     'Metin okuma (Text-to-speech) bölümüne girip İngilizce ses paketi indirmen gerekiyor.</div>';
+                h += '<div class="ses-not">Bu cihazda ' + dilAd() + ' ses bulunamadı. Telefon ayarlarından ' +
+                     'Metin okuma (Text-to-speech) bölümüne girip ' + dilAd() + ' ses paketi indirmen gerekiyor.</div>';
             } else {
                 liste.slice(0, 12).forEach((v, i) => {
                     const bu = aktif && v.name === aktif.name;
@@ -13418,7 +13420,7 @@
                 });
                 h += '<div class="ses-not">İsimde <b>Google</b>, <b>Natural</b> ya da <b>Neural</b> geçen sesler ' +
                      'genelde en doğal olanlardır. Listede yoksa telefon ayarlarındaki Metin okuma ' +
-                     'bölümünden yüksek kaliteli İngilizce sesi indirebilirsin.</div>';
+                     'bölümünden yüksek kaliteli ' + dilAd() + ' sesi indirebilirsin.</div>';
             }
 
             document.getElementById('ws-sheet').innerHTML = h;
