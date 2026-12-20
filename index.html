@@ -39,7 +39,7 @@
             if (d === 'en') return;
             document.documentElement.classList.add('dil-yeni', 'dil-' + d);
             var DIL_ANAHTARLAR = ['gunlukKelime_v1', 'wm_starred_v1', 'wm_cw_v1', 'wm_diyalog_v1', 'wm_okunan_v1',
-                'wm_bugun_v1', 'wm_gunun_kelimesi_v1', 'wm_voice_v1', 'wm_tanitim_v1', 'wm_ilk_akis_v1', 'wm_seviye_v1', 'wm_gramer_v1'];
+                'wm_bugun_v1', 'wm_gunun_kelimesi_v1', 'wm_voice_v1', 'wm_tanitim_v1', 'wm_ilk_akis_v1', 'wm_seviye_v1', 'wm_gramer_v1', 'wm_hatirla_v1'];
             function cevir(k) { return DIL_ANAHTARLAR.indexOf(k) > -1 ? k + '__' + d : k; }
             var P = Storage.prototype, g = P.getItem, s = P.setItem, r = P.removeItem;
             P.getItem = function (k) { return g.call(this, this === window.localStorage ? cevir(k) : k); };
@@ -2633,6 +2633,153 @@
         html.karanlik .ia-rozetler span { color: #c9d1de; }
         html.karanlik .rh-balon, html.karanlik .rh-balon::before { background: #0f8a77; }
         html.karanlik .rh-balon { box-shadow: 0 16px 40px rgba(0, 0, 0, .55); }
+
+        /* ===== Hatırlamak İstediklerim (Aralık 2026) ===== */
+        .ht-dgm { -webkit-tap-highlight-color: transparent; cursor: pointer; font-family: inherit; }
+        .ht-dgm svg { width: 16px; height: 16px; flex: none; }
+        .ht-dgm.ht-on svg path { fill: currentColor; }
+        .ht-genis { display: none; align-items: center; gap: 6px; font-size: 14px; font-weight: 800; color: #9a5800;
+                    background: #fff3dc; border: 0; border-radius: 999px; padding: 8px 14px; }
+        .ht-genis.ht-on { color: #fff; background: #f08c1a; }
+        .ht-mini { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; width: 32px; height: 28px;
+                   padding: 0; border: 0; border-radius: 8px; background: none; color: #b26a00; }
+        .ht-mini:active { background: #fff3dc; }
+        .ht-mini.ht-on { color: #f08c1a; }
+        .ht-mini svg { width: 18px; height: 18px; }
+        .sp-btn.ht-dgm { color: #b26a00; }
+        .sp-btn.ht-dgm.ht-on { color: #fff; background: #f08c1a; border-color: #f08c1a; }
+        .sp-btn.ht-dgm svg { width: 15px; height: 15px; }
+        .gk-ses.ht-dgm { color: #b26a00; background: #fff6e6; border-color: #f6dcae; }
+        .gk-ses.ht-dgm.ht-on { color: #fff; background: #f08c1a; border-color: #f08c1a; }
+        #kc-ekran .yuvarlak.ht-dgm.ht-on { color: #fff; background: #f08c1a; border-color: #f08c1a; }
+        .ck-sayi { font-size: 11px; font-weight: 800; color: #9a5800; background: #fff3dc; padding: 2px 7px; border-radius: 99px; margin-left: 6px; vertical-align: 2px; }
+        #synonym-word-title .ht-mini { margin-left: 2px; }
+        #quiz-result-list .qr-item { display: flex; align-items: center; gap: 6px; }
+        #quiz-result-list .qr-item .ht-mini { margin-left: auto; }
+        .ht-hepsi { display: flex; align-items: center; justify-content: center; gap: 7px; width: calc(100% - 20px); margin: 8px 10px 4px;
+                    padding: 11px; border: 0; border-radius: 10px; background: #fff3dc; color: #9a5800; font: inherit; font-size: 14px;
+                    font-weight: 800; cursor: pointer; }
+        .ht-hepsi svg { width: 16px; height: 16px; }
+        .ss-bk .ht-mini { flex: none; }
+        .dy-son td .ht-mini { margin-left: 2px; }
+        /* liste ekrani */
+        #hatirla-ekran { display: none; flex-direction: column; }
+        #hatirla-ekran [hidden] { display: none !important; }
+        .ht-ozet { display: flex; align-items: center; gap: 14px; background: #fff7ea; border: 1px solid #f6dfb8; border-radius: 16px;
+                   padding: 14px; margin-bottom: 14px; }
+        .ht-sayi { flex: none; width: 64px; height: 64px; border-radius: 16px; background: #f08c1a; color: #fff; display: flex;
+                   flex-direction: column; align-items: center; justify-content: center; }
+        .ht-sayi b { font-size: 25px; line-height: 1; }
+        .ht-sayi span { font-size: 11px; font-weight: 700; margin-top: 3px; opacity: .92; }
+        .ht-ozet p { margin: 0; font-size: 13.5px; color: #5b4a2e; line-height: 1.5; }
+        .ht-basla { display: flex; align-items: center; justify-content: center; gap: 10px; background: #f08c1a; margin-bottom: 18px; }
+        .ht-basla svg { width: 18px; height: 18px; }
+        .ht-basla:disabled { opacity: .45; cursor: default; }
+        .ht-liste-bas { font-size: 12px; font-weight: 800; color: #8a7a60; letter-spacing: .04em; margin: 0 2px 8px; text-transform: uppercase; }
+        .ht-liste { display: flex; flex-direction: column; gap: 8px; padding-bottom: 24px; }
+        .ht-satir { background: #fff; border: 1px solid #eceff4; border-radius: 14px; padding: 9px 6px 9px 10px; }
+        .ht-ust { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+        .ht-no { flex: none; width: 22px; font-size: 12.5px; font-weight: 800; color: #a3abb9; text-align: center; font-variant-numeric: tabular-nums; }
+        .ht-k { flex: 1; min-width: 0; text-align: left; }
+        .ht-k b { display: block; font-size: 16px; color: #172033; overflow-wrap: anywhere; }
+        .ht-k small { display: block; font-size: 12px; color: #8a93a6; }
+        .ht-k span { display: block; font-size: 13.5px; color: #5d6880; margin-top: 1px; }
+        .ht-lv { flex: none; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: #fff3c4; color: #7a5200; }
+        .ht-ses, .ht-sil { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 10px;
+                           background: #f4f6f9; color: #5c6780; cursor: pointer; padding: 0; }
+        .ht-sil { background: none; color: #a0a8b6; }
+        .ht-ses svg, .ht-sil svg { width: 17px; height: 17px; }
+        .ht-detay { margin: 10px 4px 2px 30px; padding: 10px 12px; background: #f6f8fc; border-radius: 12px; font-size: 13.5px; line-height: 1.45; text-align: left; }
+        .ht-detay .en { font-style: italic; color: #1c2740; }
+        .ht-detay .rom { font-size: 12px; color: #8a93a6; }
+        .ht-detay .tr { color: #5d6880; margin-top: 3px; }
+        .ht-detay .not { color: #6b5a3e; margin-top: 8px; font-size: 12.5px; }
+        .ht-satir.ht-silindi { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px;
+                               color: #7a859a; background: #f6f8fc; border-style: dashed; padding: 6px 8px 6px 14px; }
+        .ht-geri { border: 0; background: none; font: inherit; font-weight: 800; color: #1767d8; cursor: pointer; padding: 8px 6px; }
+        .ht-bos { text-align: center; background: #fff; border: 1px solid #eceff4; border-radius: 18px; padding: 26px 18px; }
+        .ht-bos-ik { width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 18px; background: #fff3dc; color: #f08c1a; display: grid; place-items: center; }
+        .ht-bos-ik svg { width: 30px; height: 30px; }
+        .ht-bos > b { display: block; font-size: 17px; color: #172033; margin-bottom: 4px; }
+        .ht-bos p { margin: 8px 0 0; font-size: 14px; color: #5d6880; line-height: 1.55; }
+        .ht-ornek { display: inline-flex; align-items: center; gap: 4px; font-weight: 800; color: #9a5800; background: #fff3dc;
+                    border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+        .ht-ornek svg { width: 13px; height: 13px; }
+        /* ana sayfa karti */
+        .ht-pano-ust { display: flex; align-items: center; gap: 12px; }
+        .ht-pano-ik { flex: none; width: 42px; height: 42px; border-radius: 13px; background: #fff3dc; color: #f08c1a; display: grid; place-items: center; }
+        .ht-pano-ik svg { width: 22px; height: 22px; }
+        .ht-pano-ik svg path { fill: currentColor; }
+        .ht-pano-ust > div > b { display: block; font-size: 15.5px; font-weight: 800; color: var(--ap-yazi); }
+        .ht-pano-ust > div > span { display: block; font-size: 12.5px; color: var(--ap-soluk); margin-top: 1px; }
+        .ht-pano-kelimeler { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+        .ht-pano-kelimeler span { font-size: 13px; font-weight: 700; color: #6b4a12; background: #fff6e6; border: 1px solid #f6e2bf;
+                                  padding: 4px 10px; border-radius: 999px; }
+        .ht-pano-kelimeler span.ht-daha { color: var(--ap-soluk); background: #f3f5f9; border-color: #e6eaf1; }
+        .ht-calis { background: #f08c1a; color: #fff; box-shadow: 0 6px 16px rgba(240, 140, 26, .28); }
+        /* calisma karti */
+        #ht-ogrendim-btn, #ht-liste-btn { display: none; width: 100%; margin-top: 10px; padding: 15px; font: inherit; font-size: 16px;
+                                          font-weight: 800; border-radius: 12px; cursor: pointer; }
+        #ht-ogrendim-btn { color: #1c7a43; background: #fff; border: 2px solid #bfe5cc; }
+        #ht-liste-btn { color: #9a5800; background: #fff3dc; border: 0; }
+        #ht-ogrendim-btn:active, #ht-liste-btn:active { transform: scale(.98); }
+        .ht-tekrar-not { display: block; width: fit-content; margin: 10px auto 0; font-size: 12px; font-weight: 800; line-height: 1.4;
+                         color: #9a5800; background: #fff3dc; padding: 4px 11px; border-radius: 999px; letter-spacing: 0; }
+        .ht-ozet-satir { font-size: 14px; font-weight: 600; color: #4b5568; margin-top: 8px; line-height: 1.45; }
+
+        html.karanlik .ht-genis { color: #ffd166; background: #28231a; }
+        html.karanlik .ht-genis.ht-on { color: #1b1300; background: #f5a623; }
+        html.karanlik .ht-mini, html.karanlik .sp-btn.ht-dgm { color: #e0a64a; }
+        html.karanlik .ht-mini:active { background: #28231a; }
+        html.karanlik .ht-mini.ht-on { color: #ffb238; }
+        html.karanlik .sp-btn.ht-dgm.ht-on, html.karanlik .gk-ses.ht-dgm.ht-on, html.karanlik #kc-ekran .yuvarlak.ht-dgm.ht-on { color: #1b1300; background: #f5a623; border-color: #f5a623; }
+        html.karanlik .gk-ses.ht-dgm { color: #e0a64a; background: #28231a; border-color: #3a3020; }
+        html.karanlik .ck-sayi, html.karanlik .ht-lv, html.karanlik .ht-ornek, html.karanlik .ht-tekrar-not, html.karanlik .ht-bos-ik,
+        html.karanlik .ht-pano-ik, html.karanlik .ht-hepsi { background: #28231a; color: #ffd166; }
+        html.karanlik .ht-ozet { background: #1d1a12; border-color: #3a3020; }
+        html.karanlik .ht-ozet p { color: #c9bfa9; }
+        html.karanlik .ht-sayi, html.karanlik .ht-basla, html.karanlik .ht-calis { background: #f5a623; color: #1b1300; }
+        html.karanlik .ht-calis { box-shadow: none; }
+        html.karanlik .ht-satir, html.karanlik .ht-bos { background: #101217; border-color: #262b33; }
+        html.karanlik .ht-k b, html.karanlik .ht-bos > b { color: #e8ecf3; }
+        html.karanlik .ht-k span, html.karanlik .ht-bos p, html.karanlik .ht-ozet-satir { color: #a4acbd; }
+        html.karanlik .ht-ses { background: #16191f; color: #a4acbd; }
+        html.karanlik .ht-detay, html.karanlik .ht-satir.ht-silindi { background: #16191f; }
+        html.karanlik .ht-detay .en { color: #dfe5ef; }
+        html.karanlik .ht-detay .tr { color: #a4acbd; }
+        html.karanlik .ht-detay .not { color: #c9bfa9; }
+        html.karanlik .ht-geri { color: #ffd166; }
+        html.karanlik .ht-liste-bas, html.karanlik .ht-arac-not { color: #a99c84; }
+        html.karanlik .ht-pano-kelimeler span { color: #ffd166; background: #1d1a12; border-color: #3a3020; }
+        html.karanlik .ht-pano-kelimeler span.ht-daha { color: #a4acbd; background: #16191f; border-color: #262b33; }
+        html.karanlik #ht-ogrendim-btn { background: #101217; color: #a3e4be; border-color: #24533a; }
+        html.karanlik #ht-liste-btn { background: #28231a; color: #ffd166; }
+        /* liste: test ve oyun kutulari, calisma: ileri-geri */
+        .ht-araclar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 18px; }
+        .ht-arac { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 82px;
+                   padding: 10px 6px; border: 1px solid #eceff4; border-radius: 14px; background: #fff; font: inherit; cursor: pointer;
+                   text-align: center; -webkit-tap-highlight-color: transparent; }
+        .ht-arac-ik { font-size: 24px; line-height: 1; }
+        .ht-arac b { font-size: 13px; font-weight: 800; color: #172033; line-height: 1.25; }
+        .ht-arac:disabled { opacity: .45; cursor: default; }
+        .ht-arac:not(:disabled):active { transform: scale(.97); }
+        .ht-arac-not { font-size: 12.5px; color: #8a7a60; margin: -8px 2px 16px; line-height: 1.45; }
+        #ht-nav { display: none; grid-template-columns: 1fr 1.5fr; gap: 10px; margin-top: 16px; width: 100%; box-sizing: border-box; }
+        #ht-nav button { padding: 15px 10px; font: inherit; font-size: 16px; font-weight: 800; border: 0; border-radius: 12px; cursor: pointer;
+                         -webkit-tap-highlight-color: transparent; }
+        #ht-onceki { background: #eef1f6; color: #44506a; }
+        #ht-sonraki { background: #31a24c; color: #fff; }
+        #ht-nav button:disabled { opacity: .4; cursor: default; }
+        #ht-nav button:not(:disabled):active { transform: scale(.98); }
+        #ht-yeni-btn { display: none; width: 100%; margin-top: 10px; padding: 15px; font: inherit; font-size: 16px; font-weight: 800;
+                       color: #fff; background: #1877f2; border: 0; border-radius: 12px; cursor: pointer; }
+        #fun-overlay .fun-baslik small { display: block; font-size: 12.5px; font-weight: 700; color: #9a5800; margin-top: 3px; }
+        .fun-sec.ht-kapali { opacity: .5; cursor: default; }
+        html.karanlik .ht-arac { background: #101217; border-color: #262b33; }
+        html.karanlik .ht-arac b { color: #e8ecf3; }
+        html.karanlik #ht-onceki { background: #1a1d21; color: #b9c1d0; }
+        html.karanlik #ht-yeni-btn { background: #f5a623; color: #1b1300; }
+        html.karanlik #fun-overlay .fun-baslik small { color: #ffd166; }
 </style>
 </head>
 <body>
@@ -2792,6 +2939,15 @@
             <button class="ez-test" onclick="ezberdenTest()">🎯 Seviyemi belirle (kısa test)</button>
         </div>
 
+        <!-- 1c. HATIRLAMAK ISTEDIKLERIM: isaretlenen kelimeler, gunluk sinirsiz tekrar -->
+        <div id="hatirla-ekran">
+            <div class="story-top">
+                <button class="story-back" onclick="katmanKapat('hatirla')"><span class="gb-ok">←</span> Geri</button>
+                <h2>Hatırlamak İstediklerim</h2>
+            </div>
+            <div id="ht-govde"></div>
+        </div>
+
         <!-- GRAMER DERSLERI -->
         <div id="gramer-ekran" hidden>
             <div class="gr-bar">
@@ -2887,7 +3043,7 @@
             <div class="warn-banner" id="account-warn-banner">⚠️ İlerlemen şu an sadece bu cihazda kayıtlı. Kaybetmemek için <b id="warn-banner-link">hesap oluştur</b>.</div>
             <main class="word-card">
                 <h2 id="english-word">Yükleniyor...</h2>
-                <div class="kart-arac"><button id="card-speak-btn" class="speak-btn" title="Seslendir" style="display:none;">🔊</button><button id="card-share-btn" title="Kelimeyi paylaş"><i data-ikon="paylas"></i>Paylaş</button></div>
+                <div class="kart-arac"><button id="card-speak-btn" class="speak-btn" title="Seslendir" style="display:none;">🔊</button><button id="card-hatirla-btn" class="ht-dgm ht-genis" type="button" data-hb="" aria-pressed="false"><i data-ikon="isaret"></i><span>Hatırla</span></button><button id="card-share-btn" title="Kelimeyi paylaş"><i data-ikon="paylas"></i>Paylaş</button></div>
                 
                 <div id="example-container" class="example-box">
                     <div class="info-card">
@@ -2932,6 +3088,10 @@
                 <button id="check-btn" class="primary-btn">Kontrol Et</button>
                 <button id="next-btn" class="primary-btn" style="display:none; background-color: #31a24c; margin-top: 20px;">Sıradaki Kelime</button>
                 <button id="review-restart-btn" class="primary-btn" style="display:none; background-color: #6c757d; margin-top: 12px;">Tekrarı Baştan Al</button>
+                <div id="ht-nav"><button id="ht-onceki" type="button">‹ Önceki</button><button id="ht-sonraki" type="button">Sonraki ›</button></div>
+                <button id="ht-ogrendim-btn" type="button" onclick="hatirlaOgrendim()">✓ Öğrendim · listeden çıkar</button>
+                <button id="ht-yeni-btn" type="button" onclick="hatirlaYeniTest()">🔁 Yeni Test</button>
+                <button id="ht-liste-btn" type="button" onclick="hatirlaListeyeDon()">🔖 Listeye Dön</button>
                 <div id="game-area" style="display:none;">
                     <div id="game-bar"><span id="game-moves">0 hamle</span><span id="game-found">0 / 8 çift</span></div>
                     <div id="game-cols">
@@ -2944,13 +3104,14 @@
                 <div id="quiz-result-list"></div>
             </main>
             <div id="bottom-bar">
-                <button id="home-bottom-btn" class="bar-btn" title="Ana Sayfa">🏠 Ana Sayfa</button>
+                <button id="home-bottom-btn" class="bar-btn" title="Ana Sayfa">🏠 Ana Sayfa</button><button id="ht-bar-btn" class="bar-btn" type="button" style="display:none;" onclick="hatirlaListeyeDon()">🔖 Listem</button>
             </div>
             <div id="practice-wrap" style="display:none;">
                 <div id="practice-menu">
                     <button id="quiz-btn" class="menu-item">📝 Şıklı Test</button>
                     <button id="quiz-write-btn" class="menu-item">✍️ Yazma Alıştırması</button>
                     <button id="fun-btn" class="menu-item">🎮 Eğlence</button>
+                    <button id="ht-alistirma-btn" class="menu-item" type="button" onclick="kapatAlistirmaMenusu(); goHome(); hatirlaAc(true);">🔖 Hatırlamak İstediklerim</button>
                 </div>
                 <button id="practice-fab" class="bar-btn practice">🎯 Alıştırma <span id="fab-arrow">▴</span></button>
             </div>
@@ -3078,6 +3239,7 @@
         <div class="ck-grup">
             <div class="ck-gb">KELİME KARTLARI</div>
             <button class="ck-oge" onclick="cekmeceGit('ezber')"><span class="ck-ik" style="background:#e7f0fe;color:#1767d8"><i data-ikon="kart"></i></span><span><b>Kelime Ezberi</b><small>Seviyene göre her gün yeni kelimeler</small></span></button>
+            <button class="ck-oge" onclick="cekmeceGit('hatirla')"><span class="ck-ik" style="background:#fff3dc;color:#d97a00"><i data-ikon="isaret"></i></span><span><b>Hatırlamak İstediklerim<span class="ck-sayi" id="ck-ht-sayi" hidden></span></b><small>Kaydettiğin kelimeleri sınırsız tekrar et</small></span></button>
             <button class="ck-oge" onclick="cekmeceGit('cark')"><span class="ck-ik" style="background:#e1f5f4;color:#0f8b8d"><i data-ikon="cark"></i></span><span><b>Kelime Çarkı</b><small>Kelime aileleri ve konular</small></span></button>
             <button class="ck-oge" onclick="cekmeceGit('sozluk')"><span class="ck-ik" style="background:#eef1f6;color:#44506a"><i data-ikon="ara"></i></span><span><b>Sözlük</b><small>İngilizce ya da Türkçe ara</small></span></button>
             <button class="ck-oge" onclick="cekmeceGit('test')"><span class="ck-ik" style="background:#e6f6ec;color:#1c7a43"><i data-ikon="hedef"></i></span><span><b>Seviye Testi</b><small>Seviyeni birkaç dakikada öğren</small></span></button>
@@ -3200,6 +3362,7 @@
             <div id="nasil-govde" class="acik"><div class="info-box">
                 <p style="margin: 0 0 10px;">Word Memorizer, İngilizce kelimeleri kalıcı olarak öğrenmenizi kolaylaştırmak için tasarlandı. Özellikle YDS gibi sınavlara hazırlananlar için birebir; ama kelime dağarcığını güçlendirmek isteyen herkes rahatça kullanabilir. Amaç basit: her kelimeyi, unutmayacak kadar iyi öğrenene dek doğru aralıklarla önünüze getirmek.</p>
                 <p style="margin: 0 0 10px;">Her kelime, aklınızda yer etmesi için birkaç gün boyunca karşınıza çıkar. İlk günlerde seçenekli sorularla tanışır, dördüncü gün kelimeyi kendiniz yazarak pekiştirirsiniz. Bir kelimede zorlanırsanız endişelenmeyin; doğrusu ve örnek cümlesiyle yeniden karşınıza gelir, her tekrarda biraz daha kalıcılaşır.</p>
+                <p style="margin: 0 0 10px;">Zorlandığınız kelimeleri kartlarda, sözlükte ya da metinlerde 🔖 <b>Hatırla</b> düğmesiyle kaydedebilirsiniz. Menüdeki <b>Hatırlamak İstediklerim</b> bölümünde bu kelimeleri günlük sınır olmadan, sırayla ve istediğiniz kadar ileri geri giderek çalışır, bu kelimelerle test ve oyunlar açabilirsiniz; öğrendiğiniz kelimeyi “Öğrendim” diyerek listeden çıkarırsınız.</p>
                 <p style="margin: 0;">Öğrendiklerinizi korumak için haftalık ve aylık kısa tekrarlar da otomatik gelir. Başlamak için tek yapmanız gereken seviyenizi ve günlük hedefinizi seçmek.</p>
                 <button class="tn-tekrar" onclick="altSayfaKapat(&#39;nasil-sayfa&#39;, function () {{ tanitimGoster(true); }})">▶ Kısa tanıtımı izle</button>
             </div></div>
@@ -10477,6 +10640,7 @@
             host.classList.remove('fb', 'pz', 'anim-shake', 'anim-pop', 'anim-rise');
             const gp = document.getElementById('guess-prompt');
             if (gp) gp.style.display = 'none';
+            ['ht-ogrendim-btn', 'ht-liste-btn', 'ht-yeni-btn', 'ht-nav'].forEach(function (id) { const e = document.getElementById(id); if (e) e.style.display = 'none'; });
             degerlendirKartiGoster(false);
         }
 
@@ -10546,12 +10710,22 @@
             b.style.display = 'block';
             const pb = document.getElementById('card-share-btn');
             if (pb) { pb.setAttribute('data-w', word); pb.style.display = 'inline-flex'; }
+            // Hatirla dugmesi: calisma kartinda gorunur; Hatirlamak Istediklerim calismasinda
+            // yerini "Ogrendim" dugmesi alir.
+            const hb = document.getElementById('card-hatirla-btn');
+            if (hb) {
+                const goster = !htOn && !!findWordByEn(word);
+                if (goster) { hb.setAttribute('data-hb', word); _htDurumUygula(hb, hatirlaListe().indexOf(word) > -1); }
+                hb.style.display = goster ? 'inline-flex' : 'none';
+            }
         }
         function hideCardSpeak() {
             const b = document.getElementById('card-speak-btn');
             if (b) b.style.display = 'none';
             const pb = document.getElementById('card-share-btn');
             if (pb) pb.style.display = 'none';
+            const hb = document.getElementById('card-hatirla-btn');
+            if (hb) hb.style.display = 'none';
             reportCurrentWord = null;
             const rl = document.getElementById('report-link');
             if (rl) rl.style.display = 'none';
@@ -10634,6 +10808,7 @@
                 return;
             }
 
+            const htListe = hatirlaListe();
             resultsContainer.innerHTML = gosterilecek.map(function(k, idx) {
                 const w = k.w;
                 const typeHtml = w.type ? '<span class="type-tag">' + w.type + '</span>' : '';
@@ -10662,7 +10837,7 @@
                 return '<div class="search-result-card">' +
                        '<div class="res-header"><strong>' + w.en + '</strong> ' + (w.rom ? '<em class="res-rom">' + w.rom + '</em> ' : '') +
                        '<button class="speak-btn" data-w="' + w.en + '" title="Seslendir">🔊</button>' +
-                       '<button class="pk-mini" data-pk="' + w.en + '" title="Paylaş">📤</button> ' +
+                       '<button class="pk-mini" data-pk="' + w.en + '" title="Paylaş">📤</button>' + hatirlaDugme(w.en, 'mini', htListe) + ' ' +
                        typeHtml + ' (' + w.tr + ') <span class="level-tag">#' + seviyeEtiketi(w) + '</span></div>' +
                        altSatir + cumleHtml + detay +
                        (detayVar ? '<div class="res-toggle" data-d="rd-' + idx + '">Detay ▾</div>' : '') +
@@ -10934,7 +11109,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-04 · en-ornek-ceviri · es-ko-yayin · ses-dilleri · g36';
+        const YAPIM = '2026-12-19 · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -11136,7 +11311,8 @@
                 activeReview: null,
                 streak: 0,
                 lastDoneDate: null,
-                starred: []
+                starred: [],
+                hatirla: []
             };
             mergePendingStarred();
             drawNewCohort();
@@ -11400,6 +11576,8 @@
                     if (!onay) return;
                 }
                 initFreshState({ currentLvl: currentLvl, targetLvl: targetLvl, dailyGoal: dailyGoal });
+                // Hatirlamak Istediklerim listesi seviye ya da hedef degisince silinmez
+                if (kayit && Array.isArray(kayit.hatirla)) appState.hatirla = _htBirlestir(kayit.hatirla, appState.hatirla);
             }
 
             document.getElementById('welcome-screen').style.display = "none";
@@ -11686,6 +11864,7 @@
                         btn.classList.add('active');
                         
                         document.getElementById('synonym-word-title').textContent = syn.en + (syn.rom ? ' [' + syn.rom + ']' : '') + " (" + syn.tr + ") " + synSev;
+                        document.getElementById('synonym-word-title').insertAdjacentHTML('beforeend', ' ' + hatirlaDugme(syn.en, 'mini'));
                         document.getElementById('synonym-ex').textContent = syn.ex + (syn.exTr && window.DIL && window.DIL !== 'en' ? ' → ' + syn.exTr.replace(/[{}]/g, '') : '');
                         document.getElementById('synonym-usage').textContent = syn.usage;
                         detailsBox.style.display = "block";
@@ -11698,6 +11877,7 @@
         }
 
         document.getElementById('next-btn').onclick = () => {
+            if (htOn) { hatirlaIleri(); return; }
             if (puzzleOn) { pzPas(); return; }
             if (quizOn) { quizIndex++; renderQuiz(); return; }
             if (restartPending) {
@@ -11757,8 +11937,10 @@
             const wrap = document.getElementById('practice-wrap');
             if (!wrap) return;
             const gunBitti = !!(appState && appState.sessionCompleted && appState.sessionDate === todayStr());
-            const goster = gunBitti && !quizOn && !gameOn && !puzzleOn;
+            const goster = gunBitti && !quizOn && !gameOn && !puzzleOn && !htOn && !htKaynak;
             wrap.style.display = goster ? 'block' : 'none';
+            const hl = document.getElementById('ht-bar-btn');
+            if (hl) hl.style.display = (htOn || htKaynak) ? 'inline-flex' : 'none';
             if (!goster) kapatAlistirmaMenusu();
         }
 
@@ -11769,6 +11951,7 @@
 
         // Kullanicinin gordugu kelimeler = tamamlananlar + halen calisilanlar
         function quizSeenWords() {
+            if (htKaynak) return hatirlaKelimeleri();   // Hatirlamak Istediklerim ile acilan test / oyun
             if (!appState) return [];
             const map = {};
             fullFilteredPool.forEach(function(w){ map[w.en] = w; });
@@ -11795,11 +11978,13 @@
                     opts.push(w.en); used[w.en] = true;
                 }
             }
-            ekle(fullFilteredPool.filter(function(w){ return w.level === target.level; }));
-            if (opts.length < OPTION_COUNT) ekle(fullFilteredPool);
+            // Liste testinde (ya da calisma havuzu yuklenmemisse) celdiriciler tum sozlukten
+            const kaynakH = (htKaynak || !fullFilteredPool.length) ? wordDatabase : fullFilteredPool;
+            ekle(kaynakH.filter(function(w){ return w.level === target.level; }));
+            if (opts.length < OPTION_COUNT) ekle(kaynakH);
             let g = 0;
             while (opts.length < OPTION_COUNT && g++ < 400) {
-                const w = fullFilteredPool[Math.floor(Math.random() * fullFilteredPool.length)];
+                const w = kaynakH[Math.floor(Math.random() * kaynakH.length)];
                 if (w && !used[w.en]) { opts.push(w.en); used[w.en] = true; }
             }
             return _shuffle(opts);
@@ -11887,6 +12072,7 @@
             gameOn = false; puzzleOn = false; hideGameArea();
             quizMode = mod === 'write' ? 'write' : 'choice';
             quizOn = true; quizList = list; quizIndex = 0; quizScore = 0; quizWrong = [];
+            document.getElementById('hatirla-ekran').style.display = 'none';
             document.getElementById('main-app').style.display = 'flex';
             renderQuiz();
         }
@@ -12047,7 +12233,7 @@
             quizAnswered = true;
             const q = quizList[quizIndex];
             const dogru = (chosen === q.correct);
-            const hedefKelime = fullFilteredPool.filter(function(w){ return w.en === q.correct; })[0] || q.word;
+            const hedefKelime = fullFilteredPool.filter(function(w){ return w.en === q.correct; })[0] || findWordByEn(q.correct) || q.word;
             if (dogru) { quizScore++; btn.classList.add('correct'); }
             else { btn.classList.add('incorrect'); quizWrong.push(q); }
             // dogru siki isaretle
@@ -12094,27 +12280,35 @@
             const liste = document.getElementById('quiz-result-list');
             if (quizWrong.length > 0) {
                 let html = '<div id="quiz-result-head">Yanl\u0131\u015f bildiklerin (' + quizWrong.length + ')</div>';
+                const htListe = hatirlaListe();
+                window._htSonYanlislar = [];
                 quizWrong.forEach(function(q){
-                    const kw = fullFilteredPool.filter(function(w){ return w.en === q.correct; })[0] || q.word;
-                    html += '<div class="qr-item"><b>' + q.correct + '</b> <span>\u2014 ' + kw.tr + '</span></div>';
+                    const kw = fullFilteredPool.filter(function(w){ return w.en === q.correct; })[0] || findWordByEn(q.correct) || q.word;
+                    if (window._htSonYanlislar.indexOf(q.correct) === -1) window._htSonYanlislar.push(q.correct);
+                    html += '<div class="qr-item"><b>' + q.correct + '</b> <span>\u2014 ' + kw.tr + '</span>' + hatirlaDugme(q.correct, 'mini', htListe) + '</div>';
                 });
+                if (!htKaynak) html += '<button type="button" class="ht-hepsi" onclick="hatirlaHepsiniEkle(window._htSonYanlislar)">' + ikon('isaret') + ' Hepsini Hatırlamak İstediklerim’e ekle</button>';
                 liste.innerHTML = html;
                 liste.style.display = 'block';
             } else {
                 liste.style.display = 'none';
             }
             refreshBottomBar();
+            if (htKaynak) {   // listeyle acilan test: yeni test ya da listeye donus
+                document.getElementById('ht-yeni-btn').style.display = 'block';
+                document.getElementById('ht-liste-btn').style.display = 'block';
+            }
             if (toplam > 0 && quizScore === toplam) { celebrate(); playFanfare(); }
         }
 
         function goHome() {
-            quizOn = false; writeRetry = false; gameOn = false; puzzleOn = false;
+            quizOn = false; writeRetry = false; gameOn = false; puzzleOn = false; htOn = false; htKaynak = false;
             document.body.classList.remove('pz-mod');
             puzzleZamanDurdur();
             inReview = false; reviewStarted = false; restartPending = false;
             hideGameArea();
             clearFeedback(); hideCardSpeak(); hideEndActions();
-            ['story-screen', 'cw-screen', 'sb-screen', 'ezber-screen'].forEach(function (id) {
+            ['story-screen', 'cw-screen', 'sb-screen', 'ezber-screen', 'hatirla-ekran'].forEach(function (id) {
                 const e = document.getElementById(id);
                 if (e) e.style.display = 'none';
             });
@@ -12126,6 +12320,11 @@
 
         // Ust cubuktaki ana sayfa butonu: yarim kalan is varsa once uyarir
         function anaSayfayaDon() {
+            // Hatirlamak Istediklerim calismasi ya da bu listeyle acilan test / oyun
+            if (htOn || htKaynak) {
+                if (quizOn && !confirm('Testten çıkıyorsun. Bu testin sonucu kaydedilmeyecek. Ana sayfaya dönülsün mü?')) return;
+                katmanBirak('hatirla'); goHome(); return;
+            }
             if (quizOn) {
                 if (!confirm('Testten \u00e7\u0131k\u0131yorsun. Bu testin sonucu kaydedilmeyecek. Ana sayfaya d\u00f6n\u00fcls\u00fcn m\u00fc?')) return;
             } else if (inReview) {
@@ -12209,6 +12408,7 @@
 
         // Oyun kelimeleri: once gorulmusler, yoksa secili seviye araligindan
         function gameWordPool() {
+            if (htKaynak) return hatirlaKelimeleri();
             const gorulen = quizSeenWords();
             if (gorulen.length >= GAME_PAIRS) return gorulen;
             const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -12224,7 +12424,9 @@
 
         function startGame() {
             const havuz = _shuffle(gameWordPool().slice()).filter(function(w) { return w.en && w.tr; });
-            if (havuz.length < GAME_PAIRS) {
+            // Hatirlamak Istediklerim listesiyle daha az ciftle de oynanir (en az HT_EN_AZ)
+            const enAzCift = htKaynak ? HT_EN_AZ : GAME_PAIRS;
+            if (havuz.length < enAzCift) {
                 alert('Oyun i\u00e7in yeterli kelime yok.');
                 return;
             }
@@ -12237,7 +12439,7 @@
                 gorulenTr[anahtar] = true;
                 secilen.push(havuz[i]);
             }
-            if (secilen.length < GAME_PAIRS) {
+            if (secilen.length < enAzCift) {
                 alert('Oyun i\u00e7in yeterli kelime yok.');
                 return;
             }
@@ -12249,6 +12451,7 @@
 
             document.getElementById('welcome-screen').style.display = 'none';
             document.getElementById('placement-test-screen').style.display = 'none';
+            document.getElementById('hatirla-ekran').style.display = 'none';
             document.getElementById('main-app').style.display = 'flex';
             clearFeedback(); hideCardSpeak(); hideEndActions(); refreshBottomBar();
             document.getElementById('progress').textContent = 'Oyun';
@@ -12270,7 +12473,7 @@
 
         function gameBarGuncelle() {
             document.getElementById('game-moves').textContent = gameMoves + ' hamle';
-            document.getElementById('game-found').textContent = gameFound + ' / ' + GAME_PAIRS + ' \u00e7ift';
+            document.getElementById('game-found').textContent = gameFound + ' / ' + gamePairs.length + ' \u00e7ift';
         }
 
         function renderGame() {
@@ -12306,7 +12509,7 @@
                     gameFound++;
                     playCorrect();
                     renderGame();
-                    if (gameFound === GAME_PAIRS) showGameResult();
+                    if (gameFound === gamePairs.length) showGameResult();
                 } else {
                     gameLock = true;
                     a.yanlis = true; b.yanlis = true;
@@ -12325,11 +12528,11 @@
         function showGameResult() {
             gameOn = false;
             const host = document.getElementById('english-word');
-            const enIyi = gameMoves <= GAME_PAIRS + 2;
+            const enIyi = gameMoves <= gamePairs.length + 2;
             host.classList.add('fb');
             host.innerHTML = '<div class="fb-badge ok">' + MARK_OK + ' Tamamland\u0131</div>' +
                              '<div class="fb-word">' + gameMoves + ' hamle</div>' +
-                             '<div class="fb-meaning">' + (enIyi ? 'Neredeyse hi\u00e7 hata yok!' : GAME_PAIRS + ' \u00e7iftin hepsini buldun') + '</div>';
+                             '<div class="fb-meaning">' + (enIyi ? 'Neredeyse hi\u00e7 hata yok!' : gamePairs.length + ' \u00e7iftin hepsini buldun') + '</div>';
             _animate(host.querySelector('.fb-badge'), 'anim-pop');
             document.getElementById('game-area').style.display = 'none';
             document.getElementById('game-again-btn').style.display = 'block';
@@ -12398,6 +12601,7 @@
 
         // Bulmaca kelimeleri: once gorulmusler, yoksa secili seviye araligindan (oyun havuzuyla ayni mantik)
         function puzzleWordPool() {
+            if (htKaynak) return hatirlaKelimeleri();
             const gorulen = quizSeenWords();
             if (gorulen.length >= 40) return gorulen;
             const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -12506,7 +12710,7 @@
 
         function startPuzzle() {
             const liste = pzHarfleriKur();
-            if (liste.length < 8) { alert('Harf \u00e7emberi i\u00e7in yeterli kelime yok.'); return; }
+            if (liste.length < (htKaynak ? HT_EN_AZ : 8)) { alert('Harf \u00e7emberi i\u00e7in yeterli kelime yok.'); return; }
             pzHarfler = liste;
             pzCur = 0; pzScore = 0; pzDogru = 0; pzYanlis = 0; pzKalan = PZ_SURE; pzBitti = false;
             gameOn = false; hideGameArea();
@@ -12515,6 +12719,7 @@
 
             document.getElementById('welcome-screen').style.display = 'none';
             document.getElementById('placement-test-screen').style.display = 'none';
+            document.getElementById('hatirla-ekran').style.display = 'none';
             document.getElementById('main-app').style.display = 'flex';
             clearFeedback(); hideCardSpeak(); hideEndActions(); refreshBottomBar();
             document.getElementById('progress').textContent = 'Harf \u00c7emberi';
@@ -12766,6 +12971,14 @@
 
         // Seviyeye gore kelime havuzu. Seviye yukseldikce ust bantlara kayar.
         function cwHavuz() {
+            if (htKaynak) {   // Hatirlamak Istediklerim: seviye bandi yok, yalnizca kelime bicimi kurallari
+                return hatirlaKelimeleri().filter(function (w) {
+                    if (!w.tr) return false;
+                    if (OYUN_KO) return /^[\uAC00-\uD7A3]{2,4}$/.test(cwKelime(w)) && /^isim/.test(w.type || '');
+                    if (OYUN_ES) return /^[a-zñ]{3,8}$/.test(cwKelime(w));
+                    return /^[a-zA-Z]{3,8}$/.test(w.en || '');
+                }).filter(function (w) { return !cwSizdirirMi(w); });
+            }
             const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
             const cur = (document.getElementById('current-level') || {}).value || 'A1';
             const tgt = (document.getElementById('target-level') || {}).value || 'B2';
@@ -12876,7 +13089,7 @@
 
         function cwUret() {
             const havuz = cwHavuz();
-            if (havuz.length < 40) return null;
+            if (havuz.length < (htKaynak ? HT_EN_AZ : 40)) return null;
             let en = null;
             for (let t = 0; t < 14; t++) {
                 // ayni yazilan iki kelime (es sesliler) ayni bulmacaya girmesin
@@ -12895,6 +13108,7 @@
                 const puan = p.kelimeler.length * 100 - boyut * 3;
                 if (!en || puan > en.puan) { en = p; en.puan = puan; }
             }
+            if (htKaynak && (!en || en.kelimeler.length < 3)) return null;
             return en;
         }
 
@@ -12914,7 +13128,9 @@
             cwSecili = null;
             if (!cwAktifP) {
                 document.getElementById('cw-govde').innerHTML =
-                    '<div class="cw-bitis"><div class="cw-b-alt">Bu seviye i\u00e7in yeterli kelime yok.</div></div>';
+                    '<div class="cw-bitis"><div class="cw-b-alt">' + (htKaynak
+                        ? 'Listendeki kelimelerle bulmaca kurulamad\u0131. Listene birka\u00e7 kelime daha ekleyince tekrar dene.'
+                        : 'Bu seviye i\u00e7in yeterli kelime yok.') + '</div></div>';
                 return;
             }
             cwCiz();
@@ -12922,8 +13138,8 @@
 
         function cwCiz() {
             const p = cwAktifP;
-            document.getElementById('cw-seviye').textContent = 'Seviye ' + cwSeviye;
-            document.getElementById('cw-bolum').textContent = 'Bulmaca ' + (cwBolum + 1) + ' / ' + CW_BULMACA;
+            document.getElementById('cw-seviye').textContent = htKaynak ? '\ud83d\udd16 Listem' : 'Seviye ' + cwSeviye;
+            document.getElementById('cw-bolum').textContent = htKaynak ? 'Hat\u0131rlamak \u0130stediklerim' : 'Bulmaca ' + (cwBolum + 1) + ' / ' + CW_BULMACA;
             const cozulen = p.kelimeler.filter(function (k) { return k.cozuldu; }).length;
             document.getElementById('cw-kalan').textContent = cozulen + ' / ' + p.kelimeler.length + ' kelime';
 
@@ -13043,6 +13259,16 @@
         }
 
         function cwBolumBitti() {
+            if (htKaynak) {   // liste bulmacasi seviye ilerlemesini etkilemez
+                celebrate();
+                playFanfare();
+                document.getElementById('cw-govde').innerHTML =
+                    '<div class="cw-bitis"><div class="cw-b-ust">\u2705 Bulmaca \u00e7\u00f6z\u00fcld\u00fc!</div>' +
+                    '<div class="cw-b-alt">Listendeki kelimelerle yeni bir bulmaca kurabilirsin.</div>' +
+                    '<button class="primary-btn" style="background-color:#6b3fd4" onclick="cwBolumBasla()">Yeni Bulmaca</button></div>';
+                document.getElementById('cw-kalan').textContent = 'tamamland\u0131';
+                return;
+            }
             cwBolum++;
             const seviyeBitti = cwBolum >= CW_BULMACA;
             if (seviyeBitti) { cwSeviye++; cwBolum = 0; }
@@ -13079,7 +13305,7 @@
         // Oynanabilir cumle havuzu: once gorulmus kelimeler, yoksa seviye araligi
         function sbCumleHavuzu() {
             let kaynak = quizSeenWords();
-            if (kaynak.length < 25) {
+            if (!htKaynak && kaynak.length < 25) {
                 const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
                 const cur = (document.getElementById('current-level') || {}).value || 'A1';
                 const tgt = (document.getElementById('target-level') || {}).value || 'B2';
@@ -13120,7 +13346,7 @@
         function startSentenceBuilder(mod) {
             sbMod = mod === 'dinleme' ? 'dinleme' : 'ceviri';
             const havuz = sbCumleHavuzu();
-            if (havuz.length < SB_SORU) { alert('Yeterli \u00f6rnek c\u00fcmle yok.'); return; }
+            if (havuz.length < (htKaynak ? 3 : SB_SORU)) { alert('Yeterli \u00f6rnek c\u00fcmle yok.'); return; }
             sbListe = _shuffle(havuz).slice(0, SB_SORU);
             sbIndex = 0; sbDogru = 0;
             altEkranAc('sb-screen');
@@ -13267,7 +13493,11 @@
         document.getElementById('cw-back').addEventListener('click', closeCrossword);
 
         // ---- Eglence secim ekrani: oyunlar tek kapi altinda ----
-        function funAc() { document.getElementById('fun-overlay').classList.add('acik'); }
+        function funAc() {
+            htKaynak = false;          // normal oyunlar: gunluk kelimelerle
+            _htEglenceNormal();
+            document.getElementById('fun-overlay').classList.add('acik');
+        }
         function funKapat() { document.getElementById('fun-overlay').classList.remove('acik'); }
 
         document.getElementById('fun-btn').addEventListener('click', function() {
@@ -13333,6 +13563,7 @@
             if (!appState.starred) appState.starred = [];
             bekleyen.forEach(en => { if (appState.starred.indexOf(en) === -1) appState.starred.push(en); });
             try { localStorage.removeItem(STAR_KEY); } catch (e) {}
+            _htAktar(appState);   // kayit yokken isaretlenen "hatirla" kelimeleri
         }
 
         function wordStatus(en) {
@@ -13342,6 +13573,584 @@
             if (getStarred().indexOf(en) > -1) return 'star';
             return 'new';
         }
+
+        // ==========================================
+        // HATIRLAMAK ISTEDIKLERIM (Aralik 2026)
+        // Kullanicinin calisma kartlarinda ve uygulamanin her yerinde (sozluk, metinler,
+        // kelime carki, gunun kelimesi, diyaloglar, testler, seviye sonu) isaretledigi kelimeler.
+        // Gunluk kelime motoruna (gun, hata sayisi, gunluk grup) DOKUNMAZ: ayri bir listedir.
+        // Gunluk sinir yoktur; kartlar listedeki sirayla gelir, kullanici istedigi kadar ileri
+        // geri gider, kelime "Ogrendim" denene kadar listede kalir. Testler (sikli, yazma) ve
+        // oyunlar da bu listeyle acilabilir (htKaynak).
+        // Kayit: appState.hatirla (ilerlemeyle birlikte buluta gider). Kelime Ezberi hic
+        // baslatilmamissa (kayit yoksa) dile ozel yerel anahtarda bekler; kayit olusunca aktarilir.
+        // ==========================================
+        var HATIRLA_KEY = 'wm_hatirla_v1';
+        // var: bu degiskenler daha yukarida tanimli fonksiyonlarda (alt cubuk, kart arac cubugu, oyun havuzlari) okunur
+        var htOn = false;                 // calisma kartlari Hatirlamak Istediklerim kipinde mi
+        var htKaynak = false;             // testler ve oyunlar kelimelerini bu listeden mi aliyor
+        var htTur = [], htIndex = 0, htCevaplar = {}, htOgrenilen = [];
+        var HT_EN_AZ = 4;                 // test ve oyunlar icin en az kelime
+
+        function _htBekleyen() {
+            try { const a = JSON.parse(localStorage.getItem(HATIRLA_KEY) || '[]'); return Array.isArray(a) ? a : []; }
+            catch (e) { return []; }
+        }
+        // a'nin sonuna b'de olup a'da olmayanlari ekler (sira korunur)
+        function _htBirlestir(a, b) {
+            const out = Array.isArray(a) ? a.slice() : [];
+            (Array.isArray(b) ? b : []).forEach(function (en) { if (en && out.indexOf(en) === -1) out.push(en); });
+            return out;
+        }
+        // Kayit yokken biriken listeyi verilen kayda aktarir; aktarildiysa true
+        function _htAktar(st) {
+            if (!st) return false;
+            if (!Array.isArray(st.hatirla)) st.hatirla = [];
+            const b = _htBekleyen();
+            if (!b.length) return false;
+            st.hatirla = _htBirlestir(st.hatirla, b);
+            try { localStorage.removeItem(HATIRLA_KEY); } catch (e) { }
+            return true;
+        }
+        // Listeyi okur; "degistir" verilirse listeye uygular ve kaydeder (yerel + bulut)
+        function _htIslem(degistir) {
+            const st = appState || loadState();
+            if (st) {
+                const aktarildi = _htAktar(st);
+                if (degistir) degistir(st.hatirla);
+                if (degistir || aktarildi) {
+                    if (st === appState) saveState();
+                    else {
+                        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (e) { }
+                        pushStateToCloud(st);
+                    }
+                }
+                return st.hatirla.slice();
+            }
+            const l = _htBekleyen();
+            if (degistir) {
+                degistir(l);
+                try { localStorage.setItem(HATIRLA_KEY, JSON.stringify(l)); } catch (e) { }
+            }
+            return l;
+        }
+        function hatirlaListe() { return _htIslem(null); }
+        // Listedeki kelimelerin sozluk kayitlari (liste sirasiyla; sozlukte olmayanlar atlanir)
+        function hatirlaKelimeleri() {
+            const l = hatirlaListe();
+            if (!l.length) return [];
+            const m = {};
+            wordDatabase.forEach(function (w) { if (!m[w.en]) m[w.en] = w; });
+            return l.map(function (en) { return m[en]; }).filter(Boolean);
+        }
+
+        // ---- isaret dugmeleri ----
+        var HT_SINIF = { genis: 'ht-dgm ht-genis', mini: 'ht-dgm ht-mini', sp: 'sp-btn ht-dgm', gk: 'gk-ses ht-dgm', yuvarlak: 'yuvarlak ht-dgm' };
+        function _htEtiket(on) { return on ? 'Hatırlamak İstediklerim’den çıkar' : 'Hatırlamak İstediklerim’e ekle'; }
+        // Bir kelime icin isaret dugmesi. Yalnizca sozlukte karti olan kelimeler icin cizilir.
+        function hatirlaDugme(en, tur, liste) {
+            if (!en || !findWordByEn(en)) return '';
+            const on = (liste || hatirlaListe()).indexOf(en) > -1;
+            const et = _htEtiket(on);
+            return '<button type="button" class="' + (HT_SINIF[tur] || HT_SINIF.mini) + (on ? ' ht-on' : '') +
+                   '" data-hb="' + _kacis(en) + '" aria-pressed="' + on + '" aria-label="' + et + '" title="' + et + '">' +
+                   ikon('isaret') + (tur === 'genis' ? '<span>' + (on ? 'Kaydedildi' : 'Hatırla') + '</span>' : '') + '</button>';
+        }
+        function _htDurumUygula(b, on) {
+            b.classList.toggle('ht-on', !!on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            const et = _htEtiket(on);
+            b.setAttribute('aria-label', et);
+            b.title = et;
+            if (b.classList.contains('ht-genis')) {
+                const sp = b.querySelector('span');
+                if (sp) sp.textContent = on ? 'Kaydedildi' : 'Hatırla';
+            }
+        }
+        function _htDugmeleriGuncelle(en, on) {
+            document.querySelectorAll('.ht-dgm').forEach(function (b) {
+                if (b.getAttribute('data-hb') === en) _htDurumUygula(b, on);
+            });
+        }
+        // zorla: true = ekle, false = cikar, verilmezse tersine cevir. Sonucta listede mi, onu dondurur.
+        function hatirlaDegistir(en, zorla, sessiz) {
+            if (!en) return false;
+            let listede = false;
+            _htIslem(function (l) {
+                const i = l.indexOf(en);
+                const ekle = (zorla === undefined) ? i === -1 : !!zorla;
+                if (ekle && i === -1) l.push(en);
+                else if (!ekle && i > -1) l.splice(i, 1);
+                listede = ekle;
+            });
+            _htDugmeleriGuncelle(en, listede);
+            hatirlaSayacGuncelle();
+            if (!sessiz) kisaBildirim(listede ? '🔖 “' + en + '” Hatırlamak İstediklerim’e eklendi' : '“' + en + '” listeden çıkarıldı');
+            return listede;
+        }
+        function hatirlaHepsiniEkle(liste) {
+            liste = (liste || []).filter(function (en) { return en && findWordByEn(en); });
+            let n = 0;
+            _htIslem(function (l) {
+                liste.forEach(function (en) { if (l.indexOf(en) === -1) { l.push(en); n++; } });
+            });
+            liste.forEach(function (en) { _htDugmeleriGuncelle(en, true); });
+            hatirlaSayacGuncelle();
+            kisaBildirim(n ? '🔖 ' + n + ' kelime Hatırlamak İstediklerim’e eklendi' : 'Bu kelimeler zaten listende');
+            return n;
+        }
+        // Tek bir yerden: hangi ekranda olursa olsun isaret dugmesine dokunulunca
+        document.addEventListener('click', function (ev) {
+            const b = ev.target && ev.target.closest ? ev.target.closest('.ht-dgm') : null;
+            if (!b) return;
+            ev.preventDefault();
+            ev.stopPropagation();
+            hatirlaDegistir(b.getAttribute('data-hb'));
+        }, true);
+
+        function hatirlaMenuSayaci() {
+            const c = document.getElementById('ck-ht-sayi');
+            if (!c) return;
+            const n = hatirlaKelimeleri().length;
+            c.textContent = n;
+            c.hidden = !n;
+        }
+        function hatirlaSayacGuncelle() {
+            hatirlaMenuSayaci();
+            const ws = document.getElementById('welcome-screen');
+            if (ws && getComputedStyle(ws).display !== 'none') { try { anaSayfaCiz(); } catch (e) { } }
+        }
+
+        // ---- ana sayfa karti ----
+        function hatirlaPanoHtml() {
+            const l = hatirlaKelimeleri();
+            if (!l.length) return '';
+            const ilk = l.slice(0, 6);
+            return '<section class="ap-kart ht-pano" aria-label="Hatırlamak İstediklerim">' +
+                   '<div class="ht-pano-ust"><span class="ht-pano-ik">' + ikon('isaret') + '</span>' +
+                   '<div><b>Hatırlamak İstediklerim</b><span>' + l.length + ' kelime · günlük sınır yok</span></div></div>' +
+                   '<div class="ht-pano-kelimeler">' + ilk.map(function (w) { return '<span>' + _kacis(w.en) + '</span>'; }).join('') +
+                   (l.length > ilk.length ? '<span class="ht-daha">+' + (l.length - ilk.length) + '</span>' : '') + '</div>' +
+                   '<div class="gk-dugmeler"><button class="gk-ogren" onclick="hatirlaAc()">Listeyi gör</button>' +
+                   '<button class="ht-calis" onclick="hatirlaAc(true)">' + ikon('oynat') + ' Çalış</button></div></section>';
+        }
+
+        // ---- liste ekrani ----
+        function hatirlaAc(hemen) {
+            hatirlaListeCiz();
+            ['welcome-screen', 'ezber-screen', 'test-result-screen', 'placement-test-screen'].forEach(function (id) {
+                const e = document.getElementById(id);
+                if (e) e.style.display = 'none';
+            });
+            document.getElementById('hatirla-ekran').style.display = 'flex';
+            try { window.scrollTo(0, 0); document.querySelector('.app-container').scrollTop = 0; } catch (e) { }
+            katmanAc('hatirla', hatirlaKatmanKapat);
+            if (hemen === true) hatirlaBasla();
+        }
+        function _htListeGorunur() {
+            const e = document.getElementById('hatirla-ekran');
+            return !!e && getComputedStyle(e).display !== 'none';
+        }
+        // Geri dugmesi / telefonun geri tusu: acik oyun penceresini kapatir; calisma, test ya da
+        // oyundan listeye doner; listedeyse ana sayfaya doner.
+        function hatirlaKatmanKapat() {
+            const ov = document.getElementById('fun-overlay');
+            if (ov && ov.classList.contains('acik')) {
+                funKapat();
+                katmanAc('hatirla', hatirlaKatmanKapat);
+                return;
+            }
+            if (!_htListeGorunur()) {
+                const ws = document.getElementById('welcome-screen');
+                if (ws && getComputedStyle(ws).display !== 'none') { htKaynak = false; return; }   // zaten ana sayfada
+                hatirlaEtkinlikBitir();
+                hatirlaListeGoster();
+                katmanAc('hatirla', hatirlaKatmanKapat);
+                return;
+            }
+            htKaynak = false;
+            document.getElementById('hatirla-ekran').style.display = 'none';
+            document.getElementById('welcome-screen').style.display = 'flex';
+        }
+        function hatirlaListeGoster() {
+            hatirlaListeCiz();
+            ['main-app', 'cw-screen', 'sb-screen'].forEach(function (id) {
+                const e = document.getElementById(id);
+                if (e) e.style.display = 'none';
+            });
+            document.getElementById('hatirla-ekran').style.display = 'flex';
+            try { window.scrollTo(0, 0); document.querySelector('.app-container').scrollTop = 0; } catch (e) { }
+        }
+        function _htAracHtml(onclick, ik, ad, acik) {
+            return '<button type="button" class="ht-arac"' + (acik ? ' onclick="' + onclick + '"' : ' disabled') + '>' +
+                   '<span class="ht-arac-ik">' + ik + '</span><b>' + ad + '</b></button>';
+        }
+        function hatirlaListeCiz() {
+            const g = document.getElementById('ht-govde');
+            if (!g) return;
+            const liste = hatirlaKelimeleri();
+            const isaret = ikon('isaret');
+            let h;
+            if (!liste.length) {
+                h = '<div class="ht-bos"><div class="ht-bos-ik">' + isaret + '</div><b>Listen şimdilik boş</b>' +
+                    '<p>Kelime kartlarında, sözlükte, metinlerde, Kelime Çarkı’nda ve testlerde gördüğün bir kelimeyi ' +
+                    '<span class="ht-ornek">' + isaret + ' Hatırla</span> düğmesiyle buraya ekleyebilirsin.</p>' +
+                    '<p>Burada günlük sınır yok: kartlar listedeki sırayla gelir, istediğin kadar ileri geri gidebilirsin. ' +
+                    'Bu kelimelerle test ve oyunlar da açabilirsin. Öğrendiğin kelimeyi “Öğrendim” deyince listeden çıkar.</p></div>';
+            } else {
+                const yeter = liste.length >= HT_EN_AZ;
+                const oyunVar = yeter || _htOyunVarMi();
+                h = '<div class="ht-ozet"><div class="ht-sayi"><b>' + liste.length + '</b><span>kelime</span></div>' +
+                    '<p>Günlük sınır yok. Kartlar listedeki sırayla gelir, istediğin kadar ileri geri gidebilirsin. ' +
+                    'Öğrendiğin kelimeyi kartta <b>Öğrendim</b> diyerek listeden çıkarırsın.</p></div>' +
+                    '<button class="primary-btn ht-basla" onclick="hatirlaBasla()">' + ikon('oynat') + ' Çalışmaya Başla</button>' +
+                    '<div class="ht-liste-bas">Bu kelimelerle</div><div class="ht-araclar">' +
+                    _htAracHtml('hatirlaAlistirma(&#39;choice&#39;)', '📝', 'Şıklı Test', yeter) +
+                    _htAracHtml('hatirlaAlistirma(&#39;write&#39;)', '✍️', 'Yazma Alıştırması', yeter) +
+                    _htAracHtml('hatirlaEglenceAc()', '🎮', 'Eğlence', oyunVar) + '</div>' +
+                    (yeter ? '' : '<div class="ht-arac-not">Testler ve oyunların çoğu için listende en az ' + HT_EN_AZ + ' kelime olmalı.</div>') +
+                    '<div class="ht-liste-bas">Kelimelerin · eklenme sırasıyla</div><div class="ht-liste">' +
+                    liste.map(hatirlaSatirHtml).join('') + '</div>';
+            }
+            g.innerHTML = h;
+        }
+        function hatirlaSatirHtml(w, i) {
+            const en = _kacis(w.en);
+            return '<div class="ht-satir" data-en="' + en + '">' +
+                   '<div class="ht-ust"><span class="ht-no">' + (i + 1) + '</span>' +
+                   '<div class="ht-k"><b>' + en + '</b>' + (w.rom ? '<small>' + _kacis(w.rom) + '</small>' : '') +
+                   '<span>' + _kacis(String(w.tr || '').replace(/\//g, ', ')) + '</span></div>' +
+                   '<span class="ht-lv">' + _kacis(seviyeEtiketi(w)) + '</span>' +
+                   '<button type="button" class="ht-ses" aria-label="Dinle">' + ikon('ses') + '</button>' +
+                   '<button type="button" class="ht-sil" aria-label="Listeden çıkar">' + ikon('kapat') + '</button></div></div>';
+        }
+        // Satira dokununca ornek cumle ve aciklama acilir
+        function hatirlaDetay(satir) {
+            const acik = satir.querySelector('.ht-detay');
+            if (acik) { acik.remove(); return; }
+            const w = findWordByEn(satir.getAttribute('data-en'));
+            if (!w) return;
+            let h = '<div class="ht-detay">';
+            if (w.ex) {
+                h += '<div class="en">' + _vurgula(w.ex, w.en) + '</div>' +
+                     (w.exRom ? '<div class="rom">' + _kacis(w.exRom) + '</div>' : '') +
+                     (w.exTr ? '<div class="tr">' + _vurgulaTr(w.exTr) + '</div>' : '');
+            }
+            if (w.usage) h += '<div class="not">' + _kacis(w.usage) + '</div>';
+            satir.insertAdjacentHTML('beforeend', h + '</div>');
+        }
+        function hatirlaSatirSil(satir) {
+            const en = satir.getAttribute('data-en');
+            let konum = -1;
+            _htIslem(function (l) { konum = l.indexOf(en); if (konum > -1) l.splice(konum, 1); });
+            satir.setAttribute('data-konum', konum);
+            satir.classList.add('ht-silindi');
+            satir.innerHTML = '<span>“' + _kacis(en) + '” listeden çıkarıldı</span><button type="button" class="ht-geri">Geri al</button>';
+            hatirlaListeOzetiGuncelle();
+        }
+        function hatirlaSatirGeriAl(satir) {
+            const en = satir.getAttribute('data-en');
+            const konum = parseInt(satir.getAttribute('data-konum'), 10);
+            _htIslem(function (l) {
+                if (l.indexOf(en) > -1) return;
+                if (konum > -1 && konum <= l.length) l.splice(konum, 0, en); else l.push(en);
+            });
+            const w = findWordByEn(en);
+            if (w) satir.outerHTML = hatirlaSatirHtml(w, 0);
+            hatirlaListeOzetiGuncelle();
+        }
+        function hatirlaListeOzetiGuncelle() {
+            const n = hatirlaKelimeleri().length;
+            const b = document.querySelector('#ht-govde .ht-sayi b');
+            if (b) b.textContent = n;
+            const bas = document.querySelector('#ht-govde .ht-basla');
+            if (bas) bas.disabled = !n;
+            let i = 0;
+            document.querySelectorAll('#ht-govde .ht-satir:not(.ht-silindi) .ht-no').forEach(function (e) { e.textContent = ++i; });
+            hatirlaMenuSayaci();
+        }
+        document.getElementById('ht-govde').addEventListener('click', function (ev) {
+            const t = ev.target;
+            const satir = t && t.closest ? t.closest('.ht-satir') : null;
+            if (!satir) return;
+            if (t.closest('.ht-ses')) { speakWord(satir.getAttribute('data-en')); return; }
+            if (t.closest('.ht-sil')) { hatirlaSatirSil(satir); return; }
+            if (t.closest('.ht-geri')) { hatirlaSatirGeriAl(satir); return; }
+            if (t.closest('.ht-ust')) hatirlaDetay(satir);
+        });
+
+        // ---- calisma: normal kelime kartlariyla ayni bicim; sirali, ileri-geri serbest ----
+        // Diger kipleri (test, oyun, cember, tekrar) kapatir; ekranlara dokunmaz
+        function hatirlaKipleriSifirla() {
+            htOn = false;
+            quizOn = false; writeRetry = false; gameOn = false; puzzleOn = false;
+            document.body.classList.remove('pz-mod');
+            try { puzzleZamanDurdur(); } catch (e) { }
+            inReview = false; reviewStarted = false; restartPending = false;
+            hideGameArea();
+        }
+        function hatirlaBasla() {
+            const liste = hatirlaKelimeleri();
+            if (!liste.length) { hatirlaListeGoster(); return; }
+            hatirlaKipleriSifirla();
+            htOn = true; htKaynak = false;
+            htTur = liste.slice(); htIndex = 0; htCevaplar = {}; htOgrenilen = [];
+            document.getElementById('hatirla-ekran').style.display = 'none';
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('main-app').style.display = 'flex';
+            updateWarnBanner();
+            hatirlaKartCiz();
+            _htYukari();
+        }
+        // Celdiriciler: once listedeki diger kelimeler (hepsi zorlanilan kelimeler, ayirt etmek ogretici),
+        // sonra sozlukte ayni seviye; ayni sozcuk turu ve es anlamli olmama kurali normal kartlardaki gibi.
+        function hatirlaSecenekler(hedef) {
+            const secenek = [hedef.tr], kullanildi = {};
+            kullanildi[hedef.tr] = true;
+            function ekle(liste, gevsek) {
+                const c = _shuffle(liste.slice());
+                for (let i = 0; i < c.length && secenek.length < OPTION_COUNT; i++) {
+                    const x = c[i];
+                    if (!x || !x.tr || kullanildi[x.tr] || x.en === hedef.en) continue;
+                    if (!gevsek && (!_sameType(x.type, hedef.type) || _areSynonyms(hedef, x))) continue;
+                    secenek.push(x.tr);
+                    kullanildi[x.tr] = true;
+                }
+            }
+            ekle(htTur.filter(function (x) { return x.level === hedef.level; }));
+            if (secenek.length < OPTION_COUNT) ekle(wordDatabase.filter(function (x) { return x.level === hedef.level; }));
+            if (secenek.length < OPTION_COUNT) ekle(htTur);
+            if (secenek.length < OPTION_COUNT) ekle(wordDatabase);
+            if (secenek.length < OPTION_COUNT) ekle(wordDatabase, true);
+            return _shuffle(secenek);
+        }
+        // Daha once cevaplanan karta donulunce: sessiz geri bildirim (ses ve titresim yok)
+        function _htGeriBildirim(dogru, w) {
+            const host = document.getElementById('english-word');
+            const typeHtml = w.type ? '<span class="type-tag">' + w.type + '</span>' : '';
+            host.classList.add('fb');
+            host.innerHTML = (dogru ? '<div class="fb-badge ok">' + MARK_OK + ' Doğru</div>'
+                                    : '<div class="fb-badge no">' + MARK_NO + ' Yanlış</div>') +
+                             '<div class="fb-word">' + w.en + ' ' + typeHtml + '</div>' +
+                             '<div class="fb-meaning' + (dogru ? '' : ' hi') + '">' + w.tr + '</div>';
+        }
+        function _htNavGuncelle() {
+            const nav = document.getElementById('ht-nav');
+            if (!nav) return;
+            const o = document.getElementById('ht-onceki'), s = document.getElementById('ht-sonraki');
+            const son = currentMode === 'hatirla-son';
+            nav.style.display = 'grid';
+            nav.style.gridTemplateColumns = son ? '1fr' : '';
+            o.disabled = son ? !htTur.length : htIndex <= 0;
+            s.style.display = son ? 'none' : '';
+            s.textContent = (htIndex + 1 >= htTur.length) ? 'Bitir ✓' : 'Sonraki ›';
+        }
+        function hatirlaKartCiz() {
+            if (htIndex >= htTur.length) { hatirlaTurSonu(); return; }
+            if (htIndex < 0) htIndex = 0;
+            const w = htTur[htIndex], cevap = htCevaplar[w.en];
+            currentMode = 'hatirla';
+            clearFeedback(); hideEndActions(); hideGameArea();
+            document.getElementById('progress').textContent = '🔖 ' + (htIndex + 1) + ' / ' + htTur.length;
+            setCardSpeak(w.en);
+            ornekleriYaz(w);
+            document.getElementById('usage-note').textContent = w.usage || '';
+            ['example-container', 'synonyms-section', 'synonym-details', 'next-btn', 'check-btn', 'typing-section',
+             'review-restart-btn', 'test-section'].forEach(function (id) { document.getElementById(id).style.display = 'none'; });
+            if (cevap) {
+                // Bu oturumda cevaplanmis kart: cevabi, ornekleri ve es anlamlilari dogrudan goster
+                _htGeriBildirim(cevap.dogru, w);
+                document.getElementById('example-container').style.display = 'block';
+                loadSynonyms(w.synonyms);
+                document.getElementById('ht-ogrendim-btn').style.display = 'block';
+            } else {
+                document.getElementById('english-word').innerHTML = kartBaslikHtml(w);
+                const secenekler = hatirlaSecenekler(w);
+                for (let i = 0; i < OPTION_COUNT; i++) {
+                    const btn = document.getElementById('option-' + (i + 1));
+                    if (!btn) continue;
+                    if (i < secenekler.length) {
+                        btn.textContent = secenekler[i];
+                        btn.className = 'option-btn';
+                        btn.style.display = 'block';
+                        btn.onclick = (function (b) { return function () { hatirlaCevap(b.textContent === w.tr, w, b); }; })(btn);
+                    } else {
+                        btn.style.display = 'none';
+                        btn.onclick = null;
+                    }
+                }
+                // Normal kartlardaki gibi: once kendin hatirlamayi dene, sonra siklar
+                document.getElementById('guess-prompt').style.display = 'block';
+            }
+            _htNavGuncelle();
+        }
+        function hatirlaCevap(dogru, w, btn) {
+            if (htCevaplar[w.en]) return;
+            htCevaplar[w.en] = { dogru: !!dogru };
+            btn.classList.add(dogru ? 'correct' : 'incorrect');
+            document.getElementById('test-section').style.display = 'none';
+            document.getElementById('guess-prompt').style.display = 'none';
+            showFeedback(dogru, w);
+            setCardSpeak(w.en);
+            document.getElementById('example-container').style.display = 'block';
+            loadSynonyms(w.synonyms);
+            document.getElementById('ht-ogrendim-btn').style.display = 'block';
+            _htNavGuncelle();
+        }
+        function _htYukari() { try { window.scrollTo(0, 0); document.querySelector('.app-container').scrollTop = 0; } catch (e) { } }
+        function hatirlaOnceki() {
+            if (!htOn) return;
+            if (currentMode === 'hatirla-son') { if (!htTur.length) return; htIndex = htTur.length - 1; }
+            else if (htIndex > 0) htIndex--;
+            else return;
+            hatirlaKartCiz();
+            _htYukari();
+        }
+        function hatirlaSonraki() {
+            if (!htOn || currentMode === 'hatirla-son') return;
+            htIndex++;
+            hatirlaKartCiz();
+            _htYukari();
+        }
+        // Alttaki yesil dugme yalnizca liste sonunda "Bastan Al" olarak gorunur
+        function hatirlaIleri() {
+            if (currentMode === 'hatirla-son') { hatirlaBasla(); _htYukari(); return; }
+            hatirlaSonraki();
+        }
+        function hatirlaOgrendim() {
+            const w = htTur[htIndex];
+            if (!w) return;
+            hatirlaDegistir(w.en, false, true);
+            if (htOgrenilen.indexOf(w.en) === -1) htOgrenilen.push(w.en);
+            htTur.splice(htIndex, 1);   // ayni sirada bir sonraki kelime gelir
+            kisaBildirim('✓ “' + w.en + '” listeden çıkarıldı');
+            hatirlaKartCiz();
+            _htYukari();
+        }
+        function hatirlaTurSonu() {
+            currentMode = 'hatirla-son';
+            htIndex = htTur.length;
+            clearFeedback(); hideCardSpeak();
+            const kalan = hatirlaKelimeleri().length;
+            const cevaplar = Object.keys(htCevaplar).map(function (k) { return htCevaplar[k]; });
+            const dogru = cevaplar.filter(function (c) { return c.dogru; }).length;
+            const atlanan = htTur.filter(function (w) { return !htCevaplar[w.en]; }).length;
+            document.getElementById('progress').textContent = '🔖 Liste bitti';
+            const host = document.getElementById('english-word');
+            host.classList.add('fb');
+            host.innerHTML = '<div class="fb-badge ok">' + MARK_OK + ' Listenin sonuna geldin</div>' +
+                             (cevaplar.length
+                                 ? '<div class="fb-word">' + dogru + ' / ' + cevaplar.length + '</div><div class="fb-meaning">doğru cevap</div>'
+                                 : '<div class="fb-meaning">Kelimelere göz attın</div>') +
+                             (atlanan ? '<div class="ht-ozet-satir">Cevaplamadan geçtiğin ' + atlanan + ' kelime var.</div>' : '') +
+                             (htOgrenilen.length ? '<div class="ht-ozet-satir">✓ ' + htOgrenilen.length + ' kelimeyi öğrendin ve listeden çıkardın.</div>' : '') +
+                             '<div class="ht-ozet-satir">' + (kalan ? 'Listende ' + kalan + ' kelime var.' : 'Listende kelime kalmadı, harika! 🎉') + '</div>';
+            _animate(host.querySelector('.fb-badge'), 'anim-pop');
+            ['example-container', 'test-section', 'typing-section', 'check-btn', 'review-restart-btn', 'report-link',
+             'admin-duzelt-link'].forEach(function (id) { const e = document.getElementById(id); if (e) e.style.display = 'none'; });
+            const nb = document.getElementById('next-btn');
+            nb.textContent = '🔁 Baştan Al';
+            nb.style.display = kalan ? 'block' : 'none';
+            document.getElementById('ht-liste-btn').style.display = 'block';
+            _htNavGuncelle();
+            if (cevaplar.length && dogru === cevaplar.length && !atlanan) { celebrate(); playFanfare(); }
+        }
+        document.getElementById('ht-onceki').addEventListener('click', hatirlaOnceki);
+        document.getElementById('ht-sonraki').addEventListener('click', hatirlaSonraki);
+        // Bilgisayarda ok tuslariyla ileri geri
+        document.addEventListener('keydown', function (e) {
+            if (!htOn || e.altKey || e.ctrlKey || e.metaKey) return;
+            const t = e.target;
+            if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+            if (e.key === 'ArrowLeft') { e.preventDefault(); hatirlaOnceki(); }
+            else if (e.key === 'ArrowRight') { e.preventDefault(); hatirlaSonraki(); }
+        });
+
+        // ---- testler ve oyunlar: bu listedeki kelimelerle (htKaynak) ----
+        // Havuz fonksiyonlari (quizSeenWords, gameWordPool, puzzleWordPool, cwHavuz, sbCumleHavuzu)
+        // htKaynak acikken bu listeyi kullanir; oyunlarin en az kelime siniri listeye gore gevsetilir.
+        function hatirlaAlistirma(mod) {
+            if (hatirlaKelimeleri().length < HT_EN_AZ) { kisaBildirim('Test için listende en az ' + HT_EN_AZ + ' kelime olmalı'); return; }
+            hatirlaKipleriSifirla();
+            htKaynak = true;
+            startQuiz(mod === 'write' ? 'write' : 'choice');
+            if (!quizOn) { htKaynak = false; return; }
+            _htYukari();
+        }
+        // Her oyun icin: bos ise acilabilir, degilse neden acilamadigi
+        function _htOyunDurumu() {
+            const onceki = htKaynak;
+            htKaynak = true;
+            const d = {};
+            try {
+                const l = hatirlaKelimeleri(), anlam = {};
+                l.forEach(function (w) { if (w.tr) anlam[w.tr.toLowerCase()] = 1; });
+                d['fun-match'] = Object.keys(anlam).length >= HT_EN_AZ ? '' : 'Listende en az ' + HT_EN_AZ + ' kelime olmalı';
+                d['fun-puzzle'] = pzHarfleriKur().length >= HT_EN_AZ ? '' : 'Farklı harfle başlayan en az ' + HT_EN_AZ + ' kelime gerekiyor';
+                d['fun-cw'] = cwHavuz().length >= HT_EN_AZ ? '' : 'Bulmacaya uygun en az ' + HT_EN_AZ + ' kelime gerekiyor';
+                const sb = sbCumleHavuzu().length >= 3 ? '' : 'Listedeki kelimelerin örnek cümlesi yetmiyor';
+                d['fun-sb-ceviri'] = sb;
+                d['fun-sb-dinleme'] = sb;
+            } catch (e) { console.error(e); }
+            htKaynak = onceki;
+            return d;
+        }
+        function _htOyunVarMi() {
+            const d = _htOyunDurumu();
+            return Object.keys(d).some(function (k) { return !d[k]; });
+        }
+        function hatirlaEglenceAc() {
+            const d = _htOyunDurumu();
+            const ov = document.getElementById('fun-overlay');
+            ov.classList.add('ht-mod');
+            const bas = ov.querySelector('.fun-baslik');
+            if (bas) {
+                if (bas.getAttribute('data-orj') === null) bas.setAttribute('data-orj', bas.innerHTML);
+                bas.innerHTML = '🎮 Eğlence<small>Hatırlamak İstediklerim · ' + hatirlaKelimeleri().length + ' kelime</small>';
+            }
+            Object.keys(d).forEach(function (id) {
+                const b = document.getElementById(id);
+                if (!b) return;
+                const alt = b.querySelector('.fs-alt');
+                if (alt && alt.getAttribute('data-orj') === null) alt.setAttribute('data-orj', alt.textContent);
+                b.disabled = !!d[id];
+                b.classList.toggle('ht-kapali', !!d[id]);
+                if (alt) alt.textContent = d[id] || (id === 'fun-cw' ? 'Kutucukları doldur — listendeki kelimelerle' : alt.getAttribute('data-orj'));
+            });
+            htKaynak = true;
+            ov.classList.add('acik');
+        }
+        // Eglence penceresi normal acilinca listeye ozel gorunum geri alinir
+        function _htEglenceNormal() {
+            const ov = document.getElementById('fun-overlay');
+            if (!ov || !ov.classList.contains('ht-mod')) return;
+            ov.classList.remove('ht-mod');
+            const bas = ov.querySelector('.fun-baslik');
+            if (bas && bas.getAttribute('data-orj') !== null) bas.innerHTML = bas.getAttribute('data-orj');
+            ov.querySelectorAll('.fun-sec').forEach(function (b) {
+                b.disabled = false;
+                b.classList.remove('ht-kapali');
+                const alt = b.querySelector('.fs-alt');
+                if (alt && alt.getAttribute('data-orj') !== null) alt.textContent = alt.getAttribute('data-orj');
+            });
+        }
+        // Calisma, test ya da oyundan cikis: her sey kapanir, liste ekranina donulecek
+        function hatirlaEtkinlikBitir() {
+            hatirlaKipleriSifirla();
+            htKaynak = false;
+            try { window.speechSynthesis.cancel(); } catch (e) { }
+            clearFeedback(); hideCardSpeak(); hideEndActions();
+            ['main-app', 'cw-screen', 'sb-screen'].forEach(function (id) {
+                const e = document.getElementById(id);
+                if (e) e.style.display = 'none';
+            });
+            refreshBottomBar();
+        }
+        function hatirlaListeyeDon() {
+            hatirlaEtkinlikBitir();
+            hatirlaListeGoster();
+        }
+        function hatirlaYeniTest() { hatirlaAlistirma(quizMode); }
 
         // --- ekran ------------------------------------------------------
         // Hikaye bandi kumulatif gosterilir: B1 hikayesi A1-B1 araligini kapsar
@@ -13878,6 +14687,8 @@
             if (ma) ma.style.display = 'none';
             if (ws) ws.style.display = 'none';
             if (ps) ps.style.display = 'none';
+            const hl = document.getElementById('hatirla-ekran');
+            if (hl) hl.style.display = 'none';
             const hedef = document.getElementById(id);
             if (hedef) hedef.style.display = 'flex';
             try { window.scrollTo(0, 0); } catch (e) {}
@@ -13886,6 +14697,8 @@
         function altEkranKapat(id) {
             const hedef = document.getElementById(id);
             if (hedef) hedef.style.display = 'none';
+            // Hatirlamak Istediklerim listesinden acilan oyun: listeye donulur
+            if (htKaynak) { hatirlaListeyeDon(); return; }
             if (ekranNereden === 'main') {
                 document.getElementById('main-app').style.display = 'flex';
                 refreshBottomBar();
@@ -14121,7 +14934,7 @@
                 if (w.l) h += '<span class="lv lv-' + w.l + '">' + w.l + '</span>';
                 if (sozluk && sozluk.type) h += turBadge(sozluk.type);
                 h += '<button class="sp-btn" onclick="wsSpeakWord()" title="Seslendir">▶</button>';
-                if (sozluk) h += '<button class="sp-btn" onclick="wsKelimePaylas()" title="Paylaş">📤</button>';
+                if (sozluk) h += '<button class="sp-btn" onclick="wsKelimePaylas()" title="Paylaş">📤</button>' + hatirlaDugme(sozluk.en, 'sp');
                 h += '</div>';
                 if (sozluk) h += '<div class="ws-tr">' + sozluk.tr + '</div>';
                 else h += '<div class="ws-none">Bu kelime sözlükte yok.</div>';
@@ -14697,11 +15510,12 @@
             }
         }
 
-        async function pushStateToCloud() {
-            if (!window.__fb || !window.__fb.auth.currentUser || !appState) return;
+        async function pushStateToCloud(st) {
+            st = st || appState;   // calisma ekrani acik degilken kayitli durum dogrudan gonderilebilir
+            if (!window.__fb || !window.__fb.auth.currentUser || !st) return;
             try {
                 const ref = window.__fb.doc(window.__fb.db, 'progress', window.__fb.auth.currentUser.uid);
-                await window.__fb.setDoc(ref, bulutVerisi(appState), { mergeFields: [BULUT_ALAN, 'updatedAt'] });
+                await window.__fb.setDoc(ref, bulutVerisi(st), { mergeFields: [BULUT_ALAN, 'updatedAt'] });
             } catch (e) { console.error('Bulut kayit hatasi:', e); }
         }
 
@@ -14971,6 +15785,7 @@
                 // 3) Cihazdaki verileri temizle
                 try {
                     localStorage.removeItem(STORAGE_KEY);
+                    localStorage.removeItem(HATIRLA_KEY);
                     localStorage.removeItem(GUEST_KEY);
                     localStorage.removeItem(FORCE_GATE_KEY);
                 } catch (e) {}
@@ -16435,7 +17250,7 @@
             let h = '<div class="k-ust"><span class="rozet">' + kac(seviyeEtiketi(v)) + '</span><span class="tur">' + kac(v.type) + '</span>' +
                     '<button class="yuvarlak" id="kc-kartX" aria-label="Kartı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>' +
                     '<div class="k-kelime"><h2>' + kac(v.en) + '</h2><button class="yuvarlak" id="kc-kartSes" aria-label="Telaffuzu dinle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg></button>' +
-                    '<button class="yuvarlak" id="kc-kartPaylas" aria-label="Paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"></path><path d="M16 6l-4-4-4 4"></path><path d="M12 2v13"></path></svg></button></div>' +
+                    '<button class="yuvarlak" id="kc-kartPaylas" aria-label="Paylaş"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"></path><path d="M16 6l-4-4-4 4"></path><path d="M12 2v13"></path></svg></button>' + hatirlaDugme(v.en, 'yuvarlak') + '</div>' +
                     (v.rom ? '<p class="k-rom">' + kac(v.rom) + '</p>' : '') +
                     '<p class="k-tr">' + kac(v.tr.replace(/\//g, ' / ')) + '</p>';
             if (v.ex) {
@@ -16883,7 +17698,8 @@
             sohbet: '<path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/>',
             resim: '<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>',
             indir: '<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>',
-            kopya: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>'
+            kopya: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+            isaret: '<path d="M6.5 3h11a1 1 0 0 1 1 1v17l-6.5-4.4L5.5 21V4a1 1 0 0 1 1-1z"/>'
         };
         function ikon(ad) {
             return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" ' +
@@ -17106,6 +17922,9 @@
                  '<div class="ap-halka">' + halkaSvg(seriOran, '#8b5cf6', v.seri, 'gün') + '<b>Seri</b><span>' + (v.seri ? '🔥 ' + v.seri + ' gün üst üste' : 'Bugün başlat') + '</span></div>' +
                  '</div></section>';
 
+            // 1b) hatirlamak istediklerim (listede kelime varsa)
+            h += hatirlaPanoHtml();
+
             // 2) istatistik detaylari
             h += '<section class="ap-kart" aria-label="İstatistik detayları"><div class="ap-baslik">İstatistik Detayları</div>';
             if (v.var) {
@@ -17140,7 +17959,7 @@
                     : '<button class="gk-ogren" disabled>' + ikon('tik') + (durum === 'done' ? ' Öğrendin' : (durum === 'study' ? ' Çalışıyorsun' : ' Listende')) + '</button>';
                 h += '<section class="ap-kart gk" aria-label="Günün kelimesi">' +
                      '<div class="gk-ust"><b>Günün Kelimesi</b><span class="gk-tarih">' + d.getDate() + ' ' + TR_AYLAR[d.getMonth()] + '</span></div>' +
-                     '<div class="gk-kelime"><h3>' + _kacis(w.en) + (w.rom ? '<small class="rom-satir">' + _kacis(w.rom) + '</small>' : '') + '</h3><button class="gk-ses" onclick="speakWord(_gk.en)" aria-label="Telaffuzu dinle">' + ikon('ses') + '</button></div>' +
+                     '<div class="gk-kelime"><h3>' + _kacis(w.en) + (w.rom ? '<small class="rom-satir">' + _kacis(w.rom) + '</small>' : '') + '</h3><button class="gk-ses" onclick="speakWord(_gk.en)" aria-label="Telaffuzu dinle">' + ikon('ses') + '</button>' + hatirlaDugme(w.en, 'gk') + '</div>' +
                      '<div class="gk-etiket"><span class="lv">' + _kacis(seviyeEtiketi(w)) + '</span>' + (w.type ? '<span>' + _kacis(turAdi(String(w.type).split(',')[0])) + '</span>' : '') + '</div>' +
                      '<div class="gk-tr">' + _kacis(String(w.tr).replace(/\//g, ', ')) + '</div>' +
                      (w.ex ? '<div class="gk-ornek"><p class="en">' + (window.DIL === 'en' ? _vurguluCumle(w.ex, w.en) : _vurgula(_kacis(w.ex), w.en)) + (w.exRom ? '<span class="ex-rom">' + _kacis(w.exRom) + '</span>' : '') + '</p>' + (w.exTr ? '<p class="tr">' + _susluTr(w.exTr) + '</p>' : '') + '</div>' : '') +
@@ -17750,8 +18569,9 @@
         function _ssKartDurum(k) {
             if (!k || !findWordByEn(k)) return '';
             var d = wordStatus(k);
-            if (d === 'new') return '<button class="ss-ekle" data-k="' + _kacis(k) + '" onclick="ssEkle(this)">＋ Listeme ekle</button>';
-            return '<span class="ss-ekli">' + (d === 'done' ? '✓ Öğrendin' : (d === 'study' ? '📘 Çalışıyorsun' : '★ Listende')) + '</span>';
+            const ht = hatirlaDugme(k, 'mini');
+            if (d === 'new') return '<button class="ss-ekle" data-k="' + _kacis(k) + '" onclick="ssEkle(this)">＋ Listeme ekle</button>' + ht;
+            return '<span class="ss-ekli">' + (d === 'done' ? '✓ Öğrendin' : (d === 'study' ? '📘 Çalışıyorsun' : '★ Listende')) + '</span>' + ht;
         }
         function ssEkle(b) {
             var k = b.getAttribute('data-k'); if (!k) return;
@@ -18230,7 +19050,7 @@
                     var w = findWordByEn(k), d = wordStatus(k), yeni = d === 'new';
                     return '<label class="ss-bk' + (yeni ? '' : ' ekli') + '"><input type="checkbox" data-k="' + _kacis(k) + '"' + (yeni ? ' checked' : ' disabled') + '>' +
                            '<span><b>' + _kacis(k) + '</b><small>' + _kacis(String(w.tr || '').replace(/\//g, ', ')) + '</small></span>' +
-                           (yeni ? '' : '<em>' + (d === 'done' ? '✓ Öğrendin' : (d === 'study' ? 'Çalışıyorsun' : '★ Listende')) + '</em>') + '</label>';
+                           (yeni ? '' : '<em>' + (d === 'done' ? '✓ Öğrendin' : (d === 'study' ? 'Çalışıyorsun' : '★ Listende')) + '</em>') + hatirlaDugme(k, 'mini') + '</label>';
                 }).join('') + (liste.some(function (k) { return wordStatus(k) === 'new'; }) ? '<button class="gr-ikincil" onclick="ssListeyeEkle()">＋ Seçilenleri listeme ekle</button>' : '') + '</section>';
             }
             var oz2 = gramerOzet(), sonraki = oz2 && oz2.sonraki;
@@ -18320,6 +19140,7 @@
         // ---- sol menu ----
         function cekmeceAc() {
             hesapGorunumu();
+            hatirlaMenuSayaci();
             const d = document.getElementById('ck-degerlendir');
             if (d) d.hidden = !window.__wmUygulama;
             const y = document.getElementById('ck-yukle'), ib = document.getElementById('install-btn');
@@ -18340,6 +19161,7 @@
         function cekmeceGit(hedef) {
             const isler = {
                 ezber: function () { ezberAc(); },
+                hatirla: function () { hatirlaAc(); },
                 cark: function () { document.getElementById('home-cark-btn').click(); },
                 sozluk: function () { aramaAc(); },
                 test: function () { startPlacementTest(); },
@@ -19470,7 +20292,7 @@
             akis.scrollTop = akis.scrollHeight;
             var satir = d.kel.map(function (k) {
                 var w = (typeof findWordByEn === 'function') ? findWordByEn(k[0]) : null;
-                var btn = w ? '<button class="dy-ekle" data-en="' + dyEsc(k[0]) + '">+ Kartlarıma</button>' : '';
+                var btn = w ? '<button class="dy-ekle" data-en="' + dyEsc(k[0]) + '">+ Kartlarıma</button>' + hatirlaDugme(k[0], 'mini') : '';
                 var rom = (w && w.rom) ? '<small class="dy-kel-rom">' + dyEsc(w.rom) + '</small>' : '';
                 return '<tr><td><b>' + dyEsc(k[0]) + '</b>' + rom + '</td><td>' + dyEsc(k[1]) + '</td><td>' + btn + '</td></tr>';
             }).join('');
