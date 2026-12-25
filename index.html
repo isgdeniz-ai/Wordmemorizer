@@ -23,7 +23,7 @@
             ko: { ad: 'Korece', bayrak: '🇰🇷', tts: 'ko-KR', rx: /^ko/i, alt: 'TOPIK 1–6 · okunuşlu' }
         };
         window.DIL_PAKET_SURUM = '111';
-        window.DY_SURUM = '2';   // diyalog-<dil>.js (Ispanyolca/Korece diyaloglar) degisince artir
+        window.DY_SURUM = '3';   // diyalog-<dil>.js (Ispanyolca/Korece diyaloglar) degisince artir
         window.GRAMER_SURUM = '36';
         (function () {
             var d = 'en', test = false;
@@ -1506,6 +1506,9 @@
         #vd-balon-b .vd-kim { color: #b06a00; }
         .vd-rom { display: block; font-size: 12px; font-weight: 600; font-style: italic; color: #6b5a4e; }
         .vd-rom[hidden] { display: none; }
+        html.dil-ko .vd-balon, html.dil-ko .vd-sec { word-break: keep-all; overflow-wrap: anywhere; }
+        .vd-balon.uzun { max-width: 90%; font-size: 13.5px; line-height: 1.3; padding: 6px 11px; }
+        .vd-balon.uzun .vd-rom { font-size: 10.5px; line-height: 1.25; }
         .vd-balon.yanlis { background: #fff0ef; box-shadow: 0 0 0 2.5px var(--vd-yanlis), 0 8px 22px rgba(59,36,24,.22); }
         .vd-balon.yanlis .vd-en { text-decoration: underline wavy var(--vd-yanlis); text-underline-offset: 4px; }
         .vd-altyazi { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); width: max-content; max-width: 92%; padding: 5px 11px; border-radius: 10px; background: rgba(24,14,9,.82); color: #fff; font-size: 14px; line-height: 1.35; font-weight: 700; text-align: center; opacity: 0; transition: opacity .25s; pointer-events: none; }
@@ -9453,7 +9456,7 @@
                 { s: ck('test'), b: 'Seviye Testi', m: 'Seviyeni istediğin zaman yeniden ölçebilirsin.' },
                 { s: ck('metin'), b: 'Metinler', m: 'Seviyene göre sesli hikâyeler ve podcastler; bilmediğin kelimeye dokun, anlamını gör.' },
                 { s: ck('ifade'), b: 'Deyimler', m: 'Deyimler ve günlük konuşmadaki sokak ağzı ifadeleri.' },
-                { s: ck('diyalog'), b: yeni ? 'Diyaloglar' : 'Görsel Diyaloglar', m: yeni ? 'Mesajlaşır gibi gerçek bir konuşmaya katıl; yanlış seçimde neden yanlış olduğunu gör.' : 'Çizgi film gibi canlanan konuşmaları izle, sonra kendin konuş; yanlış seçimde neden yanlış olduğunu gör.' },
+                { s: ck('diyalog'), b: 'Görsel Diyaloglar', m: 'Çizgi film gibi canlanan konuşmaları izle, sonra kendin konuş; yanlış seçimde neden yanlış olduğunu gör.' },
                 { s: ck('oyun'), b: 'Kelime Oyunları', m: 'Eşleştirme, bulmaca ve cümle kurma oyunlarıyla tekrar et.' },
                 { s: ck('ayar'), b: 'Ayarlar', m: 'Hatırlatma saati, karanlık mod, ses' + (dilSecimiVar() ? ', öğrendiğin dil' : '') + ' ve <b>Başlangıç turu</b> burada.' },
                 { s: ck('nasil'), b: 'Takıldığında', m: 'Uygulamanın nasıl çalıştığını buradan okuyabilirsin. Bu gezintiyi Ayarlar\'dan yeniden açabilirsin. İyi çalışmalar! 🎉', son: true }
@@ -11281,7 +11284,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-25 · gorsel-diyaloglar · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
+        const YAPIM = '2026-12-25 · gorsel-diyaloglar-es-ko · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -20540,7 +20543,7 @@
         // rastgele secilir, boylece dallar korunur. Kipler: izle (cizgi film gibi) ve oyna (kendin
         // konus). Oyna bitince ilerleme dyKaydet ile yazilir (listede tamamlandi isareti).
         // ==========================================
-        var SAHNE_SURUM = '1';
+        var SAHNE_SURUM = '2';
         var vd = { d: null, sh: null, api: null, mod: 'giris', tok: 0, durdu: false, devam: null, duraklatma: 0,
                    yol: [], hata: 0, secim: {}, dugum: '1', yanlisZaman: 0, oyna: false, adim: { der: {}, toplam: 1 } };
         var vdTr = false, vdYavas = false, vdSes = null;
@@ -20614,6 +20617,26 @@
             dyListeCiz();
             document.getElementById('dy-liste').hidden = false;
         }
+        // Cizimler ortak, icindeki yazilar Ingilizce: paketteki karsiliklari konur (DY_PAKET.YAZI / OZET).
+        // Uzun gelen yazi, yerine sigsin diye kuculur.
+        function vdPaket(ad) { var P = window.DY_PAKET; return (P && P.dil === window.DIL && P[ad] && vd.d && P[ad][vd.d.sahne]) || null; }
+        function vdYaziCevir(kok) {
+            var Y = vdPaket('YAZI'), tekBosluk = function (t) { return t.replace(/\s+/g, ' '); }, D = {}; if (!Y) return;
+            Object.keys(Y).forEach(function (k) { D[tekBosluk(k)] = Y[k]; });
+            Array.prototype.forEach.call(kok.querySelectorAll('text'), function (e) {
+                var esk = tekBosluk(e.textContent), y = Object.prototype.hasOwnProperty.call(D, esk) ? D[esk] : null; if (!y) return;
+                var yer = typeof y === 'string' ? 1.2 : y[1]; if (typeof y !== 'string') y = y[0];
+                var olc = function () { try { return e.getComputedTextLength(); } catch (h) { return 0; } };
+                var w0 = olc(); e.textContent = y; var w1 = olc();
+                var oran = w0 > 0 && w1 > 0 ? w1 / w0 : y.length / esk.length, f = parseFloat(e.getAttribute('font-size'));
+                if (oran > yer && f) e.setAttribute('font-size', (f * yer / oran).toFixed(2));
+            });
+        }
+        function vdOzet() {
+            var t = vd.api && vd.api.ozet ? vd.api.ozet() : '';
+            (vdPaket('OZET') || []).forEach(function (c) { t = t.split(c[0]).join(c[1]); });
+            return t;
+        }
         function vdSahneKur(sh) {
             vd.sh = sh; vdSes = null;
             document.querySelector('#dy-video .vd-bant').hidden = false;
@@ -20626,6 +20649,7 @@
             vs.style.setProperty('--vd-odak-a', (sh.odak && sh.odak.a) || '150px 165px');
             vs.style.setProperty('--vd-odak-b', (sh.odak && sh.odak.b) || '320px 200px');
             document.getElementById('vd-cizim').innerHTML = sh.svg;
+            vdYaziCevir(document.getElementById('vd-cizim'));
             vd.api = sh.kur(document.getElementById('vd-sahne'), vdEfekt);
             vd.adim = vdAdimHesapla(vd.d);
             var a = ''; for (var i = 0; i < vd.adim.toplam; i++) a += '<i></i>';
@@ -20770,6 +20794,7 @@
             b.querySelector('.vd-en').textContent = t;
             var ro = b.querySelector('.vd-rom'); ro.textContent = r || ''; ro.hidden = !r;
             b.classList.toggle('yanlis', !!yanlis);
+            b.classList.toggle('uzun', !!r && (t.length + r.length) > 85);   // Korece uzun satir: genis ve alcak balon, yuz kapanmasin
             b.classList.remove('acik'); void b.offsetWidth; b.classList.add('acik');
             var al = document.getElementById('vd-altyazi');
             al.textContent = tr || ''; al.classList.toggle('acik', !!tr);
@@ -20949,7 +20974,7 @@
             vdKisi('a').classList.add('salla');
             if (vd.api && vd.api.son) vd.api.son();
             if (vd.oyna) dyKaydet(d.id, vd.hata);
-            var ozet = vd.api && vd.api.ozet ? vd.api.ozet() : '';
+            var ozet = vdOzet();
             var satir = (d.kel || []).map(function (k) {
                 var w = (typeof findWordByEn === 'function') ? findWordByEn(k[0]) : null;
                 var btn = w ? '<button class="dy-ekle" data-en="' + dyEsc(k[0]) + '">+ Kartlarıma</button>' + hatirlaDugme(k[0], 'mini') : '';
@@ -21001,8 +21026,7 @@
         document.getElementById('vd-yavas').addEventListener('click', function () {
             vdYavas = !vdYavas; try { localStorage.setItem('wm_vd_yavas', vdYavas ? '1' : '0'); } catch (e) {} vdAraclar();
         });
-        // Cizimler simdilik yalniz Ingilizcede: diger dillerde bolumun adi "Diyaloglar"
-        if (window.DIL && window.DIL !== 'en') Array.prototype.forEach.call(document.querySelectorAll('.dy-bolum-ad'), function (e) { e.textContent = 'Diyaloglar'; });
+        // Gorselleri henuz baglanmayan dilde bolumun adi "Diyaloglar"
     </script>
 </body>
 </html>
