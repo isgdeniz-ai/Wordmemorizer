@@ -480,6 +480,9 @@
         .gcard .g-rom, .fb-word .g-rom { display: block; font-size: 11.5px; font-weight: 600; color: #8a8f98; margin-top: 2px; font-style: italic; }
         .fb-word .g-rom { font-size: 14px; }
         .sb-rom { color: #6b7385; }
+        .ko-klavye { display: none; }
+        html.dil-ko .ko-klavye { display: block; margin: 8px 4px 0; font-size: 13px; line-height: 1.4; color: #5c6670; text-align: center; }
+        html.dil-ko.karanlik .ko-klavye { color: #ffd166; }
         html.dil-ko .pz-slot { width: 30px; font-size: 16px; }
         .gcard.sel { background: #e8f4fd; border-color: #1877f2; }
         .gcard.done { background: #eafbe7; border-color: #31a24c; color: #1e5a2c; cursor: default; opacity: .55; }
@@ -3223,6 +3226,7 @@
 
                 <div id="typing-section">
                     <input type="text" id="turkish-input" placeholder="Türkçe anlamı..." autocomplete="off">
+                    <p class="ko-klavye">Korece klavye gerekmez. Okunuşunu Latin harfle yazabilirsin (<b>학교</b> için <b>hakgyo</b>).</p>
                 </div>
 
                 <div id="report-link">⚑ Bu kelimede hata bildir</div>
@@ -9010,7 +9014,7 @@
                 var yalin = p.replace(/^(el|la|los|las|un|una)\s+/i, '');
                 if (yalin !== p) out.push(yalin);
             });
-            if (w.rom) out.push(w.rom);
+            if (w.rom) String(w.rom).split(/\s*\/\s*/).forEach(function (r) { if (r) out.push(r); });
             return out;
         }
 
@@ -10794,6 +10798,11 @@
         }
 
         // Cevap ekranini kurar: ustte durum rozeti, altinda Ingilizce kelime, altinda anlam
+        // Geri bildirimde Korece kelimenin yazilisi / okunusu birlikte gorunsun
+        function koOkunus(w, gorunen) {
+            if (window.DIL !== 'ko' || !w || !w.rom) return '';
+            return '<div class="quiz-hint">' + (gorunen === w.en ? w.rom : w.en + ' · ' + w.rom) + '</div>';
+        }
         function showFeedback(isCorrect, wordObj, yakin) {
             const host = document.getElementById('english-word');
             const typeHtml = wordObj.type ? '<span class="type-tag">' + wordObj.type + '</span>' : '';
@@ -10804,7 +10813,7 @@
             const anlam = '<div class="fb-meaning' + (isCorrect ? '' : ' hi') + '">' + wordObj.tr + '</div>';
             const kelime = (isCorrect && yakin) ? yakin.html : wordObj.en;
             host.classList.add('fb');
-            host.innerHTML = rozet + '<div class="fb-word">' + kelime + ' ' + typeHtml + '</div>' + anlam;
+            host.innerHTML = rozet + '<div class="fb-word">' + kelime + ' ' + typeHtml + '</div>' + koOkunus(wordObj, kelime) + anlam;
             const badge = host.querySelector('.fb-badge');
             const word  = host.querySelector('.fb-word');
             if (isCorrect) { _animate(badge, 'anim-pop'); _animate(word, 'anim-rise'); playCorrect(); }
@@ -11284,7 +11293,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-25 · gorsel-diyaloglar-es-ko · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
+        const YAPIM = '2026-12-26 · ko-klavye · gorsel-diyaloglar-es-ko · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -11323,7 +11332,7 @@
         // kelimeyse (form / from gibi) yanlis sayilir.
         let _sozlukSeti = null;
         function _sozlukteVar(n) {
-            if (!_sozlukSeti) _sozlukSeti = new Set(wordDatabase.map(function (w) { return normalizeAnswer(w.en); }));
+            if (!_sozlukSeti) { _sozlukSeti = new Set(wordDatabase.map(function (w) { return normalizeAnswer(w.en); })); if (window.DIL === 'ko') wordDatabase.forEach(function (w) { if (w.rom) _sozlukSeti.add(normalizeAnswer(w.rom)); }); }
             return _sozlukSeti.has(n);
         }
         // normalizeAnswer ile ayni donusum; ayrica her harfin asil metindeki yerini tutar
@@ -11939,7 +11948,7 @@
                 document.getElementById('check-btn').style.display = "block";
                 
                 let input = document.getElementById('turkish-input');
-                input.placeholder = "İngilizce kelimeyi yaz...";
+                input.placeholder = window.DIL === 'ko' ? 'Hangıl ya da okunuş' : window.DILLER[window.DIL || 'en'].ad + ' kelimeyi yaz...';
                 input.value = "";
                 input.className = "";
                 input.focus();
@@ -11956,7 +11965,8 @@
             // Tek harflik yazim hatasi dogru sayilir, ama hatali harf gosterilir.
             const hedef = dailyPool[currentIndex];
             const tam = yazimKabul(hedef).some(function (x) { return normalizeAnswer(raw) === normalizeAnswer(x); });
-            const yakin = tam ? null : yazimYakin(raw, hedef.en);
+            let yakin = null;
+            if (!tam) (window.DIL === 'ko' ? yazimKabul(hedef) : [hedef.en]).some(function (x) { return (yakin = yazimYakin(raw, x)); });
             handleAnswer(tam || !!yakin, hedef, document.getElementById('turkish-input'), yakin);
         };
 
@@ -12287,7 +12297,7 @@
                 const inp = document.getElementById('turkish-input');
                 inp.value = '';
                 inp.className = '';
-                inp.placeholder = '\u0130ngilizce kelimeyi yaz...';
+                inp.placeholder = window.DIL === 'ko' ? 'Hangıl ya da okunuş' : window.DILLER[window.DIL || 'en'].ad + ' kelimeyi yaz...';
                 inp.focus();
                 return;
             }
@@ -12366,7 +12376,7 @@
                 quizScore++;
                 inp.className = 'correct';
                 host.innerHTML = (yakin ? yazimRozeti(yakin) : '<div class="fb-badge ok">' + MARK_OK + ' Do\u011fru</div>') +
-                                 '<div class="fb-word">' + (yakin ? yakin.html : q.word.en) + '</div>' +
+                                 '<div class="fb-word">' + (yakin ? yakin.html : q.word.en) + '</div>' + koOkunus(q.word, yakin ? yakin.html : q.word.en) +
                                  '<div class="fb-meaning">' + q.word.tr + '</div>';
                 _animate(host.querySelector('.fb-badge'), 'anim-pop');
                 playCorrect();
@@ -12382,7 +12392,7 @@
                 quizWrong.push(q);
                 inp.className = 'incorrect';
                 host.innerHTML = '<div class="fb-badge no">' + MARK_NO + ' Yanl\u0131\u015f</div>' +
-                                 '<div class="fb-word">' + q.shown + '</div>' +
+                                 '<div class="fb-word">' + q.shown + '</div>' + koOkunus(q.word, q.shown) +
                                  '<div class="fb-meaning hi">' + q.word.tr + '</div>' +
                                  '<div class="quiz-hint">Do\u011fru yaz\u0131m\u0131 bir kez de sen yaz</div>';
                 _animate(host.querySelector('.fb-badge'), 'anim-pop');
@@ -12396,7 +12406,7 @@
                 writeRetry = true;
                 inp.value = '';
                 inp.className = '';
-                inp.placeholder = q.shown + ' yaz...';
+                inp.placeholder = (window.DIL === 'ko' && q.word.rom ? q.word.rom : q.shown) + ' yaz...';
                 inp.focus();
                 document.getElementById('check-btn').textContent = 'Onayla';
                 document.getElementById('next-btn').style.display = 'none';
