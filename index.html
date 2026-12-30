@@ -674,19 +674,38 @@
         .bk-kod { display:block; margin:6px auto 0; background:none; border:none;
                   color:#9aa3ab; font-size:11.5px; text-decoration:underline;
                   font-family:inherit; cursor:pointer; }
-        #fun-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 900;
-                       display: none; align-items: center; justify-content: center; padding: 22px; }
+        #fun-overlay { position: fixed; inset: 0; background: #f4f6fa; z-index: 900; display: none; justify-content: center; }
         #fun-overlay.acik { display: flex; }
-        .fun-kutu { background: #fff; border-radius: 16px; padding: 18px; width: 100%; max-width: 380px; }
-        .fun-baslik { font-size: 17px; font-weight: 800; color: #1c1e21; text-align: center; margin-bottom: 14px; }
+        .fun-kutu { width: 100%; max-width: 560px; overflow-y: auto; padding: 0 14px calc(20px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; }
+        .fun-kutu .og-bas { margin: 0 -14px 14px; }
+        .og-bas { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 8px; padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px; background: #6b3fd4; color: #fff; }
+        .og-bas .ab-ikon { color: #fff; background: none; border: 0; width: 40px; height: 40px; display: grid; place-items: center; cursor: pointer; border-radius: 50%; font-size: 22px; }
+        .fun-baslik { font-size: 18px; font-weight: 800; color: #fff; }
+        #og-ekran { position: fixed; inset: 0; z-index: 985; background: #f4f6fa; display: flex; justify-content: center; }
+        #og-ekran[hidden] { display: none !important; }
+        .og-kap { width: 100%; max-width: 560px; height: 100%; display: flex; flex-direction: column; }
+        .og-ic { flex: 1; overflow-y: auto; padding: 18px 16px; }
+        .og-tanit { display: flex; gap: 14px; align-items: center; background: #fff; border: 1px solid #e2e6ee; border-radius: 16px; padding: 16px; }
+        .og-tanit p { margin: 0; font-size: 14.5px; line-height: 1.5; color: #3c4658; }
+        .og-ik { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; flex: 0 0 auto; }
+        .og-ik svg { width: 28px; height: 28px; }
+        .og-soru { margin: 24px 2px 12px; font-size: 15px; font-weight: 700; color: #1c2438; }
+        .og-sevler { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .og-sev { min-height: 52px; padding: 8px 6px; border: 2px solid #d9dfea; border-radius: 14px; background: #fff; font: inherit; font-size: 16px; font-weight: 800; color: #3c4658; cursor: pointer; }
+        .og-sev.genis { grid-column: 1 / -1; font-size: 15px; }
+        .og-sev[aria-pressed="true"] { border-color: #6b3fd4; background: #f0eaff; color: #5a2fc4; }
+        .og-not { margin: 14px 2px 0; font-size: 13.5px; line-height: 1.45; color: #5d6b88; }
+        .og-not.uyari { color: #a04a00; font-weight: 700; }
+        .og-alt { padding: 10px 16px calc(16px + env(safe-area-inset-bottom, 0px)); }
+        .og-alt .primary-btn { margin: 0; background-color: #6b3fd4; }
+        .og-alt .primary-btn:disabled { opacity: .45; cursor: default; }
         .fun-sec { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
                    border: 1px solid #e2e6ee; border-radius: 13px; padding: 13px 14px; margin-bottom: 10px;
                    background: #fff; cursor: pointer; font-family: inherit; }
         .fun-sec .fs-ikon { font-size: 25px; flex: 0 0 auto; }
+        .fun-sec .fs-ad, .fun-sec .fs-alt { display: block; }
         .fun-sec .fs-ad { font-size: 15px; font-weight: 800; color: #1c1e21; }
         .fun-sec .fs-alt { font-size: 12px; color: #8a8f98; font-weight: 600; margin-top: 2px; }
-        .fun-kapat { width: 100%; padding: 11px; border: none; border-radius: 11px; background: #f0f2f5;
-                     font-size: 14px; font-weight: 700; color: #3c4658; cursor: pointer; font-family: inherit; }
         .quiz-sentence { font-size: 19px; font-weight: 700; color: #1c1e21; line-height: 1.45; padding: 4px 2px; }
         .quiz-target { font-size: 30px; font-weight: 800; color: #1c1e21; line-height: 1.2; }
         .quiz-hint { font-size: 13px; font-weight: 600; color: #8a8d91; margin-top: 2px; }
@@ -1937,13 +1956,21 @@
         html.karanlik .bk-kart.acik .bk-metin span { color:#a6c6ae }
         html.karanlik .bk-hata { background:#2e1a10; border:1px solid #55322e; color:#ff9f43}
         html.karanlik .bk-kod { color:#9aa3ab }
-        html.karanlik #fun-overlay { background:rgba(0,0,0,.45) }
-        html.karanlik .fun-kutu { background:#101217 }
-        html.karanlik .fun-baslik { color:#dadcdf }
+        html.karanlik #fun-overlay, html.karanlik #og-ekran { background:#0b0d11 }
+        html.karanlik .og-bas { background:#101217; border-bottom:1px solid #4a3d22 }
+        html.karanlik .og-bas .ab-ikon { color:#ffd166 }
+        html.karanlik .og-tanit { background:#101217; border-color:#323741 }
+        html.karanlik .og-tanit p { color:#dadcdf }
+        html.karanlik .og-soru { color:#fff }
+        html.karanlik .og-sev { background:#101217; border-color:#323741; color:#dadcdf }
+        html.karanlik .og-sev[aria-pressed="true"] { background:#28231a; border-color:#f5a623; color:#ffd166 }
+        html.karanlik .og-not { color:#a7b2c8 }
+        html.karanlik .og-not.uyari { color:#ffd166 }
+        html.karanlik .og-alt .primary-btn { background-color:#f5a623; color:#1b1300 }
+        html.karanlik .fun-baslik { color:#fff }
         html.karanlik .fun-sec { border:1px solid #323741; background:#101217 }
         html.karanlik .fun-sec .fs-ad { color:#dadcdf }
         html.karanlik .fun-sec .fs-alt { color:#969ca5 }
-        html.karanlik .fun-kapat { background:#1a1d21; color:#b9c1d0 }
         html.karanlik .quiz-sentence { color:#dadcdf }
         html.karanlik .quiz-target { color:#dadcdf }
         html.karanlik .quiz-hint { color:#989ea7 }
@@ -2930,7 +2957,7 @@
         #ht-nav button:not(:disabled):active { transform: scale(.98); }
         #ht-yeni-btn { display: none; width: 100%; margin-top: 10px; padding: 15px; font: inherit; font-size: 16px; font-weight: 800;
                        color: #fff; background: #1877f2; border: 0; border-radius: 12px; cursor: pointer; }
-        #fun-overlay .fun-baslik small { display: block; font-size: 12.5px; font-weight: 700; color: #9a5800; margin-top: 3px; }
+        #fun-overlay .fun-baslik small { display: block; font-size: 12.5px; font-weight: 600; color: #fff; opacity: .9; margin-top: 2px; }
         .fun-sec.ht-kapali { opacity: .5; cursor: default; }
         html.karanlik .ht-arac { background: #101217; border-color: #262b33; }
         html.karanlik .ht-arac b { color: #e8ecf3; }
@@ -3044,7 +3071,7 @@
                 <button id="home-story-btn" class="primary-btn" style="background-color: #e08a1e; margin-top: 12px;">📖 Metinler</button>
             <button id="home-ifade-btn" class="primary-btn" style="background-color: #6b3fd4; margin-top: 12px;">🗂️ Deyimler Listesi</button>
             <button id="home-cark-btn" class="primary-btn" style="background-color: #0f8b8d; margin-top: 12px;">🎡 Kelime Çarkı</button>
-            <button id="home-fun-btn" class="primary-btn" style="background-color: #7c4dff; margin-top: 12px;">🎮 Eğlence</button>
+            <button id="home-fun-btn" class="primary-btn" style="background-color: #7c4dff; margin-top: 12px;">🎮 Kelime Oyunları</button>
             <button class="primary-btn" style="background-color: #31a24c; margin-top: 12px;" onclick="startPlacementTest()">Seviyemi Belirle (Test)</button>
             <div class="pr-satir">
                 <button class="pr-btn" id="paylas-btn" onclick="uygulamayiPaylas()">📤 Uygulamayı paylaş</button>
@@ -3148,8 +3175,8 @@
                 <h2 id="cw-title">Kare Bulmaca</h2>
             </div>
             <div class="cw-durum">
-                <span class="cw-rozet vurgu" id="cw-seviye">Seviye 1</span>
-                <span class="cw-rozet" id="cw-bolum">Bulmaca 1 / 5</span>
+                <span class="cw-rozet vurgu" id="cw-seviye">A1</span>
+                <span class="cw-rozet" id="cw-bolum">Bulmaca 1</span>
                 <span class="cw-rozet" id="cw-kalan">0 / 10 kelime</span>
             </div>
             <div id="cw-govde"></div>
@@ -3258,7 +3285,7 @@
                     </div>
                 </div>
                 <button id="game-again-btn" class="primary-btn" style="display:none; background-color:#7c4dff;">🔁 Yeni Seri</button>
-                <button id="puzzle-again-btn" class="primary-btn" style="display:none; background-color:#e0335c;">🔁 Yeni Çember</button>
+                <button id="puzzle-again-btn" class="primary-btn" style="display:none; background-color:#e0335c;">🔁 Yeni Tur</button>
                 <div id="quiz-result-list"></div>
             </main>
             <div id="bottom-bar">
@@ -3268,7 +3295,7 @@
                 <div id="practice-menu">
                     <button id="quiz-btn" class="menu-item">📝 Şıklı Test</button>
                     <button id="quiz-write-btn" class="menu-item">✍️ Yazma Alıştırması</button>
-                    <button id="fun-btn" class="menu-item">🎮 Eğlence</button>
+                    <button id="fun-btn" class="menu-item">🎮 Kelime Oyunları</button>
                     <button id="ht-alistirma-btn" class="menu-item" type="button" onclick="kapatAlistirmaMenusu(); goHome(); hatirlaAc(true);">🔖 Hatırlamak İstediklerim</button>
                 </div>
                 <button id="practice-fab" class="bar-btn practice">🎯 Alıştırma <span id="fab-arrow">▴</span></button>
@@ -3277,7 +3304,7 @@
 
         <div id="fun-overlay">
             <div class="fun-kutu">
-                <div class="fun-baslik">🎮 Eğlence</div>
+                <div class="og-bas"><button class="ab-ikon" id="fun-close" aria-label="Geri">←</button><div class="fun-baslik">Kelime Oyunları</div></div>
                 <button class="fun-sec" id="fun-match">
                     <span class="fs-ikon">🧩</span>
                     <span><span class="fs-ad">Eşleştirme Oyunu</span>
@@ -3285,13 +3312,13 @@
                 </button>
                 <button class="fun-sec" id="fun-puzzle">
                     <span class="fs-ikon">🔤</span>
-                    <span><span class="fs-ad">Harf Çemberi</span>
+                    <span><span class="fs-ad">Passaparola</span>
                     <span class="fs-alt">A'dan Z'ye çemberde süreye karşı yarış</span></span>
                 </button>
                 <button class="fun-sec" id="fun-cw">
                     <span class="fs-ikon">⬛</span>
                     <span><span class="fs-ad">Kare Bulmaca</span>
-                    <span class="fs-alt">Kutucukları doldur — seviyeli, 10 kelimelik bulmacalar</span></span>
+                    <span class="fs-alt">Kutucukları kelimelerle doldur</span></span>
                 </button>
                 <button class="fun-sec" id="fun-sb-ceviri">
                     <span class="fs-ikon">🧱</span>
@@ -3303,7 +3330,20 @@
                     <span><span class="fs-ad">Dinle &amp; Diz</span>
                     <span class="fs-alt">Cümleyi dinle, duyduğun kelimeleri sırala</span></span>
                 </button>
-                <button class="fun-kapat" id="fun-close">Kapat</button>
+            </div>
+        </div>
+
+        <!-- Oyun girisi: seviye secimi -->
+        <div id="og-ekran" role="dialog" aria-modal="true" aria-labelledby="og-ad" hidden>
+            <div class="og-kap">
+                <div class="og-bas"><button class="ab-ikon" onclick="katmanKapat('oyun-giris')" aria-label="Geri">←</button><div class="fun-baslik" id="og-ad"></div></div>
+                <div class="og-ic">
+                    <div class="og-tanit"><span class="og-ik" id="og-ik"></span><p id="og-nasil"></p></div>
+                    <div class="og-soru" id="og-soru">Kelime seviyelerini aşağıdan seçebilirsin.</div>
+                    <div class="og-sevler" id="og-sevler" role="group" aria-labelledby="og-soru"></div>
+                    <div class="og-not" id="og-not" aria-live="polite"></div>
+                </div>
+                <div class="og-alt"><button class="primary-btn" id="og-basla" onclick="oyunBasla()">Oyuna Başla</button></div>
             </div>
         </div>
 
@@ -3410,8 +3450,12 @@
             <button class="ck-oge" onclick="cekmeceGit('diyalog')"><span class="ck-ik" style="background:#e3f5ee;color:#0f7a5c"><i data-ikon="sohbet"></i></span><span><b><span class="dy-bolum-ad">Görsel Diyaloglar</span><span class="ck-yeni">YENİ</span></b><small>Konuşmaya katıl, gramerle öğren</small></span></button>
         </div>
         <div class="ck-grup">
-            <div class="ck-gb">EĞLENCE</div>
-            <button class="ck-oge" onclick="cekmeceGit('oyun')"><span class="ck-ik" style="background:#f1ebff;color:#7c4dff"><i data-ikon="oyun"></i></span><span><b>Kelime Oyunları</b><small>Eşleştirme, bulmaca, cümle kurma</small></span></button>
+            <div class="ck-gb">KELİME OYUNLARI</div>
+            <button class="ck-oge" onclick="cekmeceGit('oyun-match')"><span class="ck-ik" style="background:#e7f0fe;color:#1767d8"><i data-ikon="eslestir"></i></span><span><b>Eşleştirme Oyunu</b><small>Kelimeyi anlamıyla eşleştir</small></span></button>
+            <button class="ck-oge" onclick="cekmeceGit('oyun-puzzle')"><span class="ck-ik" style="background:#ffe9ec;color:#d02a50"><i data-ikon="harf"></i></span><span><b>Passaparola</b><small>Harf harf süreye karşı yarış</small></span></button>
+            <button class="ck-oge" onclick="cekmeceGit('oyun-cw')"><span class="ck-ik" style="background:#eef1f6;color:#44506a"><i data-ikon="kare"></i></span><span><b>Kare Bulmaca</b><small>Kutucukları kelimelerle doldur</small></span></button>
+            <button class="ck-oge" onclick="cekmeceGit('oyun-ceviri')"><span class="ck-ik" style="background:#fff1e0;color:#c46a00"><i data-ikon="cumle"></i></span><span><b>Cümle Kurma</b><small>Kelimeleri doğru sıraya diz</small></span></button>
+            <button class="ck-oge" onclick="cekmeceGit('oyun-dinleme')"><span class="ck-ik" style="background:#e1f5f4;color:#0f8b8d"><i data-ikon="kulaklik"></i></span><span><b>Dinle &amp; Diz</b><small>Duyduğun cümleyi sırala</small></span></button>
         </div>
         <div class="ck-grup">
             <div class="ck-gb">UYGULAMA</div>
@@ -11293,7 +11337,7 @@
         // Hangi surumun calistigini anlamak icin damga. Uygulama (TWA) service
         // worker onbelleginden eski dosyayi sunabiliyor; tarayicida duzgun olup
         // uygulamada bozuk gorunen davranislarin sebebi genelde bu.
-        const YAPIM = '2026-12-26 · ko-klavye · gorsel-diyaloglar-es-ko · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
+        const YAPIM = '2026-12-29 · oyunlar · ko-klavye · gorsel-diyaloglar-es-ko · hatirla-listesi-oyun · en-ornek-ceviri · es-ko-yayin · g36';
         const STORAGE_KEY = 'gunlukKelime_v1';
         let appState = null;     // { settings, studyDay, sessionDate, sessionCompleted, cohorts, wordState, pool, completed }
         let liveByEn = {};       // en -> bu oturumdaki canli kelime objesi
@@ -12591,20 +12635,110 @@
             return s.length > n ? s.slice(0, n - 1) + '\u2026' : s;
         }
 
-        // Oyun kelimeleri: once gorulmusler, yoksa secili seviye araligindan
+        // Oyun kelimeleri: oyun girisinde secilen seviyelerden
         function gameWordPool() {
-            if (htKaynak) return hatirlaKelimeleri();
-            const gorulen = quizSeenWords();
-            if (gorulen.length >= GAME_PAIRS) return gorulen;
-            const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
-            const cur = (document.getElementById('current-level') || {}).value || 'A1';
-            const tgt = (document.getElementById('target-level') || {}).value || 'B2';
-            let i1 = sirali.indexOf(cur), i2 = sirali.indexOf(tgt);
-            if (i1 < 0) i1 = 0;
-            if (i2 < 0) i2 = sirali.length - 1;
-            if (i1 > i2) { const t = i1; i1 = i2; i2 = t; }
-            const izin = sirali.slice(i1, i2 + 1);
-            return wordDatabase.filter(function(w) { return izin.indexOf(w.level) >= 0 && w.en && w.tr; });
+            return htKaynak ? hatirlaKelimeleri() : oyunHavuzu();
+        }
+
+        // ---- oyun girisinde secilen seviyeler (dile gore saklanir) ----
+        // 'gordugum' = kullanicinin calistigi kelimeler; tek basina secilir
+        const OYUN_SEV_KEY = 'wm_oyun_sev_v1_' + (window.DIL || 'en');
+        let _oyunSev = null;
+        function oyunTumSeviyeler() {
+            return ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter(function (l) { return wordDatabase.some(function (w) { return w.level === l; }); });
+        }
+        function oyunGorulenler() {
+            let st = appState;
+            if (!st) { try { st = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); } catch (e) { } }
+            if (!st) return [];
+            const gor = {};
+            (st.completed || []).concat(Object.keys(st.wordState || {})).forEach(function (en) { gor[en] = 1; });
+            return wordDatabase.filter(function (w) { return gor[w.en] && w.tr; });
+        }
+        function oyunSeviyeleri() {
+            const tum = oyunTumSeviyeler();
+            if (!_oyunSev) {
+                try { _oyunSev = JSON.parse(localStorage.getItem(OYUN_SEV_KEY) || 'null'); } catch (e) { }
+                if (Array.isArray(_oyunSev)) _oyunSev = _oyunSev.filter(function (l) { return l === 'gordugum' ? oyunGorulenler().length >= GAME_PAIRS : tum.indexOf(l) >= 0; });
+                if (!Array.isArray(_oyunSev) || !_oyunSev.length) {
+                    const cur = (document.getElementById('current-level') || {}).value;
+                    _oyunSev = [tum.indexOf(cur) >= 0 ? cur : tum[0]];
+                }
+            }
+            return _oyunSev;
+        }
+        function oyunSevAdi(l) {
+            if (l === 'gordugum') return 'Çalıştığım kelimeler';
+            return seviyeEtiketi(wordDatabase.find(function (w) { return w.level === l; })) || l;
+        }
+        function oyunSevYazi() {
+            const sec = oyunSeviyeleri();
+            return sec.length > 1 && sec.length === oyunTumSeviyeler().length ? 'Tüm seviyeler' : sec.map(oyunSevAdi).join(' · ');
+        }
+        function oyunHavuzu() {
+            const sec = oyunSeviyeleri();
+            if (sec[0] === 'gordugum') return oyunGorulenler();
+            return wordDatabase.filter(function (w) { return sec.indexOf(w.level) >= 0 && w.en && w.tr; });
+        }
+        const OYUN_BILGI = {
+            match: { ad: 'Eşleştirme Oyunu', ik: 'eslestir', z: '#e7f0fe', r: '#1767d8', m: 'Soldaki Türkçe anlamı sağdaki kelimeyle eşleştir. Her turda 8 çift var.', bas: function () { startGame(); }, yeter: function () { return gameWordPool().length >= GAME_PAIRS; } },
+            puzzle: { ad: 'Passaparola', ik: 'harf', z: '#ffe9ec', r: '#d02a50', m: 'Her harf için anlamı verilen kelimeyi yaz. 3 dakikan var, bilemediğini pas geçebilirsin.', bas: function () { startPuzzle(); }, yeter: function () { return pzHarfleriKur().length >= 8; } },
+            cw: { ad: 'Kare Bulmaca', ik: 'kare', z: '#eef1f6', r: '#44506a', m: 'İpuçlarını oku, kelimeleri kutucuklara yerleştir. Süre yok.', bas: function () { openCrossword(); }, yeter: function () { return cwHavuz().length >= 40; } },
+            ceviri: { ad: 'Cümle Kurma', ik: 'cumle', z: '#fff1e0', r: '#c46a00', m: 'Türkçesi verilen cümlenin kelimelerini doğru sıraya diz. Her turda 10 cümle var.', bas: function () { startSentenceBuilder('ceviri'); }, yeter: function () { return sbCumleHavuzu().length >= SB_SORU; } },
+            dinleme: { ad: 'Dinle & Diz', ik: 'kulaklik', z: '#e1f5f4', r: '#0f8b8d', m: 'Cümleyi dinle, duyduğun kelimeleri sırala. Her turda 10 cümle var.', bas: function () { startSentenceBuilder('dinleme'); }, yeter: function () { return sbCumleHavuzu().length >= SB_SORU; } }
+        };
+        let _oyunGiris = null;
+        function oyunGirisAc(ad) {
+            const b = OYUN_BILGI[ad];
+            if (!b) return;
+            htKaynak = false;
+            _oyunGiris = ad;
+            document.getElementById('og-ad').textContent = b.ad;
+            const ik = document.getElementById('og-ik');
+            ik.innerHTML = ikon(b.ik); ik.style.background = b.z; ik.style.color = b.r;
+            document.getElementById('og-nasil').textContent = b.m;
+            oyunGirisCiz();
+            document.getElementById('og-ekran').hidden = false;
+            katmanAc('oyun-giris', function () { document.getElementById('og-ekran').hidden = true; });
+        }
+        function oyunGirisCiz() {
+            const sec = oyunSeviyeleri(), tum = oyunTumSeviyeler(), hepsi = sec.length === tum.length && sec[0] !== 'gordugum';
+            const dugme = function (l, ad, basili, genis) {
+                return '<button type="button" class="og-sev' + (genis ? ' genis' : '') + '" aria-pressed="' + basili + '" onclick="oyunSevSec(\'' + l + '\')">' + ad + '</button>';
+            };
+            document.getElementById('og-sevler').innerHTML =
+                tum.map(function (l) { return dugme(l, oyunSevAdi(l), sec.indexOf(l) >= 0); }).join('') +
+                dugme('tumu', 'Tümü', hepsi) +
+                (oyunGorulenler().length >= GAME_PAIRS ? dugme('gordugum', oyunSevAdi('gordugum'), sec[0] === 'gordugum', true) : '');
+            const tamam = sec.length > 0 && OYUN_BILGI[_oyunGiris].yeter();
+            const not = document.getElementById('og-not');
+            not.classList.toggle('uyari', !tamam);
+            not.textContent = !sec.length ? 'Başlamak için en az bir seviye seç.'
+                : tamam ? (OYUN_KO && _oyunGiris === 'cw' && sec.length === 1 && sec[0] !== 'gordugum' ? 'Birden fazla seviye seçersen bulmaca daha çok kelimeli olur.' : 'Birden fazla seviye seçebilirsin.')
+                : 'Bu seçimde bu oyun için yeterli kelime yok. Bir seviye daha ekle.';
+            document.getElementById('og-basla').disabled = !tamam;
+        }
+        function oyunSevSec(l) {
+            const tum = oyunTumSeviyeler();
+            let sec = oyunSeviyeleri().slice();
+            if (l === 'gordugum') sec = ['gordugum'];
+            else if (l === 'tumu') sec = tum.slice();
+            else {
+                sec = sec.filter(function (x) { return x !== 'gordugum'; });
+                const i = sec.indexOf(l);
+                if (i >= 0) sec.splice(i, 1); else sec.push(l);
+                sec = tum.filter(function (x) { return sec.indexOf(x) >= 0; });
+            }
+            _oyunSev = sec;
+            if (sec.length) { try { localStorage.setItem(OYUN_SEV_KEY, JSON.stringify(sec)); } catch (e) { } }
+            const odak = document.activeElement && document.activeElement.textContent;
+            oyunGirisCiz();
+            document.querySelectorAll('#og-sevler .og-sev').forEach(function (b) { if (b.textContent === odak) b.focus(); });
+        }
+        function oyunBasla() {
+            const b = OYUN_BILGI[_oyunGiris];
+            if (!b || !oyunSeviyeleri().length) return;
+            katmanKapat('oyun-giris', function () { katmanKapat('oyunlar', b.bas); });
         }
 
         function startGame() {
@@ -12784,20 +12918,8 @@
             return n;
         }
 
-        // Bulmaca kelimeleri: once gorulmusler, yoksa secili seviye araligindan (oyun havuzuyla ayni mantik)
         function puzzleWordPool() {
-            if (htKaynak) return hatirlaKelimeleri();
-            const gorulen = quizSeenWords();
-            if (gorulen.length >= 40) return gorulen;
-            const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
-            const cur = (document.getElementById('current-level') || {}).value || 'A1';
-            const tgt = (document.getElementById('target-level') || {}).value || 'B2';
-            let i1 = sirali.indexOf(cur), i2 = sirali.indexOf(tgt);
-            if (i1 < 0) i1 = 0;
-            if (i2 < 0) i2 = sirali.length - 1;
-            if (i1 > i2) { const t = i1; i1 = i2; i2 = t; }
-            const izin = sirali.slice(i1, i2 + 1);
-            return wordDatabase.filter(function(w) { return izin.indexOf(w.level) >= 0 && w.en && w.tr; });
+            return htKaynak ? hatirlaKelimeleri() : oyunHavuzu();
         }
 
         // Her harften bir kelime secer. Kelimesi olmayan harf cembere hic girmez.
@@ -12895,7 +13017,7 @@
 
         function startPuzzle() {
             const liste = pzHarfleriKur();
-            if (liste.length < (htKaynak ? HT_EN_AZ : 8)) { alert('Harf \u00e7emberi i\u00e7in yeterli kelime yok.'); return; }
+            if (liste.length < (htKaynak ? HT_EN_AZ : 8)) { alert('Passaparola i\u00e7in yeterli kelime yok.'); return; }
             pzHarfler = liste;
             pzCur = 0; pzScore = 0; pzDogru = 0; pzYanlis = 0; pzKalan = PZ_SURE; pzBitti = false;
             gameOn = false; hideGameArea();
@@ -12907,7 +13029,7 @@
             document.getElementById('hatirla-ekran').style.display = 'none';
             document.getElementById('main-app').style.display = 'flex';
             clearFeedback(); hideCardSpeak(); hideEndActions(); refreshBottomBar();
-            document.getElementById('progress').textContent = 'Harf \u00c7emberi';
+            document.getElementById('progress').textContent = 'Passaparola';
             document.getElementById('example-container').style.display = 'none';
             document.getElementById('synonyms-section').style.display = 'none';
             document.getElementById('synonym-details').style.display = 'none';
@@ -13052,7 +13174,7 @@
             host.classList.remove('pz');
             host.classList.add('fb');
             let h = '<div class="fb-badge ok">' + MARK_OK + ' ' +
-                    (neden === 'sure' ? 'S\u00fcre doldu' : '\u00c7ember bitti') + '</div>' +
+                    (neden === 'sure' ? 'S\u00fcre doldu' : 'Tur bitti') + '</div>' +
                     '<div class="fb-word">' + pzScore + ' puan</div>' +
                     '<div class="fb-meaning">' + pzDogru + ' / ' + pzHarfler.length + ' do\u011fru</div>';
             if (bilinmeyen.length) {
@@ -13164,18 +13286,7 @@
                     return /^[a-zA-Z]{3,8}$/.test(w.en || '');
                 }).filter(function (w) { return !cwSizdirirMi(w); });
             }
-            const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
-            const cur = (document.getElementById('current-level') || {}).value || 'A1';
-            const tgt = (document.getElementById('target-level') || {}).value || 'B2';
-            let i1 = sirali.indexOf(cur), i2 = sirali.indexOf(tgt);
-            if (i1 < 0) i1 = 0;
-            if (i2 < 0) i2 = sirali.length - 1;
-            if (i1 > i2) { const t = i1; i1 = i2; i2 = t; }
-            // her 3 seviyede bir alt sinir bir bant yukari kayar
-            const kaydir = Math.min(Math.floor((cwSeviye - 1) / 3), Math.max(0, i2 - i1));
-            const izin = sirali.slice(i1 + kaydir, i2 + 1);
-            return wordDatabase.filter(function (w) {
-                if (izin.indexOf(w.level) < 0 || !w.tr) return false;
+            return oyunHavuzu().filter(function (w) {
                 if (OYUN_KO) return /^[\uAC00-\uD7A3]{2,4}$/.test(cwKelime(w)) && /^isim/.test(w.type || '');
                 if (OYUN_ES) return /^[a-zñ]{3,8}$/.test(cwKelime(w));
                 return /^[a-zA-Z]{3,8}$/.test(w.en || '');
@@ -13308,6 +13419,7 @@
             altEkranKapat('cw-screen');
         }
 
+        function cwSira() { return (cwSeviye - 1) * CW_BULMACA + cwBolum + 1; }
         function cwBolumBasla() {
             cwAktifP = cwUret();
             cwSecili = null;
@@ -13323,8 +13435,8 @@
 
         function cwCiz() {
             const p = cwAktifP;
-            document.getElementById('cw-seviye').textContent = htKaynak ? '\ud83d\udd16 Listem' : 'Seviye ' + cwSeviye;
-            document.getElementById('cw-bolum').textContent = htKaynak ? 'Hat\u0131rlamak \u0130stediklerim' : 'Bulmaca ' + (cwBolum + 1) + ' / ' + CW_BULMACA;
+            document.getElementById('cw-seviye').textContent = htKaynak ? '\ud83d\udd16 Listem' : oyunSevYazi();
+            document.getElementById('cw-bolum').textContent = htKaynak ? 'Hat\u0131rlamak \u0130stediklerim' : 'Bulmaca ' + cwSira();
             const cozulen = p.kelimeler.filter(function (k) { return k.cozuldu; }).length;
             document.getElementById('cw-kalan').textContent = cozulen + ' / ' + p.kelimeler.length + ' kelime';
 
@@ -13462,11 +13574,8 @@
             playFanfare();
             document.getElementById('cw-govde').innerHTML =
                 '<div class="cw-bitis">' +
-                  '<div class="cw-b-ust">' + (seviyeBitti ? '\ud83c\udfc6 Seviye tamamland\u0131!' : '\u2705 Bulmaca \u00e7\u00f6z\u00fcld\u00fc!') + '</div>' +
-                  '<div class="cw-b-alt">' +
-                    (seviyeBitti ? 'Art\u0131k Seviye ' + cwSeviye + '\u2019desin.' :
-                                   'S\u0131radaki: Bulmaca ' + (cwBolum + 1) + ' / ' + CW_BULMACA) +
-                  '</div>' +
+                  '<div class="cw-b-ust">\u2705 Bulmaca \u00e7\u00f6z\u00fcld\u00fc!</div>' +
+                  '<div class="cw-b-alt">S\u0131radaki: Bulmaca ' + cwSira() + '</div>' +
                   '<button class="primary-btn" style="background-color:#6b3fd4" onclick="cwBolumBasla()">Devam Et</button>' +
                 '</div>';
             document.getElementById('cw-kalan').textContent = 'tamamland\u0131';
@@ -13489,18 +13598,7 @@
 
         // Oynanabilir cumle havuzu: once gorulmus kelimeler, yoksa seviye araligi
         function sbCumleHavuzu() {
-            let kaynak = quizSeenWords();
-            if (!htKaynak && kaynak.length < 25) {
-                const sirali = ['A1', 'A2', 'B1', 'B2', 'C1'];
-                const cur = (document.getElementById('current-level') || {}).value || 'A1';
-                const tgt = (document.getElementById('target-level') || {}).value || 'B2';
-                let i1 = sirali.indexOf(cur), i2 = sirali.indexOf(tgt);
-                if (i1 < 0) i1 = 0;
-                if (i2 < 0) i2 = sirali.length - 1;
-                if (i1 > i2) { const t = i1; i1 = i2; i2 = t; }
-                const izin = sirali.slice(i1, i2 + 1);
-                kaynak = wordDatabase.filter(function (w) { return izin.indexOf(w.level) >= 0; });
-            }
+            const kaynak = htKaynak ? hatirlaKelimeleri() : oyunHavuzu();
             const out = [];
             kaynak.forEach(function (w) {
                 [[w.ex, w.exTr, w.exRom], [w.ex2, w.ex2Tr, w.ex2Rom]].forEach(function (c) {
@@ -13681,33 +13779,25 @@
         function funAc() {
             htKaynak = false;          // normal oyunlar: gunluk kelimelerle
             _htEglenceNormal();
-            document.getElementById('fun-overlay').classList.add('acik');
+            funGoster();
         }
-        function funKapat() { document.getElementById('fun-overlay').classList.remove('acik'); }
+        function funGoster() {
+            document.getElementById('fun-overlay').classList.add('acik');
+            katmanAc('oyunlar', function () { document.getElementById('fun-overlay').classList.remove('acik'); if (htKaynak && document.getElementById('hatirla-ekran').style.display !== 'none') htKaynak = false; });
+        }
 
         document.getElementById('fun-btn').addEventListener('click', function() {
             kapatAlistirmaMenusu();
             funAc();
         });
         document.getElementById('home-fun-btn').addEventListener('click', funAc);
-        document.getElementById('fun-close').addEventListener('click', funKapat);
-        document.getElementById('fun-overlay').addEventListener('click', function(e) {
-            if (e.target === this) funKapat();
-        });
-        document.getElementById('fun-match').addEventListener('click', function() {
-            funKapat(); startGame();
-        });
-        document.getElementById('fun-puzzle').addEventListener('click', function() {
-            funKapat(); startPuzzle();
-        });
-        document.getElementById('fun-cw').addEventListener('click', function() {
-            funKapat(); openCrossword();
-        });
-        document.getElementById('fun-sb-ceviri').addEventListener('click', function() {
-            funKapat(); startSentenceBuilder('ceviri');
-        });
-        document.getElementById('fun-sb-dinleme').addEventListener('click', function() {
-            funKapat(); startSentenceBuilder('dinleme');
+        document.getElementById('fun-close').addEventListener('click', function () { katmanKapat('oyunlar'); });
+        // Listem'den acilan oyunda kelimeler belli: dogrudan baslar. Digerinde once seviye secilir.
+        [['fun-match', 'match'], ['fun-puzzle', 'puzzle'], ['fun-cw', 'cw'], ['fun-sb-ceviri', 'ceviri'], ['fun-sb-dinleme', 'dinleme']].forEach(function (o) {
+            document.getElementById(o[0]).addEventListener('click', function () {
+                if (!htKaynak) { oyunGirisAc(o[1]); return; }
+                katmanKapat('oyunlar', function () { htKaynak = true; OYUN_BILGI[o[1]].bas(); });
+            });
         });
         document.getElementById('puzzle-again-btn').addEventListener('click', startPuzzle);
         // Eglence ekranindaki dile bagli aciklamalar
@@ -13939,12 +14029,6 @@
         // Geri dugmesi / telefonun geri tusu: acik oyun penceresini kapatir; calisma, test ya da
         // oyundan listeye doner; listedeyse ana sayfaya doner.
         function hatirlaKatmanKapat() {
-            const ov = document.getElementById('fun-overlay');
-            if (ov && ov.classList.contains('acik')) {
-                funKapat();
-                katmanAc('hatirla', hatirlaKatmanKapat);
-                return;
-            }
             if (!_htListeGorunur()) {
                 const ws = document.getElementById('welcome-screen');
                 if (ws && getComputedStyle(ws).display !== 'none') { htKaynak = false; return; }   // zaten ana sayfada
@@ -13992,7 +14076,7 @@
                     '<div class="ht-liste-bas">Bu kelimelerle</div><div class="ht-araclar">' +
                     _htAracHtml('hatirlaAlistirma(&#39;choice&#39;)', '📝', 'Şıklı Test', yeter) +
                     _htAracHtml('hatirlaAlistirma(&#39;write&#39;)', '✍️', 'Yazma Alıştırması', yeter) +
-                    _htAracHtml('hatirlaEglenceAc()', '🎮', 'Eğlence', oyunVar) + '</div>' +
+                    _htAracHtml('hatirlaEglenceAc()', '🎮', 'Kelime Oyunları', oyunVar) + '</div>' +
                     (yeter ? '' : '<div class="ht-arac-not">Testler ve oyunların çoğu için listende en az ' + HT_EN_AZ + ' kelime olmalı.</div>') +
                     '<div class="ht-liste-bas">Kelimelerin · eklenme sırasıyla</div><div class="ht-liste">' +
                     liste.map(hatirlaSatirHtml).join('') + '</div>';
@@ -14291,7 +14375,7 @@
             const bas = ov.querySelector('.fun-baslik');
             if (bas) {
                 if (bas.getAttribute('data-orj') === null) bas.setAttribute('data-orj', bas.innerHTML);
-                bas.innerHTML = '🎮 Eğlence<small>Hatırlamak İstediklerim · ' + hatirlaKelimeleri().length + ' kelime</small>';
+                bas.innerHTML = 'Kelime Oyunları<small>Hatırlamak İstediklerim · ' + hatirlaKelimeleri().length + ' kelime</small>';
             }
             Object.keys(d).forEach(function (id) {
                 const b = document.getElementById(id);
@@ -14303,7 +14387,7 @@
                 if (alt) alt.textContent = d[id] || (id === 'fun-cw' ? 'Kutucukları doldur — listendeki kelimelerle' : alt.getAttribute('data-orj'));
             });
             htKaynak = true;
-            ov.classList.add('acik');
+            funGoster();
         }
         // Eglence penceresi normal acilinca listeye ozel gorunum geri alinir
         function _htEglenceNormal() {
@@ -17884,6 +17968,11 @@
             resim: '<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>',
             indir: '<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>',
             kopya: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
+            eslestir: '<rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/><path d="M10 7h4a3 3 0 0 1 3 3v4"/><path d="M4 17h6M14 7h6"/>',
+            harf: '<circle cx="12" cy="12" r="9.5"/><path d="M8.5 16 12 7.500l3.500 8.500M9.700 13.200h4.600"/>',
+            kare: '<rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/><path d="M9 9h6v6H9z" fill="currentColor"/>',
+            cumle: '<rect x="3" y="5" width="8" height="5.500" rx="1.500"/><rect x="13" y="5" width="8" height="5.500" rx="1.500"/><rect x="3" y="13.500" width="12" height="5.500" rx="1.500"/>',
+            kulaklik: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.500" height="6.500" rx="1.800"/><rect x="16.500" y="14" width="4.500" height="6.500" rx="1.800"/>',
             isaret: '<path d="M6.5 3h11a1 1 0 0 1 1 1v17l-6.5-4.4L5.5 21V4a1 1 0 0 1 1-1z"/>'
         };
         function ikon(ad) {
@@ -19354,7 +19443,12 @@
                 ifade: function () { document.getElementById('home-ifade-btn').click(); },
                 diyalog: function () { diyalogAc(); },
                 gramer: function () { gramerAc(); },
-                oyun: function () { document.getElementById('home-fun-btn').click(); },
+                oyun: function () { funAc(); },
+                'oyun-match': function () { oyunGirisAc('match'); },
+                'oyun-puzzle': function () { oyunGirisAc('puzzle'); },
+                'oyun-cw': function () { oyunGirisAc('cw'); },
+                'oyun-ceviri': function () { oyunGirisAc('ceviri'); },
+                'oyun-dinleme': function () { oyunGirisAc('dinleme'); },
                 ayar: function () { ayarlarAc(); },
                 paylas: function () { paylasimAc('uygulama'); },
                 degerlendir: function () { uygulamayiDegerlendir(); },
